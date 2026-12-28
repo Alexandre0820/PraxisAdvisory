@@ -1,0 +1,14 @@
+{
+  "name": "Praxis Advisory",
+  "short_name": "Praxis Advisory",
+  "description": "Praxis Advisory（浅觉深知）— AI 原生管理咨询：企业战略 · 定价与卓越销售 · AI 落地与转型。",
+  "start_url": ".",
+  "scope": ".",
+  "display": "browser",
+  "background_color": "#f8f7f4",
+  "theme_color": "#1a2744",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

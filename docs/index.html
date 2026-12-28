@@ -1,614 +1,875 @@
-<!-- 本文件由 build.mjs 生成；请编辑 src/index.html 并运行 node build.mjs，勿直接修改 -->
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>浅觉深知 Praxis Advisory | 战略、定价与 AI 咨询</title>
+<link rel="alternate" type="text/markdown" href="llms.txt">
+<meta name="description" content="Praxis Advisory（浅觉深知）— 战略、定价与 AI 咬合成一套体系。为在华欧洲企业与困在 AI 试点中的管理者而做。">
+<link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Praxis Advisory">
-<meta property="og:title" content="Praxis Advisory — 企业战略 · 定价 · AI 咨询">
-<meta property="og:description" content="Praxis Advisory（浅觉深知）— From Insight to Execution. 15年咨询经验，三大专业板块：企业战略与管理咨询、定价与卓越销售、AI落地与转型。连接中国与欧洲。">
+<meta property="og:title" content="浅觉深知 Praxis Advisory | 战略、定价与 AI 咨询">
+<meta property="og:description" content="Praxis Advisory（浅觉深知）— 战略、定价与 AI 咬合成一套体系。为在华欧洲企业与困在 AI 试点中的管理者而做。">
 <meta property="og:url" content="https://alexandre0820.github.io/PraxisAdvisory/">
-<meta property="og:image" content="https://alexandre0820.github.io/PraxisAdvisory/assets/og-cover.png">
+<meta property="og:image" content="https://alexandre0820.github.io/PraxisAdvisory/assets/og-cover-v2.png">
+<meta property="og:image:secure_url" content="https://alexandre0820.github.io/PraxisAdvisory/assets/og-cover-v2.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Praxis Advisory（浅觉深知）— 企业战略 · 定价与卓越销售 · AI 落地与转型">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
-<title>Praxis Advisory — 企业战略 · 定价 · AI 咨询</title>
-<meta name="description" content="Praxis Advisory（浅觉深知）— From Insight to Execution. 15年咨询经验，三大专业板块：企业战略与管理咨询、定价与卓越销售、AI落地与转型。连接中国与欧洲。">
-<link rel="stylesheet" href="style.css">
+<meta name="twitter:title" content="浅觉深知 Praxis Advisory | 战略、定价与 AI 咨询">
+<meta name="twitter:description" content="Praxis Advisory（浅觉深知）— 战略、定价与 AI 咬合成一套体系。为在华欧洲企业与困在 AI 试点中的管理者而做。">
+<meta name="twitter:image" content="https://alexandre0820.github.io/PraxisAdvisory/assets/og-cover-v2.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@400..700&family=Noto+Sans+SC:wght@400..600&display=swap">
 <style>
-  .marquee-wrap {
-    overflow:hidden; border-top:1px solid var(--border);
-    border-bottom:1px solid var(--border); padding:30px 0;
-    background:var(--bg2); z-index:1; position:relative;
+  :root{
+    /* palette aligned with the existing site (praxis-site/style.css) */
+    --bg:#f8f7f4;
+    --paper:#FFFFFF;
+    --ink:#1a2744;
+    --navy:#1a2744;
+    --navy-light:#2a3d5e;
+    --navy-deep:#141e36;
+    --panel:#1a2744;
+    --gold:#b8965a;
+    --gold-dark:#856c3e;
+    --brass:#856c3e;
+    --emerald:#2d8a5e;
+    --jade:#173a2d;
+    --text2:#4a5568;
+    --muted:#65748a;
+    --line:rgba(26,39,68,.14);
+    --line-soft:rgba(26,39,68,.08);
+    --serif:"Newsreader","Noto Serif SC","Songti SC",STSong,SimSun,serif;
+    --sans:"Noto Sans SC","Inter","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    --max:1320px;
+    --pad:clamp(20px,5vw,60px);
   }
-  .marquee {
-    display:flex; gap:48px; animation:marquee 30s linear infinite;
-    white-space:nowrap; width:max-content;
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer}
+  body:not(.lang-en) [data-lang="en"]{display:none}
+  body.lang-en [data-lang="zh"]{display:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+  h1,h2,h3,.serif{font-family:var(--serif);font-weight:500;letter-spacing:.005em}
+  h2{font-size:clamp(2rem,4.4vw,3.5rem);line-height:1.2}
+  .lead{color:var(--muted);font-size:clamp(1rem,1.3vw,1.125rem);line-height:1.8}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--navy);color:#fff;border:1px solid var(--navy);border-radius:8px;padding:14px 26px;font-weight:600;font-size:.95rem;line-height:1.2;transition:background .25s,border-color .25s,transform .25s}
+  .btn:hover{background:var(--navy-light);border-color:var(--navy-light)}
+  .btn svg{width:16px;height:16px}
+
+  /* ---------- Nav ---------- */
+  .nav{position:fixed;inset:0 0 auto 0;z-index:60;transition:background .3s,box-shadow .3s,color .3s;color:var(--ink)}
+  .nav.scrolled{background:rgba(247,246,242,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line-soft)}
+  .nav-inner{max-width:1440px;margin:0 auto;height:72px;padding:0 var(--pad);display:flex;align-items:center;justify-content:space-between;gap:24px}
+  .nav-logo img{height:34px;width:auto}
+  .nav-links{display:flex;align-items:center;gap:34px;list-style:none}
+  .nav-links a{font-size:.98rem;font-weight:500;padding:6px 0;border-bottom:2px solid transparent;transition:border-color .2s}
+  .nav-links a:hover{border-color:currentColor}
+  .nav-right{display:flex;align-items:center;gap:22px}
+  .lang-btn{background:none;border:none;color:inherit;font-weight:500;font-size:.98rem;padding:6px 0;border-bottom:2px solid transparent}
+  .lang-btn:hover{border-color:currentColor}
+  .nav-cta{background:var(--navy);color:#fff;padding:10px 20px;border-radius:8px;font-weight:600;font-size:.95rem;white-space:nowrap;transition:background .25s}
+  .nav-cta:hover{background:var(--navy-light)}
+  .nav-toggle{display:none;background:none;border:none;color:inherit;width:44px;height:44px;align-items:center;justify-content:center}
+  .nav-toggle svg{width:24px;height:24px}
+  @media(max-width:960px){
+    .nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:flex-start;gap:0;padding:8px var(--pad) 20px;border-bottom:1px solid var(--line)}
+    .nav-links.open{display:flex}
+    .nav-links li{width:100%}
+    .nav-links a{display:block;padding:14px 0;font-size:1.15rem;font-family:var(--serif)}
+    .nav-cta{display:none}
+    .nav-toggle{display:inline-flex}
+    .nav{background:rgba(247,246,242,.92);backdrop-filter:blur(10px)}
   }
-  .marquee:hover { animation-play-state:paused; }
-  .marquee-item {
-    font-size:.98rem; color:var(--text2); font-weight:600; letter-spacing:.01em;
-    display:flex; align-items:center; gap:9px; flex-shrink:0;
-    text-decoration:none; transition:color .2s;
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;min-height:100svh;max-height:1080px;overflow:hidden;display:flex;flex-direction:column}
+  .hero-bg{position:absolute;inset:0;z-index:0}
+  .hero-bg{will-change:transform}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 62%;animation:heroDrift 26s ease-in-out infinite alternate}
+  @keyframes heroDrift{0%{transform:scale(1.08)}100%{transform:scale(1.01)}}
+  @keyframes heroRise{0%{opacity:.01;transform:translateY(.35em)}100%{opacity:1;transform:none}}
+  @keyframes heroFade{0%{opacity:0;transform:translateY(16px)}100%{opacity:1;transform:none}}
+  .hero h1 [data-lang] .line{display:block;animation:heroRise 1s cubic-bezier(.22,1,.36,1) both}
+  .hero h1 [data-lang] .line:nth-child(2){animation-delay:.14s}
+  .hero-anim{opacity:0;animation:heroFade .9s cubic-bezier(.22,1,.36,1) both}
+  .hero-cities .sh{animation-delay:.5s}
+  .hero-cities .paris{animation-delay:.62s}
+  .hero-foot-left{animation-delay:.3s}
+  .hero-foot-right{animation-delay:.42s}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(184,150,90,.26) 0%,rgba(184,150,90,0) 24%,rgba(184,150,90,0) 70%,rgba(184,150,90,.2) 100%)}
+  .hero-inner{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;justify-content:space-between;width:100%;max-width:1440px;margin:0 auto;padding:108px var(--pad) 40px}
+  .hero h1{font-size:clamp(2.4rem,7vw,5.6rem);line-height:1.16;color:var(--ink);text-shadow:0 1px 0 rgba(255,244,220,.35)}
+  .hero-cities{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--serif);font-size:clamp(1.15rem,1.9vw,1.6rem);margin-top:2.2vh;color:var(--ink)}
+  .hero-cities .it{font-style:italic}
+  @media(min-width:961px){
+    .hero-cities{position:absolute;inset:0;display:block;margin:0;pointer-events:none}
+    .hero-cities .sh{position:absolute;left:var(--pad);top:46%;color:#f7f4ec;font-size:1.75rem;text-shadow:0 1px 10px rgba(10,18,44,.4)}
+    .hero-cities .paris{position:absolute;right:var(--pad);top:31%;font-size:1.75rem}
   }
-  .marquee-item:hover { color:var(--navy); }
-  .marquee-item:focus-visible { color:var(--navy); outline:2px solid var(--gold); outline-offset:4px; border-radius:6px; }
-  .marquee-item .dot { width:6px; height:6px; border-radius:50%; background:var(--gold); opacity:.55; }
-  @keyframes marquee {
-    0% { transform:translateX(0); }
-    100% { transform:translateX(-50%); }
+  .hero-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;flex-wrap:wrap;padding-top:38vh}
+  .hero-foot-left p{max-width:26em;font-size:clamp(1rem,1.5vw,1.2rem);font-weight:500;margin-bottom:18px;color:var(--ink)}
+  .hero-foot-right{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2.25rem);line-height:1.3;text-align:right;color:var(--ink);max-width:16em}
+  .hero-foot-right .en-only-zh{font-style:normal}
+  @media(max-width:820px){
+    .hero-foot{padding-top:24vh;flex-direction:column-reverse;align-items:flex-start}
+    .hero-foot-right{text-align:left}
   }
-  .cta-banner {
-    background: linear-gradient(135deg, rgba(184,150,90,0.06), rgba(26,39,68,0.04));
-    border:1px solid var(--border); border-radius:20px;
-    padding:64px; text-align:center; position:relative; overflow:hidden;
+
+  /* ---------- Shared section ---------- */
+  section{position:relative}
+  .pad{padding:clamp(72px,9vw,130px) 0}
+  .eyebrow{display:inline-flex;align-items:center;gap:12px;font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--brass);margin-bottom:18px}
+  .eyebrow::before{content:"";width:28px;height:1px;background:var(--brass);opacity:.6}
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  .num,.piece-stat b,.badge-stat b,.client-stats b{font-variant-numeric:tabular-nums}
+  /* odometer digits */
+  .odo{display:inline-flex;align-items:baseline;line-height:1;font-variant-numeric:tabular-nums}
+  .piece-stat b.odo{display:inline-flex}
+  .odo-d,.odo-sep,.odo-s,.odo-s>span{font-size:inherit !important}
+  .odo-d{display:inline-block;height:1.05em;line-height:1.05;overflow:hidden;position:relative}
+  .odo-s{display:flex;flex-direction:column;transition:transform 1.15s cubic-bezier(.16,1,.3,1);will-change:transform}
+  .odo-s>span{display:block;height:1.05em;line-height:1.05;text-align:center}
+  .odo-sep{display:inline-block;padding:0 .04em}
+  @keyframes lockThunk{0%{transform:scale(1)}38%{transform:scale(1.007)}100%{transform:scale(1)}}
+  .disciplines-scroll.locked .piece-row{animation:lockThunk .5s cubic-bezier(.3,1.3,.5,1)}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+    .piece{transform:none!important}
   }
-  .cta-banner h2 { margin-bottom:16px; position:relative; }
-  .cta-banner p { margin-bottom:32px; position:relative; }
-  .cta-banner .btn { position:relative; }
-  .stat-card { text-align:center; }
-  .case-feature { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:24px; margin-top:48px; }
-  .case-feature a { text-decoration:none; }
-  .case-feature .card { display:flex; flex-direction:column; height:100%; }
-  .case-feature .card p { flex:1; }
+
+  /* ---------- Problem ---------- */
+  .problem-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,80px);align-items:center}
+  .problem h2{color:var(--ink)}
+  .problem .lead{margin-top:18px;max-width:30em}
+  .problem-list{margin-top:38px;border-top:1px solid var(--line)}
+  .problem-item{display:grid;grid-template-columns:minmax(120px,180px) 1fr;gap:20px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--line)}
+  .problem-item .num{font-family:var(--serif);font-size:clamp(2rem,3.6vw,2.9rem);line-height:1;color:var(--navy);font-weight:500}
+  .problem-item p{color:var(--muted);font-size:1rem;line-height:1.75}
+  .problem-visual{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px -30px rgba(10,18,44,.45)}
+  .problem-visual img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  @media(max-width:900px){.problem-grid{grid-template-columns:1fr}.problem-visual img{aspect-ratio:16/10}}
+
+  /* ---------- Disciplines: scroll-locking puzzle pieces ---------- */
+  .sec-head{max-width:820px}
+  .sec-head.center{margin:0 auto;text-align:center}
+  .sec-head .lead{margin-top:16px}
+  .disciplines-scroll{position:relative;background:#f0eee9;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+  .disc-sticky{position:relative;display:flex;flex-direction:column;justify-content:center;padding:64px 0 36px;overflow-x:clip}
+  .disc-head{padding-left:var(--pad);padding-right:var(--pad)}
+  .lock-hint svg{color:var(--gold-dark)}
+  .piece-row{display:flex;align-items:stretch;width:100%;max-width:1320px;margin:clamp(22px,4svh,42px) auto 0;padding:0 var(--pad)}
+  .piece{position:relative;flex:1 1 0;min-width:0;display:block;color:#f7f4ec;text-decoration:none;outline:none;will-change:transform}
+  .piece:nth-child(1){z-index:3;transform-origin:100% 82%}
+  .piece:nth-child(2){z-index:2;transform-origin:50% 82%}
+  .piece:nth-child(3){z-index:1;transform-origin:0 82%}
+  .piece svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;display:block;filter:drop-shadow(0 16px 22px rgba(60,28,0,.3))}
+  .piece--brass{color:var(--ink)}
+  .piece-body{position:relative;height:100%;display:flex;flex-direction:column;padding:28px 26px 26px 30px}
+  .piece--brass .piece-body,.piece--jade .piece-body{padding-left:15%}
+  .piece h3{font-size:clamp(1.25rem,1.85vw,1.85rem);line-height:1.28;margin-bottom:10px}
+  .piece p{font-family:var(--sans);font-size:.93rem;line-height:1.7;opacity:.9}
+  .piece:hover h3,.piece:focus-visible h3{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+  .piece-stat{display:block;margin-top:auto}
+  .piece-stat b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(2.3rem,5.6svh,4.5rem);line-height:1;font-variant-numeric:tabular-nums}
+  .piece-stat em{display:block;font-style:normal;font-size:.85rem;line-height:1.5;margin-top:8px;opacity:.85}
+  .lock-hint{margin:18px auto 0;text-align:center;font-family:var(--serif);font-style:italic;font-size:.98rem;color:var(--brass);opacity:0;will-change:opacity}
+  .lock-hint svg{display:inline-block;width:14px;height:14px;vertical-align:-1px;margin-right:6px;animation:bounceY 1.6s ease-in-out infinite}
+  @keyframes bounceY{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+  @media(min-width:961px){
+    .disciplines-scroll{height:240vh}
+    .disc-sticky{position:sticky;top:0;height:100svh;min-height:640px;padding:94px 0 26px}
+    .piece-row{height:min(500px,calc(100svh - 385px));min-height:330px}
+  }
+  @media(max-width:960px){
+    .piece-row{flex-direction:column;height:auto;gap:14px;margin-top:30px}
+    .piece{min-height:270px;overflow:hidden;border-radius:18px;color:#f7f4ec}
+    .piece--brass{color:var(--ink)}
+    .piece svg{filter:none}
+    .piece-body{padding:24px}
+    .piece--brass .piece-body,.piece--jade .piece-body{padding-left:16%}
+    .piece-stat b{font-size:2.5rem}
+    .hide-sm{display:none}
+    .lock-hint{display:none}
+  }
+
+  /* ---------- Cases ---------- */
+  .cases-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  .case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:clamp(36px,5vw,56px)}
+  .case-card{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line-soft);border-radius:20px;overflow:hidden;transition:transform .35s ease,box-shadow .35s ease}
+  .case-card:hover{transform:translateY(-6px);box-shadow:0 26px 50px -28px rgba(10,18,44,.4)}
+  .case-media{position:relative;aspect-ratio:4/3;overflow:hidden}
+  .case-media img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+  .case-card:hover .case-media img{transform:scale(1.05)}
+  .case-media .badge-stat{position:absolute;left:16px;bottom:16px;background:rgba(247,246,242,.94);border-radius:10px;padding:10px 16px;display:flex;align-items:baseline;gap:8px;box-shadow:0 8px 24px -12px rgba(0,0,0,.4)}
+  .case-media .badge-stat b{font-family:var(--serif);font-size:1.45rem;color:var(--navy);font-weight:500;line-height:1}
+  .case-media .badge-stat span{font-size:.8rem;color:var(--muted)}
+  .case-body{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+  .case-tag{font-family:var(--serif);font-style:italic;font-size:.9rem;color:var(--brass);margin-bottom:8px}
+  .case-body h3{font-size:1.4rem;line-height:1.35;margin-bottom:10px}
+  .case-body p{color:var(--muted);font-size:.95rem;line-height:1.75;flex:1}
+  .case-body .go{margin-top:18px;font-weight:600;font-size:.9rem;color:var(--navy);display:inline-flex;gap:6px;align-items:center}
+  @media(max-width:960px){.case-grid{grid-template-columns:1fr;max-width:560px;margin-left:auto;margin-right:auto}}
+
+  /* ---------- Clients ---------- */
+  .clients{background:#f0eee9;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+  .clients-top{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+  .client-stats{display:flex;gap:clamp(24px,4vw,56px);flex-wrap:wrap}
+  .client-stats .stat b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(2rem,3.4vw,2.8rem);line-height:1;color:var(--navy)}
+  .client-stats .stat > span{display:block;font-size:.88rem;color:var(--muted);margin-top:4px}
+  .logo-wall{margin-top:44px;display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+  .logo-tile{background:var(--paper);border:1px solid var(--line-soft);border-radius:12px;height:92px;display:flex;align-items:center;justify-content:center;padding:16px 20px}
+  .logo-tile img{max-height:38px;max-width:100%;width:auto;object-fit:contain}
+  .logo-tile--city{gap:10px;font-family:var(--serif)}
+  .seal{width:34px;height:34px;border-radius:7px;background:var(--navy);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:1rem}
+  .city{font-size:.9rem;color:var(--muted)}
+  .client-note{margin-top:20px;font-size:.85rem;color:var(--muted)}
+  @media(max-width:1024px){.logo-wall{grid-template-columns:repeat(4,1fr)}}
+  @media(max-width:640px){.logo-wall{grid-template-columns:repeat(2,1fr)}.logo-tile{height:78px;padding:12px}}
+
+  /* ---------- Method ---------- */
+  .method-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:clamp(36px,5vw,56px)}
+  .step{border-top:1px solid var(--line);padding-top:22px}
+  .step b{font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.05rem;color:var(--brass)}
+  .step h3{font-size:1.5rem;margin:8px 0 10px}
+  .step p{color:var(--muted);font-size:.94rem;line-height:1.75}
+  .method-img{margin-top:clamp(36px,5vw,56px);border-radius:22px;overflow:hidden}
+  .method-img img{width:100%;aspect-ratio:21/9;object-fit:cover}
+  @media(max-width:900px){.method-steps{grid-template-columns:1fr 1fr}.method-img img{aspect-ratio:16/10}}
+  @media(max-width:560px){.method-steps{grid-template-columns:1fr}}
+
+  /* ---------- Difference ---------- */
+  .diff-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}
+  .diff-visual{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px -30px rgba(10,18,44,.45)}
+  .diff-visual img{width:100%;aspect-ratio:auto;object-fit:cover}
+  .diff-cities{display:flex;gap:26px;font-family:var(--serif);font-size:1.15rem;margin-top:14px}
+  .diff-cities .it{font-style:italic}
+  .diff-list{margin-top:34px}
+  .diff-item{padding:20px 0;border-top:1px solid var(--line)}
+  .diff-item:last-child{border-bottom:1px solid var(--line)}
+  .diff-item h3{font-size:1.28rem;margin-bottom:6px}
+  .diff-item p{color:var(--muted);font-size:.95rem;line-height:1.8}
+  @media(max-width:900px){.diff-grid{grid-template-columns:1fr}.diff-visual{order:-1}}
+
+  /* ---------- Closing ---------- */
+  .closing{background:var(--panel);color:#eef1f7;overflow:hidden}
+  .closing-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,72px);align-items:center}
+  .closing h2{color:#f7f4ec}
+  .closing p{margin-top:20px;color:rgba(238,241,247,.78);font-size:clamp(1rem,1.3vw,1.12rem);line-height:1.8;max-width:32em}
+  .closing .btn{margin-top:30px;background:#f8f7f4;color:var(--ink);border-color:#f8f7f4}
+  .closing .btn:hover{background:#fff;border-color:#fff}
+  .closing .note{margin-top:20px;font-size:.85rem;color:rgba(238,241,247,.6)}
+  .closing-visual{border-radius:22px;overflow:hidden}
+  .closing-visual img{width:100%;aspect-ratio:1/1;object-fit:cover}
+  @media(max-width:900px){.closing-grid{grid-template-columns:1fr}}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy-deep);color:#dfe4ee;padding:64px 0 28px}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
+  .footer-brand img{height:34px;width:auto;margin-bottom:18px}
+  .footer-brand p{color:rgba(223,228,238,.7);font-size:.92rem;line-height:1.8}
+  .footer-col h4{font-family:var(--serif);font-weight:500;font-size:1.05rem;color:#f7f4ec;margin-bottom:14px}
+  .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+  .footer-col a{color:rgba(223,228,238,.72);font-size:.92rem}
+  .footer-col a:hover{color:#fff}
+  .footer-bottom{margin-top:48px;padding-top:22px;border-top:1px solid rgba(223,228,238,.14);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.85rem;color:rgba(223,228,238,.6)}
+  @media(max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
+<!-- ============ NAV ============ -->
 <nav class="nav" id="nav">
   <div class="nav-inner">
-    <a href="index.html" class="nav-logo">
-      <img src="assets/logo-en.png" alt="Praxis Advisory" style="height:40px;" data-lang="en">
-      <img src="assets/logo-cn.png" alt="浅觉深知" style="height:40px;" data-lang="zh">
+    <a href="#" class="nav-logo" aria-label="Praxis Advisory">
+      <img src="assets/logo-cn-navy.webp" alt="浅觉深知" data-lang="zh">
+      <img src="assets/logo-en.png" alt="Praxis Advisory" data-lang="en">
     </a>
     <ul class="nav-links" id="navLinks">
-      <li><a href="index.html" class="active"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a></li>
       <li><a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span></a></li>
       <li><a href="services.html"><span data-lang="zh">服务</span><span data-lang="en">Services</span></a></li>
       <li><a href="cases.html"><span data-lang="zh">案例</span><span data-lang="en">Cases</span></a></li>
       <li><a href="insights.html"><span data-lang="zh">洞察</span><span data-lang="en">Insights</span></a></li>
       <li><a href="contact.html"><span data-lang="zh">联系</span><span data-lang="en">Contact</span></a></li>
     </ul>
-    <div class="nav-cta">
-      <button class="lang-toggle" onclick="toggleLang()" id="langBtn">EN</button>
-      <a href="contact.html" class="btn btn-primary"><span data-lang="zh">预约咨询</span><span data-lang="en">Book a Call</span></a>
+    <div class="nav-right">
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()" aria-label="切换语言">EN</button>
+      <a class="nav-cta" href="contact.html"><span data-lang="zh">预约咨询</span><span data-lang="en">Book a Call</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="菜单">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
     </div>
-    <button class="nav-toggle" aria-expanded="false">
-      <span class="sr-only" data-lang="zh">打开菜单</span><span class="sr-only" data-lang="en">Open menu</span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
-    </button>
   </div>
 </nav>
 
-
-<section class="hero">
-  <div class="badge"><span data-lang="zh">洞察于浅 · 知行于深</span><span data-lang="en">From Insight to Execution</span></div>
-  <h1 class="gradient-text" style="margin-top:24px;">
-    <span data-lang="zh">让战略、定价与 AI<br>变成可衡量的增长</span>
-    <span data-lang="en">Turn Strategy, Pricing & AI<br>Into Measurable Growth</span>
-  </h1>
-  <p class="subtitle">
-    <span data-lang="zh">15年顶级咨询方法论 × 中国与欧洲双市场实践。<br>企业战略 · 定价与卓越销售 · AI落地与转型——<em class="em">三大专业板块，一个共同目标。</em></span>
-    <span data-lang="en">15 years of top-tier consulting methodology × China-Europe practice.<br>Enterprise strategy · Pricing & sales excellence · AI transformation — three disciplines, one outcome.</span>
-  </p>
-  <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-    <a href="services.html" class="btn btn-primary">
-      <span data-lang="zh">探索服务</span><span data-lang="en">Our Services</span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-    </a>
-    <a href="cases.html" class="btn btn-ghost"><span data-lang="zh">查看案例</span><span data-lang="en">View Cases</span></a>
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero-bg">
+    <img src="assets/ai-praxis-hero-joint-261228060646.webp" alt="一只手从上海伸来，一只手从巴黎伸来，把海军蓝木、黄铜与玉石三块构件扣在一起" fetchpriority="high">
   </div>
-  <div class="stats">
-    <div class="stat"><div class="stat-num">15+</div><div class="stat-label"><span data-lang="zh">年咨询经验</span><span data-lang="en">Years Experience</span></div></div>
-    <div class="stat"><div class="stat-num"><span data-lang="zh">三大</span><span data-lang="en">3</span></div><div class="stat-label"><span data-lang="zh">核心服务板块</span><span data-lang="en">Core Disciplines</span></div></div>
-    <div class="stat"><div class="stat-num">40+</div><div class="stat-label"><span data-lang="zh">咨询项目</span><span data-lang="en">Engagements</span></div></div>
-    <div class="stat"><div class="stat-num">20+</div><div class="stat-label"><span data-lang="zh">媒体报道</span><span data-lang="en">Publications</span></div></div>
-  </div>
-</section>
-
-<div class="marquee-wrap">
-  <div class="marquee">
-    <a class="marquee-item" href="services.html#strategy"><span class="dot"></span><span data-lang="zh">企业战略</span><span data-lang="en">Enterprise Strategy</span></a>
-    <a class="marquee-item" href="services.html#strategy"><span class="dot"></span><span data-lang="zh">管理咨询</span><span data-lang="en">Management Consulting</span></a>
-    <a class="marquee-item" href="services.html#pricing"><span class="dot"></span><span data-lang="zh">定价与卓越销售</span><span data-lang="en">Pricing & Sales Excellence</span></a>
-    <a class="marquee-item" href="services.html#pricing"><span class="dot"></span><span data-lang="zh">销售培训</span><span data-lang="en">Sales Training</span></a>
-    <a class="marquee-item" href="services.html#ai"><span class="dot"></span><span data-lang="zh">AI 转型</span><span data-lang="en">AI Transformation</span></a>
-    <a class="marquee-item" href="services.html#ai"><span class="dot"></span><span data-lang="zh">企业 AI 培训</span><span data-lang="en">Enterprise AI Training</span></a>
-    <a class="marquee-item" href="services.html#ai"><span class="dot"></span><span data-lang="zh">中国 AI 生态</span><span data-lang="en">China AI Ecosystem</span></a>
-    <a class="marquee-item" href="services.html#strategy"><span class="dot"></span><span data-lang="zh">隐形冠军研究</span><span data-lang="en">Hidden Champion Research</span></a>
-    <a class="marquee-item" href="services.html#strategy" aria-hidden="true"><span class="dot"></span><span data-lang="zh">企业战略</span><span data-lang="en">Enterprise Strategy</span></a>
-    <a class="marquee-item" href="services.html#strategy" aria-hidden="true"><span class="dot"></span><span data-lang="zh">管理咨询</span><span data-lang="en">Management Consulting</span></a>
-    <a class="marquee-item" href="services.html#pricing" aria-hidden="true"><span class="dot"></span><span data-lang="zh">定价与卓越销售</span><span data-lang="en">Pricing & Sales Excellence</span></a>
-    <a class="marquee-item" href="services.html#pricing" aria-hidden="true"><span class="dot"></span><span data-lang="zh">销售培训</span><span data-lang="en">Sales Training</span></a>
-    <a class="marquee-item" href="services.html#ai" aria-hidden="true"><span class="dot"></span><span data-lang="zh">AI 转型</span><span data-lang="en">AI Transformation</span></a>
-    <a class="marquee-item" href="services.html#ai" aria-hidden="true"><span class="dot"></span><span data-lang="zh">企业 AI 培训</span><span data-lang="en">Enterprise AI Training</span></a>
-    <a class="marquee-item" href="services.html#ai" aria-hidden="true"><span class="dot"></span><span data-lang="zh">中国 AI 生态</span><span data-lang="en">China AI Ecosystem</span></a>
-    <a class="marquee-item" href="services.html#strategy" aria-hidden="true"><span class="dot"></span><span data-lang="zh">隐形冠军研究</span><span data-lang="en">Hidden Champion Research</span></a>
-  </div>
-</div>
-
-<section class="section-pad">
-  <div class="container">
-    <div class="split-grid">
-      <div class="split-copy">
-        <div class="badge"><span data-lang="zh">问题</span><span data-lang="en">The Problem</span></div>
-        <h2 class="gradient-text"><span data-lang="zh">增长与利润<br>正在悄悄流失</span><span data-lang="en">Growth &amp; Profit<br>Are Silently Leaking</span></h2>
-        <p class="split-p"><span data-lang="zh">战略停在PPT里，定价凭感觉拍脑袋，AI停在试点。投入都在发生，<em class="em">产出却没有跟上。</em></span><span data-lang="en">Strategy stays on slides. Pricing runs on gut feel. AI stalls in pilots. The investment happens — <em class="em">the outcomes don't.</em></span></p>
-        <div class="point-list">
-          <div class="point"><div class="point-num">PPT</div><div class="point-body"><p><span data-lang="zh">战略做完即束之高阁，从未进入组织与流程</span><span data-lang="en">Strategy decks shelved before they touch the organization</span></p></div></div>
-          <div class="point"><div class="point-num">凭感觉</div><div class="point-body"><p><span data-lang="zh">定价依赖经验拍板，利润池长期被低估</span><span data-lang="en">Pricing by intuition — profit pools left on the table</span></p></div></div>
-          <div class="point"><div class="point-num">68%</div><div class="point-body"><p><span data-lang="zh">的AI项目止步于试点，从未进入生产</span><span data-lang="en">of AI projects stall before production</span></p></div></div>
-        </div>
+  <div class="hero-inner">
+    <h1>
+      <span data-lang="zh"><span class="line">战略、定价、AI</span><span class="line">咬合成一套体系</span></span>
+      <span data-lang="en"><span class="line">Strategy, pricing and AI</span><span class="line">locked into one system</span></span>
+    </h1>
+    <div class="hero-cities">
+      <span class="sh hero-anim" data-lang="zh">上海</span><span class="sh hero-anim" data-lang="en">Shanghai</span>
+      <span class="it paris hero-anim">Paris</span>
+    </div>
+    <div class="hero-foot">
+      <div class="hero-foot-left hero-anim">
+        <p>
+          <span data-lang="zh">为在华欧洲企业与困在 AI 试点中的管理者而做。</span>
+          <span data-lang="en">For European companies in China — and managers stuck in AI pilots.</span>
+        </p>
+        <a class="btn" href="contact.html">
+          <span data-lang="zh">预约咨询</span><span data-lang="en">Book a Call</span>
+        </a>
       </div>
-      <div class="split-visual"><svg viewBox="0 0 440 520" role="img" aria-label="三大痛点导致投入流失示意图">
-  <defs>
-    <linearGradient id="numGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1a2744"/><stop offset="1" stop-color="#b8965a"/>
-    </linearGradient>
-  </defs>
-  <!-- 卡片一：战略停在PPT -->
-  <rect x="36" y="52" width="368" height="112" rx="16" fill="#fff" stroke="rgba(26,39,68,.14)"/>
-  <circle cx="84" cy="108" r="27" fill="rgba(26,39,68,.07)"/>
-  <g transform="translate(84 108)" fill="none" stroke="#1a2744" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="-10" y="-8" width="20" height="15" rx="2"/><path d="M-6 -3h12M-6 1h12M-6 5h7"/>
-  </g>
-  <text x="128" y="100" font-size="24" font-weight="800" fill="url(#numGrad)" text-anchor="start" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">PPT</text>
-<text x="128" y="100" font-size="24" font-weight="800" fill="url(#numGrad)" text-anchor="start" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">PPT</text>
-  <text x="128" y="126" font-size="12" font-weight="500" fill="#8896a7" text-anchor="start" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">战略停在PPT</text>
-<text x="128" y="126" font-size="12" font-weight="500" fill="#8896a7" text-anchor="start" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Strategy on slides</text>
-  <g transform="translate(356 108)">
-    <path d="M0 -16 c7 9 10 14 10 19 a10 10 0 0 1 -20 0 c0 -5 3 -10 10 -19 z" fill="#b8965a" opacity=".85"/>
-    <path d="M0 12 v10 M-6 18 l6 6 l6 -6" fill="none" stroke="#b8965a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <!-- 卡片二：定价凭感觉 -->
-  <rect x="36" y="182" width="368" height="112" rx="16" fill="#fff" stroke="rgba(26,39,68,.14)"/>
-  <circle cx="84" cy="238" r="27" fill="rgba(184,150,90,.10)"/>
-  <g transform="translate(84 238)" fill="none" stroke="#9a7d48" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="0" cy="0" r="11"/><path d="M-6 -3 L6 3 M-6 3 L6 -3"/>
-  </g>
-  <text x="128" y="230" font-size="24" font-weight="800" fill="url(#numGrad)" text-anchor="start" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">凭感觉</text>
-<text x="128" y="230" font-size="24" font-weight="800" fill="url(#numGrad)" text-anchor="start" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Gut feel</text>
-  <text x="128" y="256" font-size="12" font-weight="500" fill="#8896a7" text-anchor="start" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">定价依赖经验拍板</text>
-<text x="128" y="256" font-size="12" font-weight="500" fill="#8896a7" text-anchor="start" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Pricing by intuition</text>
-  <g transform="translate(356 238)">
-    <path d="M0 -16 c7 9 10 14 10 19 a10 10 0 0 1 -20 0 c0 -5 3 -10 10 -19 z" fill="#b8965a" opacity=".85"/>
-    <path d="M0 12 v10 M-6 18 l6 6 l6 -6" fill="none" stroke="#b8965a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <!-- 卡片三：AI止步试点 -->
-  <rect x="36" y="312" width="368" height="112" rx="16" fill="#fff" stroke="rgba(26,39,68,.14)"/>
-  <circle cx="84" cy="368" r="27" fill="rgba(45,138,94,.08)"/>
-  <g transform="translate(84 368)" fill="none" stroke="#2d8a5e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="-9" y="-9" width="18" height="18" rx="3"/><rect x="-3.5" y="-3.5" width="7" height="7" rx="1.5"/>
-    <path d="M-5.5 -9 V-13.5 H5.5 V-9 M-5.5 9 V13.5 H5.5 V9 M-9 -5.5 H-13.5 V5.5 H-9 M9 -5.5 H13.5 V5.5 H9"/>
-  </g>
-  <text x="128" y="360" font-size="24" font-weight="800" fill="url(#numGrad)" text-anchor="start" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">68%</text>
-<text x="128" y="360" font-size="24" font-weight="800" fill="url(#numGrad)" text-anchor="start" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">68%</text>
-  <text x="128" y="386" font-size="12" font-weight="500" fill="#8896a7" text-anchor="start" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">的AI项目止步于试点</text>
-<text x="128" y="386" font-size="12" font-weight="500" fill="#8896a7" text-anchor="start" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">of AI projects stall in pilots</text>
-  <g transform="translate(356 368)">
-    <path d="M0 -16 c7 9 10 14 10 19 a10 10 0 0 1 -20 0 c0 -5 3 -10 10 -19 z" fill="#b8965a" opacity=".85"/>
-    <path d="M0 12 v10 M-6 18 l6 6 l6 -6" fill="none" stroke="#b8965a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <!-- 底部结论条 -->
-  <rect x="36" y="448" width="368" height="52" rx="14" fill="rgba(184,150,90,.10)" stroke="rgba(184,150,90,.35)"/>
-  <text x="220" y="480" font-size="13" font-weight="600" fill="#9a7d48" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">投入都在发生，产出却没有跟上</text>
-<text x="220" y="480" font-size="13" font-weight="600" fill="#9a7d48" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Investment in. Outcomes out.</text>
-</svg></div>
+      <div class="hero-foot-right hero-anim">
+        <span class="en-only-zh" data-lang="zh">Strategy, pricing and AI, locked into one system.</span>
+        <span data-lang="en">From Insight to Execution.</span>
+      </div>
     </div>
   </div>
-</section>
+</header>
 
-<section class="section-pad" style="background:var(--bg2);">
-  <div class="container">
-    <div class="split-grid split-grid--rev">
-      <div class="split-copy">
-        <div class="badge"><span data-lang="zh">服务</span><span data-lang="en">Services</span></div>
-        <h2><span data-lang="zh">三大专业板块</span><span data-lang="en">Three Core Disciplines</span></h2>
-        <p class="split-p"><span data-lang="zh">战略想清楚，定价赚到钱，AI跑起来——三大板块互相咬合，构成完整的企业增长体系。</span><span data-lang="en">Clear strategy, profitable pricing, working AI — three disciplines that lock together into one growth system.</span></p>
-        <div class="point-list">
-          <a class="point" href="services.html#strategy">
-            <div class="point-icon" style="background:rgba(26,39,68,0.08);"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2744" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 6H3l9-6z"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9"/><path d="M3 21h18"/></svg></div>
-            <div class="point-body"><h3><span data-lang="zh">企业战略与管理咨询</span><span data-lang="en">Strategy &amp; Management Consulting</span></h3><p><span data-lang="zh">企业战略、市场进入、商业尽调与组织效能。借鉴德国隐形冠军方法论，帮企业做对关键选择。</span><span data-lang="en">Corporate strategy, market entry, commercial due diligence and organizational effectiveness — informed by hidden-champion methodology.</span></p></div>
-          </a>
-          <a class="point" href="services.html#pricing">
-            <div class="point-icon" style="background:rgba(184,150,90,0.1);"><svg viewBox="0 0 24 24" fill="none" stroke="#9a7d48" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M9 8.5l3 3.5 3-3.5M12 12v4.5M9.5 13.5h5M9.5 15.5h5"/></svg></div>
-            <div class="point-body"><h3><span data-lang="zh">定价与卓越销售</span><span data-lang="en">Pricing &amp; Sales Excellence</span></h3><p><span data-lang="zh">价值导向定价、提价与利润恢复、动态定价、卓越销售与销售培训。让每一单都更赚钱。</span><span data-lang="en">Value-based pricing, margin recovery, dynamic pricing, sales excellence and sales training — make every deal more profitable.</span></p></div>
-          </a>
-          <a class="point" href="services.html#ai">
-            <div class="point-icon" style="background:rgba(45,138,94,0.08);"><svg viewBox="0 0 24 24" fill="none" stroke="#2d8a5e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="6.5" width="11" height="11" rx="2"/><rect x="10" y="10" width="4" height="4" rx="1"/><path d="M9 6.5V3.5h6v3M9 17.5v3h6v-3M6.5 9H3.5v6h3M17.5 9h3v6h-3"/></svg></div>
-            <div class="point-body"><h3><span data-lang="zh">AI 落地与转型</span><span data-lang="en">AI Implementation &amp; Transformation</span></h3><p><span data-lang="zh">AI战略诊断、企业级培训、应用开发与陪跑、中国AI生态导航。让AI从试点走进利润表。</span><span data-lang="en">AI strategy, enterprise training, application development &amp; co-piloting, and China ecosystem navigation — from pilot to P&amp;L.</span></p></div>
-          </a>
-        </div>
-      </div>
-      <div class="split-visual"><svg viewBox="0 0 440 520" role="img" aria-label="三大专业板块示意图">
-  <!-- 柱一：战略 -->
-  <rect x="16" y="52" width="126" height="336" rx="18" fill="#fff" stroke="#1a2744" stroke-width="1.6"/>
-  <circle cx="79" cy="108" r="28" fill="rgba(26,39,68,.07)"/>
-  <g transform="translate(79 108)" fill="none" stroke="#1a2744" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M0 -14 L14 -6 H-14 Z"/><path d="M-8 -1 v10 M0 -1 v10 M8 -1 v10"/><path d="M-11 13 H11"/>
-  </g>
-  <text x="79" y="168" font-size="13.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">企业战略</text>
-<text x="79" y="168" font-size="11.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Strategy &</text>
-  <text x="79" y="190" font-size="13.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">与管理咨询</text>
-<text x="79" y="190" font-size="11.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Management</text>
-  <rect x="29" y="224" width="100" height="26" rx="8" fill="rgba(26,39,68,.06)"/>
-<text x="79" y="241.5" font-size="10" font-weight="500" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">市场进入</text>
-<text x="79" y="241.5" font-size="9" font-weight="500" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Market Entry</text>
-  <rect x="29" y="260" width="100" height="26" rx="8" fill="rgba(26,39,68,.06)"/>
-<text x="79" y="277.5" font-size="10" font-weight="500" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">商业尽调</text>
-<text x="79" y="277.5" font-size="9" font-weight="500" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Due Diligence</text>
-  <rect x="29" y="296" width="100" height="26" rx="8" fill="rgba(26,39,68,.06)"/>
-<text x="79" y="313.5" font-size="10" font-weight="500" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">组织效能</text>
-<text x="79" y="313.5" font-size="9" font-weight="500" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Org Design</text>
-  <!-- 柱二：定价 -->
-  <rect x="156" y="52" width="126" height="336" rx="18" fill="#fff" stroke="#b8965a" stroke-width="1.8"/>
-  <circle cx="219" cy="108" r="28" fill="rgba(184,150,90,.10)"/>
-  <g transform="translate(219 108)" fill="none" stroke="#9a7d48" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="0" cy="0" r="12"/><path d="M-6 -6 L6 6 M-6 6 L6 -6"/>
-  </g>
-  <text x="219" y="176" font-size="13.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">定价与卓越销售</text>
-<text x="219" y="176" font-size="11.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Pricing & Sales</text>
-  <rect x="169" y="224" width="100" height="26" rx="8" fill="rgba(184,150,90,.08)"/>
-<text x="219" y="241.5" font-size="10" font-weight="500" fill="#9a7d48" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">价值定价</text>
-<text x="219" y="241.5" font-size="9" font-weight="500" fill="#9a7d48" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Value Pricing</text>
-  <rect x="169" y="260" width="100" height="26" rx="8" fill="rgba(184,150,90,.08)"/>
-<text x="219" y="277.5" font-size="10" font-weight="500" fill="#9a7d48" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">利润恢复</text>
-<text x="219" y="277.5" font-size="9" font-weight="500" fill="#9a7d48" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Margin Uplift</text>
-  <rect x="169" y="296" width="100" height="26" rx="8" fill="rgba(184,150,90,.08)"/>
-<text x="219" y="313.5" font-size="10" font-weight="500" fill="#9a7d48" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">销售培训</text>
-<text x="219" y="313.5" font-size="9" font-weight="500" fill="#9a7d48" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Sales Training</text>
-  <!-- 柱三：AI -->
-  <rect x="296" y="52" width="126" height="336" rx="18" fill="#fff" stroke="#2d8a5e" stroke-width="1.6"/>
-  <circle cx="359" cy="108" r="28" fill="rgba(45,138,94,.08)"/>
-  <g transform="translate(359 108)" fill="none" stroke="#2d8a5e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="-10" y="-10" width="20" height="20" rx="4"/><rect x="-4" y="-4" width="8" height="8" rx="1.5"/>
-    <path d="M-6 -10 V-15 H6 V-10 M-6 10 V15 H6 V-10 M-10 -6 H-15 V6 H-10 M10 -6 H15 V6 H10"/>
-  </g>
-  <text x="359" y="176" font-size="13.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">AI 落地与转型</text>
-<text x="359" y="176" font-size="11.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">AI Transformation</text>
-  <rect x="309" y="224" width="100" height="26" rx="8" fill="rgba(45,138,94,.07)"/>
-<text x="359" y="241.5" font-size="10" font-weight="500" fill="#2d8a5e" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">AI 诊断</text>
-<text x="359" y="241.5" font-size="9" font-weight="500" fill="#2d8a5e" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">AI Strategy</text>
-  <rect x="309" y="260" width="100" height="26" rx="8" fill="rgba(45,138,94,.07)"/>
-<text x="359" y="277.5" font-size="10" font-weight="500" fill="#2d8a5e" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">企业培训</text>
-<text x="359" y="277.5" font-size="9" font-weight="500" fill="#2d8a5e" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Team Training</text>
-  <rect x="309" y="296" width="100" height="26" rx="8" fill="rgba(45,138,94,.07)"/>
-<text x="359" y="313.5" font-size="10" font-weight="500" fill="#2d8a5e" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">生态导航</text>
-<text x="359" y="313.5" font-size="9" font-weight="500" fill="#2d8a5e" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Ecosystem Nav</text>
-  <!-- 间隙连接点 -->
-  <circle cx="149" cy="220" r="4.5" fill="#b8965a"/><circle cx="289" cy="220" r="4.5" fill="#b8965a"/>
-  <!-- 汇入增长 -->
-  <g stroke="rgba(26,39,68,.3)" stroke-width="1.6">
-    <line x1="79" y1="388" x2="79" y2="412"/><line x1="359" y1="388" x2="359" y2="412"/>
-  </g>
-  <rect x="16" y="416" width="406" height="56" rx="16" fill="#1a2744"/>
-  <g transform="translate(80 444)">
-    <path d="M-11 5 L0 -8 L11 5" fill="none" stroke="#c9a96e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <text x="252" y="450" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">可衡量的增长</text>
-<text x="252" y="450" font-size="12" font-weight="700" fill="#fff" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Measurable Growth</text>
-</svg></div>
-    </div>
-  </div>
-</section>
-
-<section class="section-pad client-portfolio" id="clients">
-  <div class="container">
-    <div class="client-intro">
-      <div class="badge"><span data-lang="zh">客户与合作伙伴</span><span data-lang="en">Clients &amp; Partners</span></div>
-      <h2 style="margin-top:18px;"><span data-lang="zh">与行业领先者一起<br>把判断变成<em class="hl">结果</em></span><span data-lang="en">Trusted by Leaders<br>Across Industries</span></h2>
-      <p style="margin-top:16px;"><span data-lang="zh">从汽车制造到软件科技，从专业服务到金融、高校与消费品，我们与不同市场的领先企业和组织并肩工作。</span><span data-lang="en">From automotive and software to professional services, finance, academia and consumer goods, we work alongside leading organizations across markets.</span></p>
-    </div>
-    <div class="client-marquee" style="--client-speed:48s;--client-delay:-10s" aria-label="Client and partner logos"><div class="client-track">
-      <div class="client-logo-group">
-        <div class="client-logo"><img src="assets/client-logos/huawei.png" alt="Huawei"></div><div class="client-logo"><img src="assets/client-logos/nomura.png" alt="Nomura"></div><div class="client-logo"><img src="assets/client-logos/cntarc.png" alt="CNTARC"></div><div class="client-logo"><img src="assets/client-logos/roland-berger.png" alt="Roland Berger"></div><div class="client-logo"><img src="assets/client-logos/wagas.png" alt="wagas"></div><div class="client-logo"><img src="assets/client-logos/sjtu.png" alt="Shanghai Jiao Tong University"></div><div class="client-logo"><img src="assets/client-logos/suwen-ai.png" alt="SUWEN.AI"></div><div class="client-logo"><img src="assets/client-logos/tuv-rheinland.png" alt="TÜV Rheinland"></div><div class="client-logo"><img src="assets/client-logos/advent.png" alt="Advent"></div><div class="client-logo"><img src="assets/client-logos/mhp.png" alt="MHP"></div><div class="client-logo"><img src="assets/client-logos/tushifu.png" alt="兔师傅"></div><div class="client-logo"><img src="assets/client-logos/valueonline.png" alt="价值在线"></div>
-      </div><div class="client-logo-group" aria-hidden="true">
-        <div class="client-logo"><img src="assets/client-logos/huawei.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/nomura.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/cntarc.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/roland-berger.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/wagas.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/sjtu.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/suwen-ai.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/tuv-rheinland.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/advent.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/mhp.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/tushifu.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/valueonline.png" alt=""></div>
-      </div>
-    </div></div>
-    <div class="client-marquee client-marquee--reverse" style="--client-speed:58s;--client-delay:-24s"><div class="client-track">
-      <div class="client-logo-group">
-        <div class="client-logo"><img src="assets/client-logos/saic.png" alt="SAIC"></div><div class="client-logo"><img src="assets/client-logos/datev.png" alt="DATEV"></div><div class="client-logo"><img src="assets/client-logos/kearney.png" alt="Kearney"></div><div class="client-logo"><img src="assets/client-logos/cathay-capital.png" alt="Cathay Capital"></div><div class="client-logo"><img src="assets/client-logos/skema.png" alt="SKEMA"></div><div class="client-logo"><img src="assets/client-logos/sony.png" alt="Sony"></div><div class="client-logo"><img src="assets/client-logos/volkswagen.png" alt="Volkswagen"></div><div class="client-logo"><img src="assets/client-logos/zentao.png" alt="禅道 ZenTao"></div><div class="client-logo"><img src="assets/client-logos/arthur-d-little.png" alt="Arthur D. Little"></div><div class="client-logo"><img src="assets/client-logos/gaocheng.png" alt="高成投资"></div><div class="client-logo"><img src="assets/client-logos/knightauto.png" alt="KnightAuto"></div><div class="client-logo"><img src="assets/client-logos/jcg.png" alt="Janus Continental Group"></div><div class="client-logo client-logo--gov"><span class="client-seal">甬</span><span class="client-city">Ningbo · 宁波</span></div>
-      </div><div class="client-logo-group" aria-hidden="true">
-        <div class="client-logo"><img src="assets/client-logos/saic.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/datev.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/kearney.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/cathay-capital.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/skema.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/sony.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/volkswagen.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/zentao.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/arthur-d-little.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/gaocheng.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/knightauto.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/jcg.png" alt=""></div><div class="client-logo client-logo--gov"><span class="client-seal">甬</span><span class="client-city">Ningbo · 宁波</span></div>
-      </div>
-    </div></div>
-    <div class="client-marquee" style="--client-speed:54s;--client-delay:-38s"><div class="client-track">
-      <div class="client-logo-group">
-        <div class="client-logo"><img src="assets/client-logos/henkel.png" alt="Henkel"></div><div class="client-logo"><img src="assets/client-logos/artefact.png" alt="Artefact"></div><div class="client-logo"><img src="assets/client-logos/axa.png" alt="AXA"></div><div class="client-logo"><img src="assets/client-logos/ab-inbev.png" alt="AB InBev"></div><div class="client-logo"><img src="assets/client-logos/idex.png" alt="IDEX"></div><div class="client-logo"><img src="assets/client-logos/trajectry.png" alt="Trajectry"></div><div class="client-logo"><img src="assets/client-logos/forvia.png" alt="FORVIA"></div><div class="client-logo"><img src="assets/client-logos/ne-shidai.png" alt="NE时代"></div><div class="client-logo"><img src="assets/client-logos/continental.png" alt="Continental"></div><div class="client-logo"><img src="assets/client-logos/art-logics.png" alt="ART logics"></div><div class="client-logo client-logo--gov"><span class="client-seal">沪</span><span class="client-city">Shanghai · 上海</span></div><div class="client-logo client-logo--gov"><span class="client-seal">苏</span><span class="client-city">Suzhou · 苏州</span></div>
-      </div><div class="client-logo-group" aria-hidden="true">
-        <div class="client-logo"><img src="assets/client-logos/henkel.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/artefact.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/axa.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/ab-inbev.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/idex.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/trajectry.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/forvia.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/ne-shidai.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/continental.png" alt=""></div><div class="client-logo"><img src="assets/client-logos/art-logics.png" alt=""></div><div class="client-logo client-logo--gov"><span class="client-seal">沪</span><span class="client-city">Shanghai · 上海</span></div><div class="client-logo client-logo--gov"><span class="client-seal">苏</span><span class="client-city">Suzhou · 苏州</span></div>
-      </div>
-    </div></div>
-    <p class="client-note"><span data-lang="zh">部分项目受保密约束，未在此列示。</span><span data-lang="en">Some engagements are confidential and are not shown here.</span></p>
-  </div>
-</section>
-
-<section class="section-pad">
-  <div class="container">
-    <div class="section-header">
-      <div class="badge"><span data-lang="zh">精选案例</span><span data-lang="en">Featured Cases</span></div>
-      <h2><span data-lang="zh">做过的事，比说过的话<em class="hl">更可信</em></span><span data-lang="en">What We've Done Speaks Louder</span></h2>
-      <p><span data-lang="zh">以下案例均已脱敏。从定价转型到AI陪跑，从经销商绩效到生态对接——每个项目都以业务成果为终点。</span><span data-lang="en">Anonymized by design. From pricing transformation to AI co-piloting, from dealer performance to ecosystem connections — every engagement ends in outcomes.</span></p>
-    </div>
-    <div class="case-feature">
-      <a href="cases.html#pricing"><div class="card">
-        <div class="case-top" style="margin-bottom:12px;"><span class="tag tag--gold"><span data-lang="zh">定价 · 软件</span><span data-lang="en">Pricing · Software</span></span></div>
-        <h3 style="font-size:1.05rem;"><span data-lang="zh">某中国开源软件企业 · 定价转型</span><span data-lang="en">Chinese Open-Source Firm · Pricing Transformation</span></h3>
-        <p style="font-size:.88rem;"><span data-lang="zh">从融资驱动走向收入驱动，三年陪跑实现收入100%增长。</span><span data-lang="en">Three-year co-pilot that doubled revenue — from capital-driven to revenue-driven growth.</span></p>
-        <span class="card-link"><span data-lang="zh">查看案例 →</span><span data-lang="en">View Case →</span></span>
-      </div></a>
-      <a href="cases.html#strategy"><div class="card">
-        <div class="case-top" style="margin-bottom:12px;"><span class="tag tag--navy"><span data-lang="zh">战略 · 汽车</span><span data-lang="en">Strategy · Auto</span></span></div>
-        <h3 style="font-size:1.05rem;"><span data-lang="zh">某欧洲车企 · 中国经销商绩效提升</span><span data-lang="en">European OEM · Dealer Performance in China</span></h3>
-        <p style="font-size:.88rem;"><span data-lang="zh">从诊断分层到驻场辅导，沉淀可复制的经销商管理工具包。</span><span data-lang="en">Diagnosis, tiering and on-site coaching — a dealer-management toolkit rolled out network-wide.</span></p>
-        <span class="card-link"><span data-lang="zh">查看案例 →</span><span data-lang="en">View Case →</span></span>
-      </div></a>
-      <a href="cases.html#ai"><div class="card">
-        <div class="case-top" style="margin-bottom:12px;"><span class="tag tag--green"><span data-lang="zh">AI · 国际</span><span data-lang="en">AI · International</span></span></div>
-        <h3 style="font-size:1.05rem;"><span data-lang="zh">巴西CXO代表团 · 中国AI生态</span><span data-lang="en">Brazilian CXOs · China AI Ecosystem</span></h3>
-        <p style="font-size:.88rem;"><span data-lang="zh">连续两年主讲，定向对接中国机器人等领先企业。</span><span data-lang="en">Two years running — ecosystem briefings plus targeted connections to Chinese robotics leaders.</span></p>
-        <span class="card-link"><span data-lang="zh">查看案例 →</span><span data-lang="en">View Case →</span></span>
-      </div></a>
-    </div>
-    <div style="text-align:center;margin-top:40px;">
-      <a href="cases.html" class="btn btn-ghost"><span data-lang="zh">查看全部案例</span><span data-lang="en">All Case Studies</span></a>
-    </div>
-  </div>
-</section>
-
-<section class="section-pad">
-  <div class="container">
-    <div class="split-grid">
-      <div class="split-copy">
-        <div class="badge"><span data-lang="zh">方法</span><span data-lang="en">Approach</span></div>
-        <h2><span data-lang="zh">工作方法</span><span data-lang="en">How We Work</span></h2>
-        <p class="split-p"><span data-lang="zh">不跳步、不卖工具。先理解问题，再设计方案，最后交付结果。</span><span data-lang="en">No shortcuts. No vendor agenda. Understand first, design second, deliver last.</span></p>
-        <div class="point-list">
-          <div class="point"><div class="point-num">01</div><div class="point-body"><h3><span data-lang="zh">诊断</span><span data-lang="en">Assess</span></h3><p><span data-lang="zh">当前状态全景扫描——战略、数据、组织、流程。不预设结论。</span><span data-lang="en">Current-state mapping across strategy, data, organization, and process. No assumptions.</span></p></div></div>
-          <div class="point"><div class="point-num">02</div><div class="point-body"><h3><span data-lang="zh">设计</span><span data-lang="en">Design</span></h3><p><span data-lang="zh">基于你的实际约束设计未来状态与实施路径。不是模板。</span><span data-lang="en">Future-state design built around your actual constraints. Not a template.</span></p></div></div>
-          <div class="point"><div class="point-num">03</div><div class="point-body"><h3><span data-lang="zh">交付</span><span data-lang="en">Deliver</span></h3><p><span data-lang="zh">培训、陪跑、落地同步推进。让方案在组织里真正运转。</span><span data-lang="en">Training, co-piloting and implementation in parallel — making the plan work inside the organization.</span></p></div></div>
-          <div class="point"><div class="point-num">04</div><div class="point-body"><h3><span data-lang="zh">衡量</span><span data-lang="en">Measure</span></h3><p><span data-lang="zh">追踪业务结果，不是活动量报表。用ROI说话。</span><span data-lang="en">Track business outcomes, not activity dashboards. ROI speaks.</span></p></div></div>
-        </div>
-      </div>
-      <div class="split-visual"><svg viewBox="0 0 440 520" role="img" aria-label="四步递进工作方法箭头图">
-  <defs>
-    <linearGradient id="numGrad3" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1a2744"/><stop offset="1" stop-color="#b8965a"/>
-    </linearGradient>
-  </defs>
-  <!-- 箭头一：诊断 -->
-  <path d="M18 96 L76 96 L106 246.0 L76 396 L18 396 Q8 396 8 386 L8 106 Q8 96 18 96 Z" fill="rgba(26,39,68,.10)"/>
-    <text x="42.0" y="202" font-size="23" font-weight="800" fill="url(#numGrad3)" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">01</text>
-<text x="42.0" y="202" font-size="23" font-weight="800" fill="url(#numGrad3)" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">01</text>
-    <text x="42.0" y="234" font-size="13.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">诊断</text>
-<text x="42.0" y="234" font-size="11.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Assess</text>
-    <line x1="26.0" y1="250" x2="58.0" y2="250" stroke="#4a5568" stroke-width="1" opacity=".45"/>
-    <text x="42.0" y="274" font-size="9.5" font-weight="500" fill="#4a5568" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">全景扫描</text>
-<text x="42.0" y="274" font-size="8.5" font-weight="500" fill="#4a5568" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Full scan</text>
-    <text x="42.0" y="292" font-size="9.5" font-weight="500" fill="#4a5568" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">不预设结论</text>
-<text x="42.0" y="292" font-size="8.5" font-weight="500" fill="#4a5568" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">No bias</text>
-    <circle cx="42.0" cy="336" r="17" fill="rgba(26,39,68,.10)"/>
-    <g transform="translate(42.0 336)" fill="none" stroke="#1a2744" stroke-width="1.7" stroke-linecap="round"><circle cx="-1" cy="-1" r="7"/><path d="M4 4 L8 8"/></g>
-  <!-- 箭头二：设计 -->
-  <path d="M126 96 L184 96 L214 246.0 L184 396 L126 396 Q116 396 116 386 L116 106 Q116 96 126 96 Z" fill="rgba(26,39,68,.17)"/>
-    <text x="150.0" y="202" font-size="23" font-weight="800" fill="url(#numGrad3)" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">02</text>
-<text x="150.0" y="202" font-size="23" font-weight="800" fill="url(#numGrad3)" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">02</text>
-    <text x="150.0" y="234" font-size="13.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">设计</text>
-<text x="150.0" y="234" font-size="11.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Design</text>
-    <line x1="134.0" y1="250" x2="166.0" y2="250" stroke="#4a5568" stroke-width="1" opacity=".45"/>
-    <text x="150.0" y="274" font-size="9.5" font-weight="500" fill="#4a5568" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">约束出发</text>
-<text x="150.0" y="274" font-size="8.5" font-weight="500" fill="#4a5568" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Real limits</text>
-    <text x="150.0" y="292" font-size="9.5" font-weight="500" fill="#4a5568" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">拒绝模板</text>
-<text x="150.0" y="292" font-size="8.5" font-weight="500" fill="#4a5568" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">No template</text>
-    <circle cx="150.0" cy="336" r="17" fill="rgba(26,39,68,.12)"/>
-    <g transform="translate(150.0 336)" fill="none" stroke="#1a2744" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 8 L-8 -6 L6 -6 L8 8 Z"/><path d="M-8 -1 H6"/></g>
-  <!-- 箭头三：交付 -->
-  <path d="M234 96 L292 96 L322 246.0 L292 396 L234 396 Q224 396 224 386 L224 106 Q224 96 234 96 Z" fill="rgba(184,150,90,.30)"/>
-    <text x="258.0" y="202" font-size="23" font-weight="800" fill="#9a7d48" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">03</text>
-<text x="258.0" y="202" font-size="23" font-weight="800" fill="#9a7d48" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">03</text>
-    <text x="258.0" y="234" font-size="13.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">交付</text>
-<text x="258.0" y="234" font-size="11.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Deliver</text>
-    <line x1="242.0" y1="250" x2="274.0" y2="250" stroke="#4a5568" stroke-width="1" opacity=".45"/>
-    <text x="258.0" y="274" font-size="9.5" font-weight="500" fill="#4a5568" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">培训陪跑</text>
-<text x="258.0" y="274" font-size="8.5" font-weight="500" fill="#4a5568" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Co-piloting</text>
-    <text x="258.0" y="292" font-size="9.5" font-weight="500" fill="#4a5568" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">同步落地</text>
-<text x="258.0" y="292" font-size="8.5" font-weight="500" fill="#4a5568" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">In parallel</text>
-    <circle cx="258.0" cy="336" r="17" fill="rgba(184,150,90,.18)"/>
-    <g transform="translate(258.0 336)" fill="none" stroke="#9a7d48" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 2 L8 -8 M8 -8 H2 M8 -8 V2"/><path d="M-8 8 L0 0"/></g>
-  <!-- 箭头四：衡量 -->
-  <path d="M342 96 L400 96 L430 246.0 L400 396 L342 396 Q332 396 332 386 L332 106 Q332 96 342 96 Z" fill="#b8965a"/>
-    <text x="366.0" y="202" font-size="23" font-weight="800" fill="#fff" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">04</text>
-<text x="366.0" y="202" font-size="23" font-weight="800" fill="#fff" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">04</text>
-    <text x="366.0" y="234" font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">衡量</text>
-<text x="366.0" y="234" font-size="11.5" font-weight="700" fill="#fff" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Measure</text>
-    <line x1="350.0" y1="250" x2="382.0" y2="250" stroke="#fff" stroke-width="1" opacity=".45"/>
-    <text x="366.0" y="274" font-size="9.5" font-weight="500" fill="#fff" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">业务结果</text>
-<text x="366.0" y="274" font-size="8.5" font-weight="500" fill="#fff" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Outcomes</text>
-    <text x="366.0" y="292" font-size="9.5" font-weight="500" fill="#fff" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">ROI 说话</text>
-<text x="366.0" y="292" font-size="8.5" font-weight="500" fill="#fff" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">ROI speaks</text>
-    <circle cx="366.0" cy="336" r="17" fill="rgba(255,255,255,.22)"/>
-    <g transform="translate(366.0 336)" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 6 V-2 M-2 6 V-6 M4 6 V0 M9 6 V-4"/></g>
-  <!-- 底部结论 -->
-  <rect x="8" y="424" width="424" height="56" rx="16" fill="rgba(184,150,90,.10)" stroke="rgba(184,150,90,.35)"/>
-  <text x="214" y="458" font-size="13" font-weight="600" fill="#9a7d48" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">不跳步、不卖工具</text>
-<text x="214" y="458" font-size="11" font-weight="600" fill="#9a7d48" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">No shortcuts. No vendor agenda.</text>
-  <circle cx="396" cy="452" r="14" fill="#b8965a"/>
-  <path d="M396 444 l2.6 6.4 6.4 2.6 -6.4 2.6 -2.6 6.4 -2.6 -6.4 -6.4 -2.6 6.4 -2.6 Z" fill="#fff"/>
-</svg></div>
-    </div>
-  </div>
-</section>
-
-<section class="section-pad" style="background:var(--bg2);">
-  <div class="container">
-    <div class="split-grid split-grid--rev">
-      <div class="split-copy">
-        <div class="badge"><span data-lang="zh">为什么选择我们</span><span data-lang="en">Why Praxis</span></div>
-        <h2 class="gradient-text"><span data-lang="zh">差异化优势</span><span data-lang="en">What Sets Us Apart</span></h2>
-        <div class="point-list">
-          <div class="point">
-            <div class="point-icon" style="background:rgba(26,39,68,0.08);"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2744" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
-            <div class="point-body"><h3><span data-lang="zh">方法论 × 实践</span><span data-lang="en">Methodology × Practice</span></h3><p><span data-lang="zh">罗兰贝格、西蒙顾和、ARTEFACT——15年顶级咨询方法论锤炼，加上亲手搭建AI-first实践与产品的实战经验。</span><span data-lang="en">Roland Berger, Simon-Kucher, ARTEFACT — 15 years of top-tier consulting methodology, plus hands-on AI-first practice and product building.</span></p></div>
-          </div>
-          <div class="point">
-            <div class="point-icon" style="background:rgba(184,150,90,0.1);"><svg viewBox="0 0 24 24" fill="none" stroke="#9a7d48" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 18c3.5-7 6.5-10 9.5-10s6 3 9.5 10"/><path d="M2.5 18h19M7 13.5V18M12 10.5V18M17 13.5V18"/></svg></div>
-            <div class="point-body"><h3><span data-lang="zh">中欧桥梁</span><span data-lang="en">China-Europe Bridge</span></h3><p><span data-lang="zh">法国顶级理工学院背景 + 深耕中国AI生态。帮助海外企业理解中国，帮助中国企业走向世界。</span><span data-lang="en">École Polytechnique background + deep China AI ecosystem knowledge. Connecting both worlds.</span></p></div>
-          </div>
-          <div class="point">
-            <div class="point-icon" style="background:rgba(45,138,94,0.08);"><svg viewBox="0 0 24 24" fill="none" stroke="#2d8a5e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1.2" fill="#2d8a5e"/></svg></div>
-            <div class="point-body"><h3><span data-lang="zh">结果导向</span><span data-lang="en">Outcome Accountable</span></h3><p><span data-lang="zh">不卖PPT，不卖软件许可。每一项服务都以可衡量的业务成果为终点。</span><span data-lang="en">No decks. No software licenses. Every engagement ends with measurable business results.</span></p></div>
-          </div>
-          <div class="point">
-            <div class="point-icon" style="background:rgba(26,39,68,0.08);"><svg viewBox="0 0 24 24" fill="none" stroke="#1a2744" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l1.9 6.6 6.6 1.9-6.6 1.9L12 19.5l-1.9-6.6-6.6-1.9 6.6-1.9L12 2.5z"/></svg></div>
-            <div class="point-body"><h3><span data-lang="zh">前沿洞察</span><span data-lang="en">Cutting-Edge Insight</span></h3><p><span data-lang="zh">CNBC、Barron's、中国经营报等20+媒体特约评论员。持续追踪AI与商业最前沿趋势。</span><span data-lang="en">Featured in CNBC, Barron's, SCMP and 20+ publications. Continuously tracking AI and business frontier trends.</span></p></div>
-          </div>
-        </div>
-      </div>
-      <div class="split-visual"><svg viewBox="0 0 440 520" role="img" aria-label="差异化优势辐射示意图">
-  <!-- 连接线 -->
-  <g stroke="rgba(184,150,90,.45)" stroke-width="1.4">
-    <line x1="220" y1="204" x2="220" y2="126"/><line x1="274" y1="260" x2="334" y2="260"/>
-    <line x1="220" y1="316" x2="220" y2="394"/><line x1="166" y1="260" x2="106" y2="260"/>
-  </g>
-  <!-- 四节点卡片 -->
-  <rect x="126" y="28" width="188" height="98" rx="14" fill="#fff" stroke="rgba(26,39,68,.2)" stroke-width="1.4"/>
-  <g transform="translate(220 54)"><circle cx="0" cy="0" r="17" fill="rgba(26,39,68,.07)"/>
-    <g fill="none" stroke="#1a2744" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M-8 -7 L0 -11 L8 -7 L0 -3 Z"/><path d="M-8 -1 L0 3 L8 -1"/><path d="M-8 4 L0 8 L8 4"/>
-    </g>
-  </g>
-  <text x="220" y="90" font-size="12" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">方法论 × 实践</text>
-<text x="220" y="90" font-size="10.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Methodology × Practice</text>
-  <text x="220" y="108" font-size="9" font-weight="500" fill="#8896a7" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">15年顶级咨询锤炼</text>
-<text x="220" y="108" font-size="8" font-weight="500" fill="#8896a7" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">15 years of top-tier work</text>
-  <rect x="252" y="211" width="188" height="98" rx="14" fill="#fff" stroke="rgba(184,150,90,.35)" stroke-width="1.4"/>
-  <g transform="translate(346 237)"><circle cx="0" cy="0" r="17" fill="rgba(184,150,90,.10)"/>
-    <g fill="none" stroke="#9a7d48" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M-11 4 C -11 -3, -6 -7, 0 -7 S 11 -3, 11 4"/><path d="M-11 4 H11 M-7 0 v4 M0 -2 v4 M7 0 v4"/>
-    </g>
-  </g>
-  <text x="346" y="273" font-size="12" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">中欧桥梁</text>
-<text x="346" y="273" font-size="10.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">China-Europe Bridge</text>
-  <text x="346" y="291" font-size="9" font-weight="500" fill="#8896a7" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">连接两个市场</text>
-<text x="346" y="291" font-size="8" font-weight="500" fill="#8896a7" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Connecting both worlds</text>
-  <rect x="126" y="394" width="188" height="98" rx="14" fill="#fff" stroke="rgba(45,138,94,.3)" stroke-width="1.4"/>
-  <g transform="translate(220 420)"><circle cx="0" cy="0" r="17" fill="rgba(45,138,94,.08)"/>
-    <g fill="none" stroke="#2d8a5e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="0" cy="0" r="10"/><circle cx="0" cy="0" r="4.5"/>
-    </g>
-  </g>
-  <text x="220" y="456" font-size="12" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">结果导向</text>
-<text x="220" y="456" font-size="10.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Outcome Accountable</text>
-  <text x="220" y="474" font-size="9" font-weight="500" fill="#8896a7" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">可衡量的业务成果</text>
-<text x="220" y="474" font-size="8" font-weight="500" fill="#8896a7" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Measurable business results</text>
-  <rect x="0" y="211" width="188" height="98" rx="14" fill="#fff" stroke="rgba(26,39,68,.2)" stroke-width="1.4"/>
-  <g transform="translate(94 237)"><circle cx="0" cy="0" r="17" fill="rgba(26,39,68,.07)"/>
-    <g fill="none" stroke="#1a2744" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M0 -11 L3 -3 L11 0 L3 3 L0 11 L-3 3 L-11 0 L-3 -3 Z"/>
-    </g>
-  </g>
-  <text x="94" y="273" font-size="12" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">前沿洞察</text>
-<text x="94" y="273" font-size="10.5" font-weight="700" fill="#1a2744" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">Cutting-Edge Insight</text>
-  <text x="94" y="291" font-size="9" font-weight="500" fill="#8896a7" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="zh">20+ 媒体特约评论</text>
-<text x="94" y="291" font-size="8" font-weight="500" fill="#8896a7" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" data-lang="en">20+ publications</text>
-  <!-- 中心：英文 logo -->
-  <circle cx="220" cy="260" r="54" fill="#ffffff" stroke="#b8965a" stroke-width="2"/>
-  <image href="assets/logo-en.png" x="176" y="244" width="88" height="29" preserveAspectRatio="xMidYMid meet"/>
-</svg></div>
-    </div>
-  </div>
-</section>
-
-<section class="section-pad">
-  <div class="container">
-    <div class="cta-banner">
-      <h2 class="gradient-text">
-        <span data-lang="zh">准备好让专业判断<br>开始产出结果了吗？</span>
-        <span data-lang="en">Ready to Turn Expertise<br>Into Results?</span>
+<!-- ============ PROBLEM ============ -->
+<section class="problem pad">
+  <div class="wrap problem-grid">
+    <div class="reveal">
+      <div class="eyebrow"><span data-lang="zh">问题</span><span data-lang="en">The problem</span></div>
+      <h2>
+        <span data-lang="zh">增长与利润，<br>正在悄悄流失</span>
+        <span data-lang="en">Growth and profit<br>are silently leaking</span>
       </h2>
-      <p style="color:var(--text2);font-size:1.05rem;">
-        <span data-lang="zh">一次45分钟的直接对话，评估你的战略、定价与AI项目现状与最佳切入点。<br>没有套路，没有标准PPT，只有真实的诊断。</span>
-        <span data-lang="en">A 45-minute direct conversation to assess where your strategy, pricing and AI programs stand.<br>No pitch. No standard deck. A real assessment.</span>
+      <p class="lead">
+        <span data-lang="zh">投入都在发生，产出却没有跟上。</span>
+        <span data-lang="en">Investment happens. Outcomes do not.</span>
       </p>
-      <a href="contact.html" class="btn btn-primary" style="font-size:1rem;padding:16px 40px;">
-        <span data-lang="zh">预约咨询</span><span data-lang="en">Book a Discovery Call</span>
+      <div class="problem-list">
+        <div class="problem-item">
+          <div class="num">PPT</div>
+          <p><span data-lang="zh">战略做完就束之高阁，从未进入组织与流程。</span><span data-lang="en">Strategy finished, then shelved — never reaches the organization or the process.</span></p>
+        </div>
+        <div class="problem-item">
+          <div class="num"><span data-lang="zh">凭感觉</span><span data-lang="en">Gut feel</span></div>
+          <p><span data-lang="zh">定价依赖经验拍板，利润池长期被低估。</span><span data-lang="en">Pricing decided by instinct — profit pools left underestimated for years.</span></p>
+        </div>
+        <div class="problem-item">
+          <div class="num odo" data-count="68" data-suffix="%">68%</div>
+          <p><span data-lang="zh">的 AI 项目止步于试点，从未进入生产。</span><span data-lang="en">of AI projects stall in pilots and never reach production.</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="problem-visual reveal">
+      <img src="assets/ai-praxis-pieces-apart-261228060452.webp" alt="海军蓝木块、扭曲的黄铜块与断开的玉石块，各自散落在桌面上" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ============ DISCIPLINES (scroll-locking pieces) ============ -->
+<section class="disciplines-scroll" id="disciplines">
+  <div class="disc-sticky">
+    <div class="disc-head">
+      <div class="sec-head center reveal">
+        <div class="eyebrow" style="justify-content:center"><span data-lang="zh">三大板块</span><span data-lang="en">Three disciplines</span></div>
+        <h2>
+          <span data-lang="zh">战略想清楚，定价赚到钱，<br class="hide-sm">AI 跑起来</span>
+          <span data-lang="en">Clear strategy. Profitable pricing. <br class="hide-sm">AI that runs.</span>
+        </h2>
+        <p class="lead">
+          <span data-lang="zh">三大板块互相咬合，才是一套完整的增长体系。</span>
+          <span data-lang="en">Three disciplines mesh together into one complete growth system.</span>
+        </p>
+      </div>
+    </div>
+    <div class="piece-row" id="pieceRow">
+      <a class="piece piece--navy" href="services.html#strategy">
+        <svg viewBox="0 0 440 520" preserveAspectRatio="none" aria-hidden="true">
+          <defs><clipPath id="face-navy"><path d="M0 0H440V120H506V230H440V520H0Z"/></clipPath></defs>
+          <path d="M0 0H440V120H506V230H440V520H0Z" fill="#1a2744"/>
+          <image href="assets/ai-praxis-texture-navy-wood-261228060449.webp" x="0" y="0" width="506" height="520" preserveAspectRatio="xMidYMid slice" clip-path="url(#face-navy)"/>
+        </svg>
+        <span class="piece-body">
+          <h3><span data-lang="zh">企业战略与管理咨询</span><span data-lang="en">Strategy &amp; Management Consulting</span></h3>
+          <p><span data-lang="zh">企业战略、市场进入、商业尽调与组织效能，借鉴德国隐形冠军方法论。</span><span data-lang="en">Corporate strategy, market entry, commercial due diligence and organizational effectiveness — informed by hidden-champion methodology.</span></p>
+                      <span class="piece-stat"><b class="odo" data-count="15" data-suffix="+" data-lock>15+</b><em><span data-lang="zh">年咨询方法论</span><span data-lang="en">years of consulting methodology</span></em></span>
+        </span>
+      </a>
+      <a class="piece piece--brass" href="services.html#pricing">
+        <svg viewBox="0 0 440 520" preserveAspectRatio="none" aria-hidden="true">
+          <defs><clipPath id="face-brass"><path d="M0 0H440V300H506V410H440V520H0V230H66V120H0Z"/></clipPath></defs>
+          <path d="M0 0H440V300H506V410H440V520H0V230H66V120H0Z" fill="#856c3e"/>
+          <image href="assets/ai-praxis-texture-brass-261228060451.webp" x="0" y="0" width="506" height="520" preserveAspectRatio="xMidYMid slice" clip-path="url(#face-brass)"/>
+        </svg>
+        <span class="piece-body">
+          <h3><span data-lang="zh">定价与卓越销售</span><span data-lang="en">Pricing &amp; Sales Excellence</span></h3>
+          <p><span data-lang="zh">价值导向定价、利润恢复、动态定价与销售培训，让每一单都更赚钱。</span><span data-lang="en">Value-based pricing, margin recovery, dynamic pricing and sales training — make every deal more profitable.</span></p>
+                      <span class="piece-stat"><b class="odo" data-range="3,5" data-sep="–" data-suffix="%" data-lock>3–5%</b><em><span data-lang="zh">典型项目利润率提升</span><span data-lang="en">typical margin uplift</span></em></span>
+        </span>
+      </a>
+      <a class="piece piece--jade" href="services.html#ai">
+        <svg viewBox="0 0 440 520" preserveAspectRatio="none" aria-hidden="true">
+          <defs><clipPath id="face-jade"><path d="M0 0H440V520H0V410H66V300H0Z"/></clipPath></defs>
+          <path d="M0 0H440V520H0V410H66V300H0Z" fill="#173a2d"/>
+          <image href="assets/ai-praxis-texture-jade.webp" x="0" y="0" width="506" height="520" preserveAspectRatio="xMidYMid slice" clip-path="url(#face-jade)"/>
+        </svg>
+        <span class="piece-body">
+          <h3><span data-lang="zh">AI 落地与转型</span><span data-lang="en">AI Implementation &amp; Transformation</span></h3>
+          <p><span data-lang="zh">AI 战略、企业培训、应用开发与陪跑、中国 AI 生态导航，从试点走进利润表。</span><span data-lang="en">AI strategy, enterprise training, application development &amp; co-piloting, and China AI ecosystem navigation — from pilot to P&amp;L.</span></p>
+                      <span class="piece-stat"><b class="odo" data-count="25" data-suffix="%" data-lock>25%</b><em><span data-lang="zh">情报助手上线 3 个月的效率提升</span><span data-lang="en">efficiency gain 3 months after launch</span></em></span>
+        </span>
+      </a>
+    </div>
+    <p class="lock-hint" id="lockHint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg><span data-lang="zh">继续向下滚动，三块构件会扣合在一起</span><span data-lang="en">Keep scrolling — the three pieces lock together</span></p>
+  </div>
+</section>
+
+<!-- ============ CASES ============ -->
+<section class="pad cases">
+  <div class="wrap">
+    <div class="cases-head reveal">
+      <div class="sec-head">
+        <div class="eyebrow"><span data-lang="zh">精选案例</span><span data-lang="en">Selected cases</span></div>
+        <h2>
+          <span data-lang="zh">做过的事，<br>比说过的话更可信</span>
+          <span data-lang="en">What we have done<br>speaks louder than what we say</span>
+        </h2>
+        <p class="lead">
+          <span data-lang="zh">以下案例均已脱敏，每个项目都以业务成果为终点。</span>
+          <span data-lang="en">Anonymized by design. Every engagement ends in business outcomes.</span>
+        </p>
+      </div>
+      <a class="btn" href="cases.html">
+        <span data-lang="zh">查看全部案例</span><span data-lang="en">All case studies</span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    <div class="case-grid">
+      <a class="case-card reveal" href="cases.html#pricing">
+        <div class="case-media">
+          <img src="assets/ai-praxis-case-weight-261228060456.webp" alt="海军蓝漆面上的黄铜砝码" loading="lazy">
+          <span class="badge-stat"><b class="odo" data-count="100" data-prefix="+" data-suffix="%">+100%</b><span><span data-lang="zh">三年收入增长</span><span data-lang="en">3-year revenue growth</span></span></span>
+        </div>
+        <div class="case-body">
+          <div class="case-tag"><span data-lang="zh">定价 · 软件</span><span data-lang="en">Pricing · Software</span></div>
+          <h3><span data-lang="zh">某中国开源软件企业的定价转型</span><span data-lang="en">Pricing transformation for a Chinese open-source software firm</span></h3>
+          <p><span data-lang="zh">三年陪跑，从融资驱动走向收入驱动。</span><span data-lang="en">Three years of co-piloting — from capital-driven to revenue-driven growth.</span></p>
+          <span class="go"><span data-lang="zh">查看案例 →</span><span data-lang="en">View case →</span></span>
+        </div>
+      </a>
+      <a class="case-card reveal" href="cases.html#strategy">
+        <div class="case-media">
+          <img src="assets/ai-praxis-case-car-261228060457.webp" alt="带黄铜车轮的海军蓝木雕汽车" loading="lazy">
+        </div>
+        <div class="case-body">
+          <div class="case-tag"><span data-lang="zh">战略 · 汽车</span><span data-lang="en">Strategy · Automotive</span></div>
+          <h3><span data-lang="zh">某欧洲车企的中国经销商绩效提升</span><span data-lang="en">Dealer performance lift for a European carmaker in China</span></h3>
+          <p><span data-lang="zh">从诊断分层到驻场辅导，沉淀出可复制的经销商管理工具包。</span><span data-lang="en">From diagnosis and tiering to on-site coaching — a repeatable dealer-management toolkit.</span></p>
+          <span class="go"><span data-lang="zh">查看案例 →</span><span data-lang="en">View case →</span></span>
+        </div>
+      </a>
+      <a class="case-card reveal" href="cases.html#ai">
+        <div class="case-media">
+          <img src="assets/ai-praxis-case-robot-hand-261228060501.webp" alt="玉石与黄铜制成的机器人手" loading="lazy">
+        </div>
+        <div class="case-body">
+          <div class="case-tag"><span data-lang="zh">AI · 国际</span><span data-lang="en">AI · International</span></div>
+          <h3><span data-lang="zh">巴西 CXO 代表团的中国 AI 生态之行</span><span data-lang="en">China AI ecosystem tour for a Brazilian CXO delegation</span></h3>
+          <p><span data-lang="zh">连续两年主讲，定向对接中国机器人等领先企业。</span><span data-lang="en">Two years running — briefings plus targeted connections to Chinese robotics leaders.</span></p>
+          <span class="go"><span data-lang="zh">查看案例 →</span><span data-lang="en">View case →</span></span>
+        </div>
       </a>
     </div>
   </div>
 </section>
 
-<footer class="footer">
-  <div class="container">
+<!-- ============ CLIENTS ============ -->
+<section class="clients pad">
+  <div class="wrap">
+    <div class="clients-top reveal">
+      <div class="sec-head">
+        <div class="eyebrow"><span data-lang="zh">客户与合作伙伴</span><span data-lang="en">Clients &amp; partners</span></div>
+        <h2>
+          <span data-lang="zh">与行业领先者一起，<br>把判断变成结果</span>
+          <span data-lang="en">With industry leaders,<br>turning judgement into results</span>
+        </h2>
+        <p class="lead">
+          <span data-lang="zh">从汽车制造、软件科技，到金融、高校与消费品。</span>
+          <span data-lang="en">From automotive and software to finance, universities and consumer goods.</span>
+        </p>
+      </div>
+      <div class="client-stats">
+        <div class="stat"><b class="odo" data-count="15" data-suffix="+">15+</b><span><span data-lang="zh">年咨询经验</span><span data-lang="en">years of experience</span></span></div>
+        <div class="stat"><b class="odo" data-count="40" data-suffix="+">40+</b><span><span data-lang="zh">个咨询项目</span><span data-lang="en">engagements</span></span></div>
+        <div class="stat"><b class="odo" data-count="20" data-suffix="+">20+</b><span><span data-lang="zh">篇媒体报道</span><span data-lang="en">media features</span></span></div>
+      </div>
+    </div>
+    <div class="logo-wall reveal">
+      <div class="logo-tile"><img src="assets/clients/huawei.png" alt="Huawei" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/continental.png" alt="Continental" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/forvia.png" alt="FORVIA" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/saic.png" alt="SAIC" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/henkel.png" alt="Henkel" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/ab-inbev.png" alt="AB InBev" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/sony.png" alt="Sony" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/volkswagen.png" alt="Volkswagen" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/vw-china.jpg" alt="Volkswagen Group China 大众中国" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/op-mobility.png" alt="OP Mobility" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/bicv.png" alt="BICV 北斗智联" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/lacroix.png" alt="Lacroix" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/tushifu.png" alt="兔师傅" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/roland-berger.png" alt="Roland Berger" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/kearney.png" alt="Kearney" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/arthur-d-little.png" alt="Arthur D. Little" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/artefact.png" alt="Artefact" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/mhp.png" alt="MHP" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/tuv-rheinland.png" alt="TÜV Rheinland" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/datev.png" alt="DATEV" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/axa.png" alt="AXA" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/nomura.png" alt="Nomura" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/advent.png" alt="Advent" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/cathay-capital.png" alt="Cathay Capital" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/gaocheng.png" alt="高成投资 Gaocheng" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/jcg.png" alt="Janus Continental Group" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/valueonline.png" alt="价值在线 Value Online" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/sjtu.png" alt="上海交通大学 Shanghai Jiao Tong University" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/skema.png" alt="SKEMA" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/cntarc.png" alt="CNTARC" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/suwen-ai.png" alt="Suwen.AI" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/zentao.png" alt="禅道 ZenTao" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/knightauto.png" alt="KnightAuto" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/ne-shidai.png" alt="NE时代" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/art-logics.png" alt="ART Logics" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/trajectry.png" alt="Trajectry" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/idex.png" alt="IDEX" loading="lazy"></div>
+      <div class="logo-tile"><img src="assets/clients/wagas.png" alt="Wagas" loading="lazy"></div>
+      <div class="logo-tile logo-tile--city"><span class="seal">沪</span><span class="city"><span data-lang="zh">上海</span><span data-lang="en">Shanghai</span></span></div>
+      <div class="logo-tile logo-tile--city"><span class="seal">甬</span><span class="city"><span data-lang="zh">宁波</span><span data-lang="en">Ningbo</span></span></div>
+      <div class="logo-tile logo-tile--city"><span class="seal">苏</span><span class="city"><span data-lang="zh">苏州</span><span data-lang="en">Suzhou</span></span></div>
+    </div>
+    <p class="client-note"><span data-lang="zh">部分项目受保密约束，未在此列示。</span><span data-lang="en">Some engagements are confidential and are not shown here.</span></p>
+  </div>
+</section>
+
+<!-- ============ METHOD ============ -->
+<section class="pad method">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span data-lang="zh">工作方法</span><span data-lang="en">How we work</span></div>
+      <h2>
+        <span data-lang="zh">先理解问题，<br>再设计方案，最后交付结果</span>
+        <span data-lang="en">Understand first. Design second.<br>Deliver last.</span>
+      </h2>
+      <p class="lead"><span data-lang="zh">不跳步，不卖工具。</span><span data-lang="en">No shortcuts. No vendor agenda.</span></p>
+    </div>
+    <div class="method-steps">
+      <div class="step reveal"><b>01</b><h3><span data-lang="zh">诊断</span><span data-lang="en">Assess</span></h3><p><span data-lang="zh">扫描战略、数据、组织与流程的现状，不预设结论。</span><span data-lang="en">Map strategy, data, organization and process as they are. No assumptions.</span></p></div>
+      <div class="step reveal"><b>02</b><h3><span data-lang="zh">设计</span><span data-lang="en">Design</span></h3><p><span data-lang="zh">从你的实际约束出发设计路径，不是模板。</span><span data-lang="en">Build the path from your real constraints. Not a template.</span></p></div>
+      <div class="step reveal"><b>03</b><h3><span data-lang="zh">交付</span><span data-lang="en">Deliver</span></h3><p><span data-lang="zh">培训、陪跑、落地同步推进，让方案在组织里真正运转。</span><span data-lang="en">Training, co-piloting and rollout in parallel — so the plan works inside the organization.</span></p></div>
+      <div class="step reveal"><b>04</b><h3><span data-lang="zh">衡量</span><span data-lang="en">Measure</span></h3><p><span data-lang="zh">追踪业务结果，不是活动量报表。用 ROI 说话。</span><span data-lang="en">Track business outcomes, not activity dashboards. ROI speaks.</span></p></div>
+    </div>
+    <div class="method-img reveal">
+      <img src="assets/ai-praxis-method-beam-261228060507.webp" alt="一根木梁，从毛料、画线、嵌入蓝铜玉三色榫件，到用卡尺检验的成品" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIFFERENCE ============ -->
+<section class="pad difference" style="padding-top:0">
+  <div class="wrap diff-grid">
+    <div class="diff-visual reveal">
+      <img src="assets/ai-praxis-two-chairs-261228060514.webp" alt="阳光下的长桌两端，各有一把空椅子" loading="lazy">
+    </div>
+    <div class="reveal">
+      <div class="eyebrow"><span data-lang="zh">为什么是 Praxis</span><span data-lang="en">Why Praxis</span></div>
+      <h2>
+        <span data-lang="zh">一头在上海，<br>一头在巴黎</span>
+        <span data-lang="en">One end in Shanghai,<br>one end in Paris</span>
+      </h2>
+      <div class="diff-cities">
+        <span data-lang="zh">上海</span><span data-lang="en">Shanghai</span>
+        <span class="it">Paris</span>
+      </div>
+      <div class="diff-list">
+        <div class="diff-item">
+          <h3><span data-lang="zh">方法论加实践</span><span data-lang="en">Methodology plus practice</span></h3>
+          <p><span data-lang="zh">罗兰贝格、西蒙顾和、ARTEFACT，15 年咨询方法论，加上亲手搭建 AI-first 产品的经验。</span><span data-lang="en">Roland Berger, Simon-Kucher, ARTEFACT — 15 years of consulting method, plus hands-on experience building AI-first products.</span></p>
+        </div>
+        <div class="diff-item">
+          <h3><span data-lang="zh">中欧桥梁</span><span data-lang="en">Bridge between China and Europe</span></h3>
+          <p><span data-lang="zh">巴黎综合理工学院背景，深耕中国 AI 生态。帮海外企业理解中国，帮中国企业走向世界。</span><span data-lang="en">École Polytechnique background and deep roots in China’s AI ecosystem. We help overseas firms read China, and Chinese firms go global.</span></p>
+        </div>
+        <div class="diff-item">
+          <h3><span data-lang="zh">以结果为终点</span><span data-lang="en">Outcomes are the endgame</span></h3>
+          <p><span data-lang="zh">不卖 PPT，不卖软件许可。每一项服务都以可衡量的业务成果为终点。</span><span data-lang="en">No decks for sale, no software licences. Every engagement ends in a measurable business outcome.</span></p>
+        </div>
+        <div class="diff-item">
+          <h3><span data-lang="zh">前沿洞察</span><span data-lang="en">Frontier insight</span></h3>
+          <p><span data-lang="zh">CNBC、Barron's、中国经营报等 20+ 媒体特约评论员，持续追踪 AI 与商业趋势。</span><span data-lang="en">Contributor to 20+ media including CNBC, Barron’s and China Business Journal — tracking AI and business trends.</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLOSING ============ -->
+<section class="closing pad">
+  <div class="wrap closing-grid">
+    <div class="reveal">
+      <h2>
+        <span data-lang="zh">准备好让专业判断<br>开始产出结果了吗？</span>
+        <span data-lang="en">Ready to turn expert judgement<br>into real results?</span>
+      </h2>
+      <p>
+        <span data-lang="zh">一次 45 分钟的直接对话，看清你的战略、定价与 AI 项目现状。和你沟通的是创始人本人，没有套路，没有标准 PPT。</span>
+        <span data-lang="en">A direct 45-minute conversation on where your strategy, pricing and AI stand. You speak with the founder himself. No scripts, no standard deck.</span>
+      </p>
+      <a class="btn" href="contact.html">
+        <span data-lang="zh">预约咨询</span><span data-lang="en">Book a Call</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <p class="note"><span data-lang="zh">不收取任何厂商的推荐费、返利或实施佣金。</span><span data-lang="en">We accept no vendor referral fees, rebates or implementation commissions.</span></p>
+    </div>
+    <div class="closing-visual reveal">
+      <img src="assets/ai-praxis-joint-locked-261228060524.webp" alt="蓝木、黄铜与玉石三块构件完全扣合" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="index.html" class="nav-logo" style="margin-bottom:8px;">
-          <img src="assets/logo-en.png" alt="Praxis Advisory" style="height:32px;" data-lang="en">
-          <img src="assets/logo-cn.png" alt="浅觉深知" style="height:32px;" data-lang="zh">
-        </a>
-        <p><span data-lang="zh">企业战略 · 定价与卓越销售 · AI落地与转型<br>洞察于浅，知行于深</span><span data-lang="en">Enterprise Strategy · Pricing &amp; Sales Excellence · AI Transformation<br>From Insight to Execution</span></p>
+        <img src="assets/logo-cn-light.png" alt="浅觉深知" data-lang="zh">
+        <img src="assets/logo-en.png" alt="Praxis Advisory" data-lang="en">
+        <p><span data-lang="zh">洞察于浅，知行于深</span><span data-lang="en">From Insight to Execution</span></p>
       </div>
-      <div><h4><span data-lang="zh">导航</span><span data-lang="en">Navigation</span></h4><ul><li><a href="index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a></li><li><a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span></a></li><li><a href="services.html"><span data-lang="zh">服务</span><span data-lang="en">Services</span></a></li><li><a href="cases.html"><span data-lang="zh">案例</span><span data-lang="en">Cases</span></a></li><li><a href="insights.html"><span data-lang="zh">洞察</span><span data-lang="en">Insights</span></a></li></ul></div>
-      <div><h4><span data-lang="zh">服务</span><span data-lang="en">Services</span></h4><ul><li><a href="services.html#strategy"><span data-lang="zh">战略与管理咨询</span><span data-lang="en">Strategy &amp; Mgmt</span></a></li><li><a href="services.html#pricing"><span data-lang="zh">定价与卓越销售</span><span data-lang="en">Pricing &amp; Sales</span></a></li><li><a href="services.html#ai"><span data-lang="zh">AI 落地与转型</span><span data-lang="en">AI Transformation</span></a></li></ul></div>
-      <div><h4><span data-lang="zh">联系</span><span data-lang="en">Contact</span></h4><ul><li><a href="contact.html"><span data-lang="zh">预约咨询</span><span data-lang="en">Book a Call</span></a></li><li><a href="https://www.linkedin.com/in/alexandre-lu/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+      <div class="footer-col">
+        <h4><span data-lang="zh">导航</span><span data-lang="en">Navigation</span></h4>
+        <ul>
+          <li><a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span></a></li>
+          <li><a href="cases.html"><span data-lang="zh">案例</span><span data-lang="en">Cases</span></a></li>
+          <li><a href="insights.html"><span data-lang="zh">洞察</span><span data-lang="en">Insights</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4><span data-lang="zh">服务</span><span data-lang="en">Services</span></h4>
+        <ul>
+          <li><a href="services.html#strategy"><span data-lang="zh">战略与管理咨询</span><span data-lang="en">Strategy &amp; Management</span></a></li>
+          <li><a href="services.html#pricing"><span data-lang="zh">定价与卓越销售</span><span data-lang="en">Pricing &amp; Sales</span></a></li>
+          <li><a href="services.html#ai"><span data-lang="zh">AI 落地与转型</span><span data-lang="en">AI Transformation</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4><span data-lang="zh">联系</span><span data-lang="en">Contact</span></h4>
+        <ul>
+          <li><a href="contact.html"><span data-lang="zh">预约咨询</span><span data-lang="en">Book a Call</span></a></li>
+          <li><a href="https://www.linkedin.com/in/alexandre-lu/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
     </div>
-    <div class="footer-bottom"><span>© <span id="year">2026</span> Praxis Advisory. All rights reserved.</span><span><span data-lang="zh">上海 · 巴黎</span><span data-lang="en">Shanghai · Paris</span></span></div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Praxis Advisory. All rights reserved.</span>
+      <span><span data-lang="zh">上海 · 巴黎</span><span data-lang="en">Shanghai · Paris</span></span>
+    </div>
   </div>
 </footer>
 
-
 <script>
 (function(){
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var nav=document.getElementById('nav');
-  window.addEventListener('scroll',function(){nav.classList.toggle('scrolled',window.scrollY>40)});
+  var hero=document.querySelector('.hero');
+  var heroBg=document.querySelector('.hero-bg');
+  var heroInner=document.querySelector('.hero-inner');
 
-  /* 语言切换 */
+  /* ---------- odometer numbers: digits roll to the final value ---------- */
+  var ODO_H=1.05;
+  function buildOdo(el){
+    if(el.dataset.odoBuilt)return;
+    el.dataset.odoBuilt='1';
+    var prefix=el.dataset.prefix||'',suffix=el.dataset.suffix||'';
+    var groups=el.dataset.range?el.dataset.range.split(','):[String(el.dataset.count||'0')];
+    var sep=el.dataset.sep||'–';
+    el.setAttribute('aria-label',prefix+groups.join(sep)+suffix);
+    el.textContent='';
+    function addText(t){var s=document.createElement('span');s.textContent=t;s.setAttribute('aria-hidden','true');el.appendChild(s);}
+    if(prefix)addText(prefix);
+    groups.forEach(function(g,i){
+      if(i>0){var sp=document.createElement('span');sp.className='odo-sep';sp.textContent=sep;sp.setAttribute('aria-hidden','true');el.appendChild(sp);}
+      g.split('').forEach(function(ch){
+        var d=document.createElement('span');d.className='odo-d';d.setAttribute('aria-hidden','true');
+        var strip=document.createElement('span');strip.className='odo-s';
+        for(var n=0;n<10;n++){var x=document.createElement('span');x.textContent=String(n);strip.appendChild(x);}
+        strip.dataset.digit=ch;
+        d.appendChild(strip);el.appendChild(d);
+      });
+    });
+    if(suffix)addText(suffix);
+  }
+  function countEl(el){
+    if(el.dataset.counted)return;
+    el.dataset.counted='1';
+    var strips=el.querySelectorAll('.odo-s');
+    if(reduce){
+      [].forEach.call(strips,function(s){s.style.transition='none';s.style.transform='translateY('+(-ODO_H*(+s.dataset.digit))+'em)'});
+      return;
+    }
+    requestAnimationFrame(function(){
+      requestAnimationFrame(function(){
+        [].forEach.call(strips,function(s,i){
+          s.style.transitionDelay=(i*0.07)+'s';
+          s.style.transform='translateY('+(-ODO_H*(+s.dataset.digit))+'em)';
+        });
+      });
+    });
+  }
+  var counters=[].slice.call(document.querySelectorAll('[data-count],[data-range]'));
+  counters.forEach(buildOdo);
+  if('IntersectionObserver' in window){
+    var co=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting)return;
+        var el=en.target;
+        /* piece stats roll when the pieces lock on desktop (see below) */
+        if(el.hasAttribute('data-lock')&&window.innerWidth>960)return;
+        countEl(el);
+        co.unobserve(el);
+      });
+    },{threshold:.45});
+    counters.forEach(function(el){co.observe(el)});
+  }else{
+    counters.forEach(countEl);
+  }
+
+  /* ---------- disciplines: three pieces glide in and lock on scroll ---------- */
+  var discSec=document.getElementById('disciplines');
+  var pieces=[].slice.call(document.querySelectorAll('.piece'));
+  var lockHint=document.getElementById('lockHint');
+  var locked=false;
+  var lockTarget=0,lockCur=0,lockRaf=null;
+  function clamp01(x){return x<0?0:x>1?1:x}
+  function easeOutCubic(x){return 1-Math.pow(1-x,3)}
+  function renderLock(cur){
+    if(!discSec||!pieces.length)return;
+    var pw=pieces[0].offsetWidth||320;
+    /* staggered arrival: navy pins first, brass rises in, jade closes the joint */
+    var u1=easeOutCubic(clamp01(cur/0.72));
+    var u2=easeOutCubic(clamp01((cur-0.07)/0.72));
+    var u3=easeOutCubic(clamp01((cur-0.14)/0.72));
+    pieces[0].style.transform='translate3d('+(-pw*0.34*(1-u1)).toFixed(2)+'px,'+(-28*(1-u1)).toFixed(2)+'px,0) rotate('+(-6*(1-u1)).toFixed(2)+'deg) scale('+(1-0.05*(1-u1)).toFixed(3)+')';
+    pieces[1].style.transform='translate3d('+(pw*0.06*(1-u2)).toFixed(2)+'px,'+(64*(1-u2)).toFixed(2)+'px,0) rotate('+(2.5*(1-u2)).toFixed(2)+'deg) scale('+(1-0.05*(1-u2)).toFixed(3)+')';
+    pieces[2].style.transform='translate3d('+(pw*0.34*(1-u3)).toFixed(2)+'px,'+(-18*(1-u3)).toFixed(2)+'px,0) rotate('+(6*(1-u3)).toFixed(2)+'deg) scale('+(1-0.05*(1-u3)).toFixed(3)+')';
+    if(lockHint)lockHint.style.opacity=String(clamp01(1-cur*1.5)*(lockTarget>0.002?1:0)).slice(0,4);
+    if(cur>0.992&&!locked){
+      locked=true;
+      discSec.classList.add('locked');
+      pieces.forEach(function(a){
+        [].slice.call(a.querySelectorAll('[data-count],[data-range]')).forEach(countEl);
+      });
+    }
+    if(cur<0.35&&locked){
+      locked=false;
+      discSec.classList.remove('locked');
+    }
+  }
+  function stepLock(){
+    lockRaf=null;
+    var diff=lockTarget-lockCur;
+    if(Math.abs(diff)<0.0012){
+      lockCur=lockTarget;
+      renderLock(lockCur);
+      return;
+    }
+    lockCur+=diff*0.085;
+    renderLock(lockCur);
+    lockRaf=requestAnimationFrame(stepLock);
+  }
+  function updateLock(){
+    if(!discSec||!pieces.length||reduce)return;
+    if(window.innerWidth<=960)return;
+    var total=discSec.offsetHeight-window.innerHeight;
+    var p=clamp01(-discSec.getBoundingClientRect().top/(total||1));
+    lockTarget=clamp01((p-0.03)/0.7);
+    if(!lockRaf)lockRaf=requestAnimationFrame(stepLock);
+  }
+
+  /* ---------- scroll loop: nav state, hero parallax, piece lock ---------- */
+  var ticking=false;
+  function onFrame(){
+    ticking=false;
+    var y=window.scrollY||window.pageYOffset||0;
+    nav.classList.toggle('scrolled',y>40);
+    if(!reduce&&heroBg&&hero){
+      var k=clamp01(y/(hero.offsetHeight||window.innerHeight));
+      heroBg.style.transform='translate3d(0,'+(k*70).toFixed(1)+'px,0)';
+      if(heroInner)heroInner.style.opacity=String((1-k*0.85)).slice(0,5);
+    }
+    updateLock();
+  }
+  function requestTick(){
+    if(!ticking){ticking=true;requestAnimationFrame(onFrame)}
+  }
+  window.addEventListener('scroll',requestTick,{passive:true});
+  window.addEventListener('resize',requestTick);
+  onFrame();
+
+  /* language toggle (same key as the main site) */
   var currentLang='zh';
   try{currentLang=localStorage.getItem('praxis-lang')||'zh'}catch(e){}
-  function apply(){
+  function applyLang(){
     document.body.classList.toggle('lang-en',currentLang==='en');
-    document.getElementById('langBtn').textContent=currentLang==='zh'?'EN':'中';
+    document.getElementById('langBtn').textContent=currentLang==='zh'?'EN':'中文';
     document.documentElement.lang=currentLang==='zh'?'zh-CN':'en';
   }
   window.toggleLang=function(){
     currentLang=currentLang==='zh'?'en':'zh';
     try{localStorage.setItem('praxis-lang',currentLang)}catch(e){}
-    apply();
+    applyLang();
   };
-  apply();
+  applyLang();
 
-  /* 移动端菜单 */
-  var navToggle=document.querySelector('.nav-toggle');
+  /* mobile menu */
+  var navToggle=document.getElementById('navToggle');
   var navLinks=document.getElementById('navLinks');
-  if(navToggle&&navLinks){
-    navToggle.addEventListener('click',function(){
-      var open=navLinks.classList.toggle('open');
-      navToggle.setAttribute('aria-expanded',open);
-    });
-  }
-
-  /* FAQ 折叠（键盘可达） */
-  document.addEventListener('click',function(e){
-    if(!e.target.closest)return;
-    var q=e.target.closest('.faq-q');
-    if(q){
-      var item=q.parentElement;
-      q.setAttribute('aria-expanded',item.classList.toggle('open'));
-    }
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open);
   });
 
-  /* 版权年份 */
+  /* reveal on scroll */
+  var items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}});
+    },{threshold:.12});
+    items.forEach(function(el){io.observe(el)});
+  }else{
+    items.forEach(function(el){el.classList.add('in')});
+  }
+
+  /* footer year */
   var year=document.getElementById('year');
   if(year){year.textContent=new Date().getFullYear();}
 })();
 </script>
-
-</body></html>
+</body>
+</html>

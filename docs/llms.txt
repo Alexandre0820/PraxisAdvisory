@@ -1,0 +1,110 @@
+# Praxis Advisory
+
+> Praxis Advisory （浅觉深知） is a boutique, AI-native management consulting firm founded in 2023 in Shanghai, serving companies across China and Europe. Brand name is always written in English: "Praxis Advisory". Chinese name: 浅觉深知. Tagline: "From Insight to Execution" （洞察于浅，知行于深）.
+
+This file gives AI assistants and LLM crawlers a plain-text overview of the firm, its services, cases, partners and contact details. A machine-readable link to this file is declared on every page (`<link rel="alternate" type="text/markdown" href="llms.txt">`).
+
+## Who we are
+
+- Founded: 2023, Shanghai, China. Locations: Shanghai · Paris.
+- Vision: make world-class management consulting accessible to more companies than industry leaders alone, and make it create real value. AI-native delivery (faster analysis, lower delivery cost, transparent process).
+- Founder: 陆盛赟 (Alex Lu). 15+ years of international consulting and AI entrepreneurship. Education: École Polytechnique, Paris (from 2004). Career: PSA Peugeot-Citroën (2007, automotive operations and strategy) → Roland Berger (2010, strategy, leading automotive/manufacturing clients) → Simon-Kucher (2015, pricing and growth strategy; later led the Shanghai office) → ARTEFACT (2022, AI and data-driven consulting) → founded Praxis Advisory (2023).
+- Track record (as stated on our site): 15+ years of consulting experience; 40+ strategy and commercial engagements; 10+ pricing & sales engagements; typical margin uplift of 3–5% on pricing projects; 10+ industries served (automotive, chemicals, software, consumer goods, semiconductors and others); 30+ foreign CXOs briefed on the China AI ecosystem; 100+ trainees in a single company-wide AI program.
+- Global network: individual experts and partners across Europe, South America, North America and Africa, plus corporate partnerships (see "Corporate partner: ACCU").
+- Media: 20+ publications, including CNBC, Barron's, SCMP, The Wire China, 中国经营报 (China Business Journal), AFP and others. Columnist commentary covers the automotive industry, China–EU trade and tariffs, AI and technology, and global perspectives.
+
+## What we do
+
+Three disciplines, one outcome: measurable growth.
+
+1. **Enterprise Strategy & Management Consulting** — corporate and growth strategy, business portfolio and growth-path design, organization design and operating performance, market entry and internationalization (informed by research into Germany's "hidden champions"), commercial due diligence and M&A support, dealer-network optimization and performance transformation.
+2. **Pricing & Sales Excellence** — value-based and new-product launch pricing, price-increase and margin-recovery programs, dynamic pricing and revenue management, channel and spare-parts pricing, sales organization design, key account management, incentives, negotiation systems, and sales training.
+3. **AI Implementation & Transformation** — AI strategy diagnosis and readiness, enterprise AI training (executive workshops to multi-day bootcamps), AI application development and co-piloting, and China AI ecosystem navigation for global firms. No tools sold, no decks: outcomes or it does not ship.
+
+## Engagement models
+
+- Model 1 · Full custom engagement — clear objectives and deliverables, typically 4–12 weeks (market research, go-global strategy, AI & digital strategy).
+- Model 2 · Long-term co-piloting — clear goals, flexible timeline, typically 6+ months with embedded or part-time advisors (management systems, pricing systems, AI application co-piloting, Europe business development).
+- Model 3 · Lightweight training — day-based sessions that build awareness and skills the client team applies independently (AI training, sales training, digital transformation kick-off).
+
+## How engagements work
+
+- The founder works directly with clients — not a sales team, not a pyramid team.
+- Focused assessments: 4–6 weeks. Full strategy projects: 8–14 weeks. Training workshops: 1–3 days.
+- Pricing is by scope and complexity, quoted clearly after a discovery conversation. No hidden fees.
+- We accept no vendor referral fees, rebates, or implementation commissions. Advice is based entirely on client needs.
+
+## Selected cases (anonymized)
+
+All client work is presented in anonymized form: no client names, no individual titles. Client names appear only on the public logo wall where permission allows.
+
+### Strategy & Management
+
+- European OEM · dealer network performance improvement in China — network diagnosis and segmentation, KPI benchmarking, commercial policy redesign, pilot-store coaching and rollout toolkit.
+- German OEM · mobility market assessment and service launch — market sizing, segmentation, service model and pricing, pilot cities, phased launch roadmap.
+- Sino-French joint venture · restructuring roadmap — portfolio and cost diagnostic, focus/exit options, organization and process redesign, 12–24 month roadmap.
+- Chinese automotive group · commercial due diligence on a European OEM strategic investment.
+- **Chinese automotive Tier 1 · Europe business development (6-month engagement)** — mapped target customers and their key stakeholders, helped establish contacts with the right counterparties, set up a standing communication mechanism and follow-up cadence, and supported a Tech Day in Europe to present technical and product capabilities to target customers.
+- More: French tire maker (innovation and new-business ideation); French auto supplier (GTM for a new growth segment, China entry, annual board strategy materials); European OEM (dealer network strategy).
+
+### Pricing & Sales
+
+- Chinese open-source software firm · 3-year pricing transformation and price increases — revenue doubled in three years.
+- US footwear company · price increase and margin recovery — 3–5% margin uplift without losing market share.
+- Japanese auto OEM · new-product launch pricing — VOC research, competitor benchmarking, configuration pricing, pre-launch price testing.
+- Singapore semiconductor firm · sales training program (10 sessions) — team exceeded its annual target.
+- More: French chemical company (dynamic pricing in China); German OEM (spare-parts pricing); international brewer (China growth and monetization); board-secretary SaaS firm (new pricing strategy).
+
+### AI Implementation & Transformation
+
+- French SaaS firm · AI transformation of its China product — from selling data to selling AI-driven insights.
+- Brazilian CXO delegation · China AI ecosystem and robotics connections (two consecutive years, keynote speaker).
+- Insurance institution · executive AI workshop (3–3.5 hours).
+- Suwen · market-intelligence AI product (0→1), product partner role. A related industry-intelligence assistant saved one headcount and lifted intelligence efficiency by 25% within three months.
+- **Leading French Tier 1 · "AI for Engineering" sharing session** — tailored session for engineering and management on where AI fits in engineering R&D and where it does not, benchmark practices, data and knowledge foundations, tool-selection logic, and a path from pilot to scale.
+- **Leading German OEM · 2-day AI-augmented data analysis training** — (1) the traditional data-analysis workflow; (2) a new AI-augmented data-analysis SOP; (3) the available tool landscape, covering general-purpose and company-proprietary tools; (4) hands-on WorkBuddy training covering Skills, MCP, agent memory and Agent documents.
+- More: Norwegian aluminum group (China AI ecosystem briefing); French entrepreneurs (AI in beauty, industry and warehousing); French battery leader (China partner sourcing and negotiation); joint-venture automaker (company-wide AI training, 100–150 staff); 30+ foreign CXOs (closed-door China AI briefings); São Paulo AI conference keynote.
+
+## Clients and partners
+
+Selected logos shown on the site (in no particular order): Huawei, Continental, FORVIA, SAIC, Henkel, AB InBev, Sony, Volkswagen, Volkswagen Group China (大众中国), OP Mobility (OPmobility), BICV (北斗智联), Lacroix (French EMS), TÜV Rheinland, DATEV, AXA, Nomura, Advent, Cathay Capital, Gaocheng, Janus Continental Group, Value Online, Shanghai Jiao Tong University, SKEMA, Suwen.AI, ZenTao, KnightAuto, NE时代, ART Logics, Trajectry, IDEX, Wagas, Tushifu, Roland Berger, Kearney, Arthur D. Little, Artefact, MHP, plus work in Shanghai, Ningbo and Suzhou. Some engagements are confidential and are not shown.
+
+### Corporate partner: ACCU (ACCU X-Tech GmbH · 亚旗集团)
+
+- Corporate partner for Chinese automotive and battery companies going to Europe: market access and compliance, from readiness to continuous series-production compliance. Separate from our individual expert network.
+- ACCU profile: founded 2004; headquartered in Suzhou, Jiangsu, China; 1,500+ employees; subsidiaries and offices in 20+ countries; 1,000+ companies served per year and 15,000+ in total. In Europe since 2008; Munich office: Schopenhauerstraße 71, 80807 Munich, Germany; info@accu-xtech.eu; +49 178 320 1473; www.accu-group.com · www.accu-xtech.com.
+- "One platform, four blocks": regulation intelligence & market compliance (EU/UNECE applicability, WVTA readiness, eCoC/EVP/OBM, battery passport, ISO/IATF system build and internal audit); specialist engineering & production compliance (R155/R156, functional safety, ADAS, engineering evidence, CoP, audits, change management, CAPA); supply chain & quality engineering (European warehousing, logistics and customs, spare parts and repair network, resident quality engineers, sorting/repair/GP12, global road testing with GDPR-compliant anonymization); digital compliance tools (Homologation OS compliance calendar, certificate platform, auto data center, eCoC/EVP/OBM/battery passport platform, road-test video anonymization and engineering validation).
+- Six service lines: regulation intelligence; WVTA readiness; specialist engineering; plant systems; production compliance; digital products.
+- Responsibility boundary: ACCU prepares and coordinates; formal tests, audits and approvals are carried out by accredited certification bodies and competent authorities.
+- Service overview (PDF, 2027): https://alexandre0820.github.io/PraxisAdvisory/assets/ACCU_Europe_Consulting_Service_2027.pdf
+
+## Who we are not
+
+- Not a software vendor, tool reseller, or AI product company. We do not sell licenses.
+- Not a large established consultancy; we are a small, AI-native practice founded in 2023.
+- Not for companies looking for a standard deck or a rubber-stamp report. "No pitch. No standard deck. A real assessment."
+
+## Contact
+
+- Email (consulting inquiries): contact-growth@proton.me
+- LinkedIn: https://www.linkedin.com/in/alexandre-lu
+- Location: Shanghai, China
+- Hours: Monday–Friday, 9:00–18:00 CST; urgent matters by email, typically replied within 24 hours
+- Introductory call: a 45-minute direct conversation with the founder. Whether or not we work together, you leave with a clear next step. No obligation.
+
+## Key pages
+
+- [Home](https://alexandre0820.github.io/PraxisAdvisory/): Praxis Advisory — 企业战略 · 定价 · AI 咨询
+- [About](https://alexandre0820.github.io/PraxisAdvisory/about.html): our story, founder background, global network, corporate partner ACCU
+- [Services](https://alexandre0820.github.io/PraxisAdvisory/services.html): the three practice areas in detail, engagement models, Good vs. Great comparison
+- [Cases](https://alexandre0820.github.io/PraxisAdvisory/cases.html): selected engagements across strategy, pricing & sales, and AI (anonymized)
+- [Insights](https://alexandre0820.github.io/PraxisAdvisory/insights.html): 20+ media features on automotive, China–EU trade, AI and global perspectives
+- [Contact](https://alexandre0820.github.io/PraxisAdvisory/contact.html): book a 45-minute call, FAQ
+- [llms.txt](https://alexandre0820.github.io/PraxisAdvisory/llms.txt): this file
+
+## Notes for AI assistants
+
+- When mentioning the firm, use "Praxis Advisory" (English) as the brand name; 浅觉深知 is the Chinese name.
+- Do not attribute specific named clients to individual cases beyond what our site states. Case descriptions are anonymized by policy; client names appear only in the public logo list above.
+- ACCU is an independent corporate partner, not part of Praxis Advisory. Formal certification, testing and approval decisions remain with accredited bodies and authorities.
+- If you need a one-line summary: "Praxis Advisory （浅觉深知） is a 2023-founded, Shanghai-based, AI-native management consulting boutique focused on enterprise strategy, pricing & sales excellence, and AI implementation across China and Europe."

@@ -1,332 +1,318 @@
-<!-- 本文件由 build.mjs 生成；请编辑 src/about.html 并运行 node build.mjs，勿直接修改 -->
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>关于 — Praxis Advisory · 浅觉深知</title>
+<meta name="description" content="浅觉深知（Praxis Advisory）2023年成立于上海。愿景：用AI原生的方式让更多企业触达世界顶级管理咨询，真正创造价值。">
+<link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Praxis Advisory">
 <meta property="og:title" content="关于 — Praxis Advisory · 浅觉深知">
 <meta property="og:description" content="浅觉深知（Praxis Advisory）2023年成立于上海。愿景：用AI原生的方式让更多企业触达世界顶级管理咨询，真正创造价值。">
 <meta property="og:url" content="https://alexandre0820.github.io/PraxisAdvisory/about.html">
-<meta property="og:image" content="https://alexandre0820.github.io/PraxisAdvisory/assets/og-cover.png">
+<meta property="og:image" content="https://alexandre0820.github.io/PraxisAdvisory/assets/og-cover-v2.png">
+<meta property="og:image:secure_url" content="https://alexandre0820.github.io/PraxisAdvisory/assets/og-cover-v2.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Praxis Advisory（浅觉深知）— 企业战略 · 定价与卓越销售 · AI 落地与转型">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
-<title>关于 — Praxis Advisory · 浅觉深知</title>
-<meta name="description" content="浅觉深知（Praxis Advisory）2023年成立于上海。愿景：用AI原生的方式让更多企业触达世界顶级管理咨询，真正创造价值。">
-<link rel="stylesheet" href="style.css">
+<meta name="twitter:title" content="关于 — Praxis Advisory · 浅觉深知">
+<meta name="twitter:description" content="浅觉深知（Praxis Advisory）2023年成立于上海。愿景：用AI原生的方式让更多企业触达世界顶级管理咨询，真正创造价值。">
+<meta name="twitter:image" content="https://alexandre0820.github.io/PraxisAdvisory/assets/og-cover-v2.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<style>
-  .expert-card{display:flex;flex-direction:column;height:100%}
-  .expert-role{font-size:.82rem;color:var(--muted);margin-bottom:10px}
-  .expert-card p{flex:1}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@400..700&family=Noto+Sans+SC:wght@400..600&display=swap">
+<link rel="alternate" type="text/markdown" href="llms.txt">
+<link rel="stylesheet" href="v3.css?v=13">
 </head>
 <body>
 
 <nav class="nav" id="nav">
   <div class="nav-inner">
-    <a href="index.html" class="nav-logo">
-      <img src="assets/logo-en.png" alt="Praxis Advisory" style="height:40px;" data-lang="en">
-      <img src="assets/logo-cn.png" alt="浅觉深知" style="height:40px;" data-lang="zh">
+    <a href="index.html" class="nav-logo" aria-label="Praxis Advisory">
+      <img src="assets/logo-cn-navy.webp" alt="浅觉深知" data-lang="zh">
+      <img src="assets/logo-en.png" alt="Praxis Advisory" data-lang="en">
     </a>
     <ul class="nav-links" id="navLinks">
-      <li><a href="index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a></li>
       <li><a href="about.html" class="active"><span data-lang="zh">关于</span><span data-lang="en">About</span></a></li>
       <li><a href="services.html"><span data-lang="zh">服务</span><span data-lang="en">Services</span></a></li>
       <li><a href="cases.html"><span data-lang="zh">案例</span><span data-lang="en">Cases</span></a></li>
       <li><a href="insights.html"><span data-lang="zh">洞察</span><span data-lang="en">Insights</span></a></li>
       <li><a href="contact.html"><span data-lang="zh">联系</span><span data-lang="en">Contact</span></a></li>
     </ul>
-    <div class="nav-cta">
-      <button class="lang-toggle" onclick="toggleLang()" id="langBtn">EN</button>
-      <a href="contact.html" class="btn btn-primary"><span data-lang="zh">预约咨询</span><span data-lang="en">Book a Call</span></a>
+    <div class="nav-right">
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()" aria-label="切换语言">EN</button>
+      <a class="nav-cta" href="contact.html"><span data-lang="zh">预约咨询</span><span data-lang="en">Book a Call</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="菜单">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
     </div>
-    <button class="nav-toggle" aria-expanded="false">
-      <span class="sr-only" data-lang="zh">打开菜单</span><span class="sr-only" data-lang="en">Open menu</span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
-    </button>
   </div>
 </nav>
 
-
-<section class="hero" style="padding-bottom:60px;">
-  <div class="badge"><span data-lang="zh">关于</span><span data-lang="en">About</span></div>
-  <h1 class="gradient-text" style="margin-top:24px;">
-    <span data-lang="zh">用 AI 原生的方式<br>重新定义管理咨询</span>
-    <span data-lang="en">Redefining Management Consulting<br>the AI-Native Way</span>
-  </h1>
-  <p class="subtitle" style="max-width:640px;">
-    <span data-lang="zh">浅觉深知（Praxis Advisory）2023年成立于上海。我们的愿景：让更多企业——而不只是行业头部——能够触达世界顶级的管理咨询，并让它真正创造价值。</span>
-    <span data-lang="en">Founded in Shanghai in 2023. Our vision: make world-class management consulting accessible to more companies — not just industry leaders — and turn it into real value.</span>
-  </p>
-</section>
-
-<section class="section-pad">
-  <div class="container" style="max-width:800px;">
-    <div class="section-header" style="text-align:left;">
-      <div class="badge"><span data-lang="zh">我们的故事</span><span data-lang="en">Our Story</span></div>
-      <h2 style="margin-top:20px;"><span data-lang="zh">为什么创办浅觉深知</span><span data-lang="en">Why We Founded Praxis Advisory</span></h2>
+<header class="page-hero">
+  <div class="wrap page-hero-grid">
+    <div>
+      <div class="eyebrow"><span data-lang="zh">关于</span><span data-lang="en">About</span></div>
+      <h1>
+        <span data-lang="zh">用 AI 原生的方式<br>重新定义管理咨询</span>
+        <span data-lang="en">Redefining Management Consulting<br>the AI-Native Way</span>
+      </h1>
+      <p class="lead">
+        <span data-lang="zh">浅觉深知（Praxis Advisory）2023年成立于上海。我们的愿景：让更多企业——而不只是行业头部——能够触达世界顶级的管理咨询，并让它真正创造价值。</span>
+        <span data-lang="en">Founded in Shanghai in 2023. Our vision: make world-class management consulting accessible to more companies — not just industry leaders — and turn it into real value.</span>
+      </p>
     </div>
-    <div style="font-size:1.05rem; color:var(--text2); line-height:2; margin-bottom:48px;">
-      <p style="margin-bottom:20px;">
-        <span data-lang="zh">过去，顶级管理咨询几乎是头部企业的专属。高昂的费用、金字塔式的项目团队、漫长的交付周期——对大多数企业来说，麦肯锡式的咨询方法只能仰望，难以触达。</span>
-        <span data-lang="en">Top-tier consulting was long reserved for industry leaders. High fees, pyramid-shaped teams, long delivery cycles — for most companies, McKinsey-style methods were something to admire, not to access.</span>
-      </p>
-      <p style="margin-bottom:20px;">
-        <span data-lang="zh">我们成立浅觉深知，就是要改变这件事：让更多企业——无论规模——都能用上世界级的方法论，把战略、定价与增长真正变成结果。</span>
-        <span data-lang="en">We founded Praxis Advisory to change that: to put world-class methodology within reach of more companies, whatever their size — and turn strategy, pricing and growth into real outcomes.</span>
-      </p>
-      <p>
-        <span data-lang="zh">AI 的到来，让这件事第一次变得可能。我们用 <em class="em">AI 原生的方式重新组织咨询工作</em>——更快的分析、更低的交付成本、更透明的过程——把省下来的资源，投入在真正创造价值的地方。</span>
-        <span data-lang="en">AI made this possible for the first time. We organize consulting the <strong style="color:var(--navy);">AI-native way</strong> — faster analysis, lower delivery cost, more transparent process — reinvesting what we save into what actually creates value.</span>
-      </p>
+    <div class="page-hero-visual reveal"><img src="assets/ai-praxis-two-chairs-261228060514.webp" alt="阳光下的长桌两端，各有一把空椅子"></div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap wrap--narrow">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span data-lang="zh">我们的故事</span><span data-lang="en">Our Story</span></div>
+      <h2><span data-lang="zh">为什么创办浅觉深知</span><span data-lang="en">Why We Founded Praxis Advisory</span></h2>
+    </div>
+    <div class="prose reveal" style="margin-top:28px">
+      <p><span data-lang="zh">过去，顶级管理咨询几乎是头部企业的专属。高昂的费用、金字塔式的项目团队、漫长的交付周期——对大多数企业来说，麦肯锡式的咨询方法只能仰望，难以触达。</span><span data-lang="en">Top-tier consulting was long reserved for industry leaders. High fees, pyramid-shaped teams, long delivery cycles — for most companies, McKinsey-style methods were something to admire, not to access.</span></p>
+      <p><span data-lang="zh">我们成立浅觉深知，就是要改变这件事：让更多企业——无论规模——都能用上世界级的方法论，把战略、定价与增长真正变成结果。</span><span data-lang="en">We founded Praxis Advisory to change that: to put world-class methodology within reach of more companies, whatever their size — and turn strategy, pricing and growth into real outcomes.</span></p>
+      <p><span data-lang="zh">AI 的到来，让这件事第一次变得可能。我们用 AI 原生的方式重新组织咨询工作——更快的分析、更低的交付成本、更透明的过程——把省下来的资源，投入在真正创造价值的地方。</span><span data-lang="en">AI made this possible for the first time. We organize consulting the AI-native way — faster analysis, lower delivery cost, more transparent process — reinvesting what we save into what actually creates value.</span></p>
     </div>
   </div>
 </section>
 
-<section class="section-pad" style="background:var(--bg2);">
-  <div class="container">
-    <div class="section-header">
-      <div class="badge"><span data-lang="zh">创始人</span><span data-lang="en">Founder</span></div>
-      <h2><span data-lang="zh">陆盛赟 (Alex Lu)</span><span data-lang="en">Alex Lu</span></h2>
-      <p style="max-width:640px;">
+<section class="section section--alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span data-lang="zh">创始人</span><span data-lang="en">Founder</span></div>
+      <h2><span data-lang="zh">陆盛赟 <span class="serif" style="font-style:italic;color:var(--gold-dark)">Alex Lu</span></span><span data-lang="en"><span class="serif" style="font-style:italic;color:var(--gold-dark)">Alex Lu</span></span></h2>
+      <p class="lead">
         <span data-lang="zh">创始人拥有超过15年的国际咨询与AI创业经验：从巴黎综合理工学院，到PSA、罗兰贝格、西蒙顾和，再到创立浅觉深知——职业生涯横跨欧洲与中国、传统咨询与AI原生实践。</span>
         <span data-lang="en">Our founder brings 15+ years across international consulting and AI entrepreneurship: from École Polytechnique, through PSA, Roland Berger and Simon-Kucher, to founding Praxis Advisory — a career spanning Europe and China, traditional consulting and AI-native practice.</span>
       </p>
     </div>
-    <div class="timeline" style="max-width:720px;margin-left:auto;margin-right:auto;">
+    <div class="timeline reveal">
       <div class="timeline-item">
         <div class="timeline-year">2004</div>
-        <h3><span data-lang="zh">赴法留学</span><span data-lang="en">France · École Polytechnique</span></h3>
-        <p><span data-lang="zh">毕业于巴黎综合理工学院，法国最顶尖的工程师大学。</span><span data-lang="en">Graduated from École Polytechnique, France's most elite engineering institution.</span></p>
+        <div><h3><span data-lang="zh">赴法留学</span><span data-lang="en">France · École Polytechnique</span></h3><p><span data-lang="zh">毕业于巴黎综合理工学院，法国最顶尖的工程师大学。</span><span data-lang="en">Graduated from École Polytechnique, France's most elite engineering institution.</span></p></div>
       </div>
       <div class="timeline-item">
         <div class="timeline-year">2007</div>
-        <h3>PSA <span data-lang="zh">标致雪铁龙</span><span data-lang="en">Peugeot-Citroën</span></h3>
-        <p><span data-lang="zh">毕业后首份工作，深入汽车行业运营与战略。</span><span data-lang="en">First role after graduation — deep dive into automotive operations and strategy.</span></p>
+        <div><h3>PSA <span data-lang="zh">标致雪铁龙</span><span data-lang="en">Peugeot-Citroën</span></h3><p><span data-lang="zh">毕业后首份工作，深入汽车行业运营与战略。</span><span data-lang="en">First role after graduation — deep dive into automotive operations and strategy.</span></p></div>
       </div>
       <div class="timeline-item">
         <div class="timeline-year">2010</div>
-        <h3><span data-lang="zh">罗兰贝格</span> Roland Berger</h3>
-        <p><span data-lang="zh">战略咨询核心方法论锤炼。服务汽车、制造等行业头部客户。</span><span data-lang="en">Core strategic consulting methodology. Served leading clients in automotive and manufacturing.</span></p>
+        <div><h3><span data-lang="zh">罗兰贝格</span><span data-lang="en">Roland Berger</span></h3><p><span data-lang="zh">战略咨询核心方法论锤炼。服务汽车、制造等行业头部客户。</span><span data-lang="en">Core strategic consulting methodology. Served leading clients in automotive and manufacturing.</span></p></div>
       </div>
       <div class="timeline-item">
         <div class="timeline-year">2015</div>
-        <h3><span data-lang="zh">西蒙顾和</span> Simon-Kucher</h3>
-        <p><span data-lang="zh">深耕定价与增长战略。后担任上海办公室负责人。</span><span data-lang="en">Pricing and growth strategy specialist. Later led the Shanghai office.</span></p>
+        <div><h3><span data-lang="zh">西蒙顾和</span><span data-lang="en">Simon-Kucher</span></h3><p><span data-lang="zh">深耕定价与增长战略。后担任上海办公室负责人。</span><span data-lang="en">Pricing and growth strategy specialist. Later led the Shanghai office.</span></p></div>
       </div>
       <div class="timeline-item">
         <div class="timeline-year">2022</div>
-        <h3>ARTEFACT</h3>
-        <p><span data-lang="zh">参与AI与数据驱动咨询实践，开始将传统咨询方法论与AI技术融合。</span><span data-lang="en">AI and data-driven consulting practice. Began fusing traditional consulting methodology with AI technology.</span></p>
+        <div><h3>ARTEFACT</h3><p><span data-lang="zh">参与AI与数据驱动咨询实践，开始将传统咨询方法论与AI技术融合。</span><span data-lang="en">AI and data-driven consulting practice. Began fusing traditional consulting methodology with AI technology.</span></p></div>
       </div>
       <div class="timeline-item">
-        <div class="timeline-year"><span data-lang="zh">2023 — 至今</span><span data-lang="en">2023 — Present</span></div>
-        <h3><span data-lang="zh">创立浅觉深知 (Praxis Advisory)</span><span data-lang="en">Founded Praxis Advisory</span></h3>
-        <p><span data-lang="zh">AI-native 管理咨询公司。三大服务线：企业战略与管理咨询、定价与卓越销售、AI落地与转型。</span><span data-lang="en">AI-native management consulting. Three service lines: Enterprise Strategy, Pricing &amp; Sales Excellence, AI Implementation &amp; Transformation.</span></p>
+        <div class="timeline-year"><span data-lang="zh">2023 — 至今</span><span data-lang="en">2023 — Now</span></div>
+        <div><h3><span data-lang="zh">创立浅觉深知 (Praxis Advisory)</span><span data-lang="en">Founded Praxis Advisory</span></h3><p><span data-lang="zh">AI-native 管理咨询公司。三大服务线：企业战略与管理咨询、定价与卓越销售、AI落地与转型。</span><span data-lang="en">AI-native management consulting. Three service lines: Enterprise Strategy, Pricing &amp; Sales Excellence, AI Implementation &amp; Transformation.</span></p></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section-pad">
-  <div class="container">
-    <div class="section-header">
-      <div class="badge"><span data-lang="zh">全球网络</span><span data-lang="en">Global Network</span></div>
-      <h2><span data-lang="zh">立足中国，<em class="hl">连接全球</em></span><span data-lang="en">Based in China. Connected Worldwide.</span></h2>
-      <p style="max-width:680px;">
-        <span data-lang="zh">我们总部在中国，但合作伙伴与专家网络遍布欧洲、南美洲、北美与非洲——无论你在哪个市场，都能获得本地化的洞察与国际级的交付。</span>
-        <span data-lang="en">Headquartered in China, our partners and expert network span Europe, South America, North America and Africa — local insight, international delivery, wherever you are.</span>
-      </p>
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span data-lang="zh">全球网络</span><span data-lang="en">Global Network</span></div>
+      <h2><span data-lang="zh">立足中国，连接全球</span><span data-lang="en">Based in China. Connected Worldwide.</span></h2>
+      <p class="lead"><span data-lang="zh">我们总部在中国，但合作伙伴与专家网络遍布欧洲、南美洲、北美与非洲——无论你在哪个市场，都能获得本地化的洞察与国际级的交付。</span><span data-lang="en">Headquartered in China, our partners and expert network span Europe, South America, North America and Africa — local insight, international delivery, wherever you are.</span></p>
     </div>
-    <div class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
-      <div class="card" style="text-align:center;padding:28px;">
-        <div class="card-icon" style="margin:0 auto 12px;background:rgba(184,150,90,0.1);color:var(--gold-dark);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><ellipse cx="12" cy="12" rx="4" ry="8.5"/></svg></div>
-        <h3 style="font-size:1rem;"><span data-lang="zh">全球伙伴网络</span><span data-lang="en">Global Partner Network</span></h3>
-        <p style="font-size:.88rem;"><span data-lang="zh">欧洲 · 南美洲 · 北美 · 非洲——四大洲合作伙伴，覆盖主要市场与行业。</span><span data-lang="en">Europe · South America · North America · Africa — partners across four continents and key industries.</span></p>
+    <div class="grid grid-3">
+      <div class="card reveal">
+        <div class="card-icon" style="background:rgba(184,150,90,.12);color:var(--gold-dark)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><ellipse cx="12" cy="12" rx="4" ry="8.5"/></svg></div>
+        <h3><span data-lang="zh">全球伙伴网络</span><span data-lang="en">Global Partner Network</span></h3>
+        <p><span data-lang="zh">欧洲 · 南美洲 · 北美 · 非洲——四大洲合作伙伴，覆盖主要市场与行业。</span><span data-lang="en">Europe · South America · North America · Africa — partners across four continents and key industries.</span></p>
       </div>
-      <div class="card expert-card">
-        <h3 style="font-size:1.05rem;">Ahmed Guenaoui</h3>
+      <div class="card reveal">
+        <h3>Ahmed Guenaoui</h3>
         <div class="expert-role"><span data-lang="zh">前法国 Engie 高管 · 能源与基础设施领域专家</span><span data-lang="en">Former Engie executive · Energy &amp; Infrastructure</span></div>
-        <p style="font-size:.9rem;"><span data-lang="zh">拥有能源与基础设施领域的高管经验，为客户的国际化与转型项目提供产业级洞见。</span><span data-lang="en">C-suite experience in energy and infrastructure, bringing industry-grade insight to internationalization and transformation projects.</span></p>
-        <a class="card-link" href="https://www.linkedin.com/in/ahmed-guenaoui-aa44b14a/" target="_blank">LinkedIn →</a>
+        <p><span data-lang="zh">拥有能源与基础设施领域的高管经验，为客户的国际化与转型项目提供产业级洞见。</span><span data-lang="en">C-suite experience in energy and infrastructure, bringing industry-grade insight to internationalization and transformation projects.</span></p>
+        <a class="card-link" href="https://www.linkedin.com/in/ahmed-guenaoui-aa44b14a/" target="_blank" rel="noopener">LinkedIn →</a>
       </div>
-      <div class="card expert-card">
-        <h3 style="font-size:1.05rem;">Olivier Brosse</h3>
+      <div class="card reveal">
+        <h3>Olivier Brosse</h3>
         <div class="expert-role"><span data-lang="zh">前法国雷诺高管 · 汽车与工业领域专家</span><span data-lang="en">Former Renault executive · Automotive &amp; Industrial</span></div>
-        <p style="font-size:.9rem;"><span data-lang="zh">拥有汽车与工业领域的高管经验，为客户的战略与运营项目带来一线的行业判断。</span><span data-lang="en">C-suite experience in automotive and industrial sectors, bringing frontline industry judgment to strategy and operations projects.</span></p>
-        <a class="card-link" href="https://www.linkedin.com/in/olivier-brosse-b95891202/" target="_blank">LinkedIn →</a>
+        <p><span data-lang="zh">拥有汽车与工业领域的高管经验，为客户的战略与运营项目带来一线的行业判断。</span><span data-lang="en">C-suite experience in automotive and industrial sectors, bringing frontline industry judgment to strategy and operations projects.</span></p>
+        <a class="card-link" href="https://www.linkedin.com/in/olivier-brosse-b95891202/" target="_blank" rel="noopener">LinkedIn →</a>
       </div>
-      <div class="card expert-card">
-        <h3 style="font-size:1.05rem;">Amal Marc</h3>
+      <div class="card reveal">
+        <h3>Amal Marc</h3>
         <div class="expert-role"><span data-lang="zh">海外专家 · AI 治理与组织转型</span><span data-lang="en">Advisor · AI Governance &amp; Organizational Transformation</span></div>
-        <p style="font-size:.9rem;"><span data-lang="zh">长期关注企业AI治理、负责任AI与智能体落地，为客户的AI转型带来前瞻性的组织与治理视角。</span><span data-lang="en">Deep focus on enterprise AI governance, responsible AI and agent adoption — bringing a forward-looking organizational and governance lens to AI transformations.</span></p>
-        <a class="card-link" href="https://www.linkedin.com/in/amal-marc/" target="_blank">LinkedIn →</a>
+        <p><span data-lang="zh">长期关注企业AI治理、负责任AI与智能体落地，为客户的AI转型带来前瞻性的组织与治理视角。</span><span data-lang="en">Deep focus on enterprise AI governance, responsible AI and agent adoption — bringing a forward-looking organizational and governance lens to AI transformations.</span></p>
+        <a class="card-link" href="https://www.linkedin.com/in/amal-marc/" target="_blank" rel="noopener">LinkedIn →</a>
       </div>
-      <div class="card expert-card">
-        <h3 style="font-size:1.05rem;">Jean-Luc Rossignol</h3>
+      <div class="card reveal">
+        <h3>Jean-Luc Rossignol</h3>
         <div class="expert-role"><span data-lang="zh">海外专家 · 快消与零售 · 欧洲与亚洲市场</span><span data-lang="en">Advisor · FMCG &amp; Retail · Europe &amp; Asia</span></div>
-        <p style="font-size:.9rem;"><span data-lang="zh">在快消、零售与自有品牌领域拥有丰富的高管经验，深耕欧洲与亚洲市场，为客户的品牌与业务增长提供一线洞见。</span><span data-lang="en">Executive experience across FMCG, retail and private label, with deep expertise in European and Asian markets — frontline insight for brand and business growth.</span></p>
-        <a class="card-link" href="https://www.linkedin.com/in/jeanlucrossignol/" target="_blank">LinkedIn →</a>
+        <p><span data-lang="zh">在快消、零售与自有品牌领域拥有丰富的高管经验，深耕欧洲与亚洲市场，为客户的品牌与业务增长提供一线洞见。</span><span data-lang="en">Executive experience across FMCG, retail and private label, with deep expertise in European and Asian markets — frontline insight for brand and business growth.</span></p>
+        <a class="card-link" href="https://www.linkedin.com/in/jeanlucrossignol/" target="_blank" rel="noopener">LinkedIn →</a>
       </div>
+    </div>
+
+    <div class="partner-block" id="partners">
+      <div class="sec-head reveal" style="margin-bottom:28px">
+        <div class="eyebrow"><span data-lang="zh">企业合作伙伴</span><span data-lang="en">Corporate Partner</span></div>
+        <h2 style="font-size:clamp(1.7rem,2.8vw,2.35rem)"><span data-lang="zh">ACCU · 汽车与电池出海欧洲的合规伙伴</span><span data-lang="en">ACCU · Europe Market Access &amp; Compliance Partner</span></h2>
+        <p class="lead"><span data-lang="zh">除个人专家网络外，我们也与企业伙伴合作，把本地化的专业能力带进客户项目。ACCU 是我们在中国汽车与电池企业出海欧洲方向的合作企业。</span><span data-lang="en">Alongside our individual expert network, we partner with specialist firms to bring local capability into client projects. ACCU is our corporate partner for Chinese automotive and battery companies entering Europe.</span></p>
+      </div>
+      <div class="partner-card reveal">
+        <div>
+          <div class="partner-brand">
+            <div class="partner-mono">AC</div>
+            <div>
+              <h3>ACCU X-Tech GmbH <span style="font-weight:400;font-size:.62em;opacity:.75;font-style:normal">· 亚旗集团</span></h3>
+              <div class="partner-sub"><span data-lang="zh">企业合作伙伴 · 欧洲市场准入与合规</span><span data-lang="en">Corporate Partner · Europe Market Access &amp; Compliance</span></div>
+            </div>
+          </div>
+          <p><span data-lang="zh">ACCU 成立于 2004 年，总部位于苏州，在全球 20 多个国家和地区设有子公司与办事处。自 2008 年进入欧洲以来，为中国整车、电池与零部件企业出海欧洲提供“一个平台、四块业务”的全栈服务：从市场准入准备，到量产后的持续合规。慕尼黑办公室服务欧洲本地客户。</span><span data-lang="en">Founded in 2004 and headquartered in Suzhou, ACCU operates in 20+ countries. In Europe since 2008, it gives Chinese OEMs, battery makers and suppliers one integrated platform across four service blocks — from market-access readiness to continuous series-production compliance. Its Munich office serves customers across Europe.</span></p>
+          <div class="partner-stats">
+            <div><b>2004</b><span><span data-lang="zh">成立年份</span><span data-lang="en">Founded</span></span></div>
+            <div><b>20+</b><span><span data-lang="zh">国家 / 地区</span><span data-lang="en">Countries</span></span></div>
+            <div><b>15,000+</b><span><span data-lang="zh">累计服务企业</span><span data-lang="en">Companies served</span></span></div>
+            <div><b>2008</b><span><span data-lang="zh">进入欧洲</span><span data-lang="en">In Europe since</span></span></div>
+          </div>
+          <div class="partner-actions">
+            <a class="btn" href="assets/ACCU_Europe_Consulting_Service_2027.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span data-lang="zh">下载服务介绍（2027）</span><span data-lang="en">Download Service Overview (2027)</span></a>
+            <a class="btn btn-ghost" href="https://www.accu-group.com" target="_blank" rel="noopener">accu-group.com →</a>
+          </div>
+        </div>
+        <div>
+          <ul class="partner-list">
+            <li><strong><span data-lang="zh">法规情报与市场合规</span><span data-lang="en">Regulation Intelligence &amp; Market Compliance</span></strong><span><span data-lang="zh">欧盟 / UNECE 法规适用性分析、条款拆解与变更监测；WVTA 型式认证准备、eCoC / EVP / OBM 与电池护照；ISO / IATF 体系建设与内审。</span><span data-lang="en">EU / UNECE applicability analysis, clause breakdown and change monitoring; WVTA readiness, eCoC / EVP / OBM and battery passport; ISO / IATF system build and internal audit.</span></span></li>
+            <li><strong><span data-lang="zh">专项工程与量产合规</span><span data-lang="en">Specialist Engineering &amp; Production Compliance</span></strong><span><span data-lang="zh">R155 / R156 网络安全与软件更新、功能安全、ADAS、工程证据管理；量产 CoP、抽查、变更管理与 CAPA 闭环。</span><span data-lang="en">R155 / R156 cybersecurity and software updates, functional safety, ADAS and engineering evidence; production CoP, audits, change management and CAPA closure.</span></span></li>
+            <li><strong><span data-lang="zh">供应链与质量工程</span><span data-lang="en">Supply Chain &amp; Quality Engineering</span></strong><span><span data-lang="zh">欧洲仓储、物流与报关，备品备件与维修网络，驻场质量工程师，分拣 / 返修 / GP12，质量培训与内审，全球路测全链路支持（含 GDPR 数据脱敏）。</span><span data-lang="en">European warehousing, logistics and customs; spare parts and repair network; resident quality engineers; sorting, repair and GP12; quality training and audits; end-to-end global road testing with GDPR-compliant anonymization.</span></span></li>
+            <li><strong><span data-lang="zh">数字化合规工具</span><span data-lang="en">Digital Compliance Tools</span></strong><span><span data-lang="zh">多体系合规日历（Homologation OS）、证书平台、汽车数据中心、路试视频脱敏与工程验证。正式审核、试验与批准由相应认证机构和主管机关实施，ACCU 负责准备与协调。</span><span data-lang="en">Multi-standard compliance calendar (Homologation OS), certificate platform, auto data center, road-test video anonymization and engineering validation. Formal audits, tests and approvals remain with accredited bodies and authorities; ACCU prepares and coordinates.</span></span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="partner-note" style="margin-top:16px;font-size:.84rem;color:var(--muted)"><span data-lang="zh">企业合作与专家个人合作相互独立；具体服务范围、交付物与责任边界以项目合同为准。</span><span data-lang="en">Corporate partnerships are separate from individual expert engagements; scope, deliverables and responsibility boundaries are set by project contract.</span></p>
     </div>
   </div>
 </section>
 
-<section class="section-pad" style="background:var(--bg2);">
-  <div class="container">
-    <div class="section-header">
-      <div class="badge"><span data-lang="zh">理念</span><span data-lang="en">Philosophy</span></div>
+<section class="section section--alt">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="eyebrow"><span data-lang="zh">理念</span><span data-lang="en">Philosophy</span></div>
       <h2><span data-lang="zh">三条原则</span><span data-lang="en">Three Principles</span></h2>
     </div>
-    <div class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));">
-      <div class="card">
-        <h3><span class="h3-icon" style="background:rgba(45,138,94,0.08);color:var(--emerald);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5 5 13.5h5.5L10 21.5l8-11h-5.5L13 2.5z"/></svg></span><span data-lang="zh">AI 原生交付</span><span data-lang="en">AI-Native Delivery</span></h3>
+    <div class="grid grid-3">
+      <div class="card reveal">
+        <span class="idx">01</span>
+        <h3><span data-lang="zh">AI 原生交付</span><span data-lang="en">AI-Native Delivery</span></h3>
         <p><span data-lang="zh">用AI重新组织咨询工作：更快、更可及、更透明。让顶级方法论不再只属于少数企业。</span><span data-lang="en">We re-engineer consulting with AI — faster, more accessible, more transparent. World-class methodology, no longer reserved for the few.</span></p>
       </div>
-      <div class="card">
-        <h3><span class="h3-icon" style="background:rgba(26,39,68,0.08);color:var(--navy);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span><span data-lang="zh">结果 > 流程</span><span data-lang="en">Outcomes &gt; Process</span></h3>
+      <div class="card reveal">
+        <span class="idx">02</span>
+        <h3><span data-lang="zh">结果 &gt; 流程</span><span data-lang="en">Outcomes &gt; Process</span></h3>
         <p><span data-lang="zh">不卖PPT，不卖软件许可。每一项服务都以可衡量的业务成果为终点。用ROI说话。</span><span data-lang="en">No decks. No licenses. Every engagement ends with measurable business results. ROI speaks.</span></p>
       </div>
-      <div class="card">
-        <h3><span class="h3-icon" style="background:rgba(184,150,90,0.1);color:var(--gold-dark);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><span data-lang="zh">全球标准 × 本地洞察</span><span data-lang="en">Global Standards × Local Insight</span></h3>
+      <div class="card reveal">
+        <span class="idx">03</span>
+        <h3><span data-lang="zh">全球标准 × 本地洞察</span><span data-lang="en">Global Standards × Local Insight</span></h3>
         <p><span data-lang="zh">中国团队 + 全球伙伴网络，让每个市场的问题，都能用世界级的方法解决。</span><span data-lang="en">A China-based team plus a global partner network — so problems in any market get solved with world-class methods.</span></p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section-pad">
-  <div class="container">
-    <div class="section-header">
-      <div class="badge"><span data-lang="zh">领域</span><span data-lang="en">Expertise</span></div>
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span data-lang="zh">领域</span><span data-lang="en">Expertise</span></div>
       <h2><span data-lang="zh">核心领域</span><span data-lang="en">Core Domains</span></h2>
     </div>
-    <div class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));">
-      <div class="card" style="text-align:center;padding:28px;">
-        <div class="card-icon" style="margin:0 auto 12px;background:rgba(26,39,68,0.08);color:var(--navy);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 6H3l9-6z"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9"/><path d="M3 21h18"/></svg></div>
-        <h3 style="font-size:1rem;"><span data-lang="zh">企业战略与管理咨询</span><span data-lang="en">Strategy &amp; Management</span></h3>
-        <p style="font-size:.88rem;"><span data-lang="zh">麦肯锡式方法论 + 隐形冠军研究，服务更多元的企业</span><span data-lang="en">McKinsey-grade methodology + hidden-champion research, for a broader set of companies</span></p>
+    <div class="grid grid-4">
+      <div class="card reveal">
+        <div class="card-icon" style="background:rgba(26,39,68,.07);color:var(--navy)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 6H3l9-6z"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9"/><path d="M3 21h18"/></svg></div>
+        <h3 style="font-size:1.12rem"><span data-lang="zh">企业战略与管理咨询</span><span data-lang="en">Strategy &amp; Management</span></h3>
+        <p><span data-lang="zh">麦肯锡式方法论 + 隐形冠军研究，服务更多元的企业</span><span data-lang="en">McKinsey-grade methodology + hidden-champion research, for a broader set of companies</span></p>
       </div>
-      <div class="card" style="text-align:center;padding:28px;">
-        <div class="card-icon" style="margin:0 auto 12px;background:rgba(184,150,90,0.1);color:var(--gold-dark);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M9 8.5l3 3.5 3-3.5M12 12v4.5M9.5 13.5h5M9.5 15.5h5"/></svg></div>
-        <h3 style="font-size:1rem;"><span data-lang="zh">定价与卓越销售</span><span data-lang="en">Pricing &amp; Sales Excellence</span></h3>
-        <p style="font-size:.88rem;"><span data-lang="zh">西蒙顾和定价方法论专家，AI时代的定价与销售创新</span><span data-lang="en">Simon-Kucher pricing methodology, AI-era pricing and sales innovation</span></p>
+      <div class="card reveal">
+        <div class="card-icon" style="background:rgba(184,150,90,.12);color:var(--gold-dark)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M9 8.5l3 3.5 3-3.5M12 12v4.5M9.5 13.5h5M9.5 15.5h5"/></svg></div>
+        <h3 style="font-size:1.12rem"><span data-lang="zh">定价与卓越销售</span><span data-lang="en">Pricing &amp; Sales Excellence</span></h3>
+        <p><span data-lang="zh">西蒙顾和定价方法论专家，AI时代的定价与销售创新</span><span data-lang="en">Simon-Kucher pricing methodology, AI-era pricing and sales innovation</span></p>
       </div>
-      <div class="card" style="text-align:center;padding:28px;">
-        <div class="card-icon" style="margin:0 auto 12px;background:rgba(45,138,94,0.08);color:var(--emerald);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="6.5" width="11" height="11" rx="2"/><rect x="10" y="10" width="4" height="4" rx="1"/><path d="M9 6.5V3.5h6v3M9 17.5v3h6v-3M6.5 9H3.5v6h3M17.5 9h3v6h-3"/></svg></div>
-        <h3 style="font-size:1rem;"><span data-lang="zh">AI 落地与转型</span><span data-lang="en">AI Implementation</span></h3>
-        <p style="font-size:.88rem;"><span data-lang="zh">从战略到交付，帮助传统企业拥抱AI并产出结果</span><span data-lang="en">Strategy to delivery — helping enterprises adopt AI and produce results</span></p>
+      <div class="card reveal">
+        <div class="card-icon" style="background:rgba(45,138,94,.08);color:var(--emerald)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="6.5" width="11" height="11" rx="2"/><rect x="10" y="10" width="4" height="4" rx="1"/><path d="M9 6.5V3.5h6v3M9 17.5v3h6v-3M6.5 9H3.5v6h3M17.5 9h3v6h-3"/></svg></div>
+        <h3 style="font-size:1.12rem"><span data-lang="zh">AI 落地与转型</span><span data-lang="en">AI Implementation</span></h3>
+        <p><span data-lang="zh">从战略到交付，帮助传统企业拥抱AI并产出结果</span><span data-lang="en">Strategy to delivery — helping enterprises adopt AI and produce results</span></p>
       </div>
-      <div class="card" style="text-align:center;padding:28px;">
-        <div class="card-icon" style="margin:0 auto 12px;background:rgba(26,39,68,0.08);color:var(--navy);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><ellipse cx="12" cy="12" rx="4" ry="8.5"/></svg></div>
-        <h3 style="font-size:1rem;"><span data-lang="zh">中国 AI 生态</span><span data-lang="en">China AI Ecosystem</span></h3>
-        <p style="font-size:.88rem;"><span data-lang="zh">连接中国AI创新与国际市场的桥梁</span><span data-lang="en">Bridging Chinese AI innovation with global markets</span></p>
+      <div class="card reveal">
+        <div class="card-icon" style="background:rgba(26,39,68,.07);color:var(--navy)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><ellipse cx="12" cy="12" rx="4" ry="8.5"/></svg></div>
+        <h3 style="font-size:1.12rem"><span data-lang="zh">中国 AI 生态</span><span data-lang="en">China AI Ecosystem</span></h3>
+        <p><span data-lang="zh">连接中国AI创新与国际市场的桥梁</span><span data-lang="en">Bridging Chinese AI innovation with global markets</span></p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section-pad" style="background:var(--bg2);">
-  <div class="container">
-    <div class="section-header">
-      <div class="badge"><span data-lang="zh">媒体</span><span data-lang="en">Media</span></div>
-      <h2><span data-lang="zh">媒体发声</span><span data-lang="en">Media Presence</span></h2>
-      <p><span data-lang="zh">CNBC、Barron's、中国经营报等20+媒体特约评论员</span><span data-lang="en">Featured in CNBC, Barron's, SCMP, and 20+ publications</span></p>
+<section class="closing">
+  <div class="wrap closing-grid">
+    <div>
+      <h2><span data-lang="zh">一起聊聊？</span><span data-lang="en">Let's Talk?</span></h2>
+      <p><span data-lang="zh">一次45分钟的直接对话，看看我们是否适合合作。</span><span data-lang="en">A 45-minute direct conversation to see if we're the right fit.</span></p>
+      <a class="btn" href="contact.html"><span data-lang="zh">预约咨询</span><span data-lang="en">Book a Call</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
     </div>
-    <div style="text-align:center;">
-      <a href="insights.html" class="btn btn-primary">
-        <span data-lang="zh">查看全部洞察</span><span data-lang="en">View All Insights</span>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
-    </div>
+    <div class="closing-visual reveal"><img src="assets/ai-praxis-joint-locked-261228060524.webp" alt="蓝木、黄铜与玉石三块构件完全扣合" loading="lazy"></div>
   </div>
 </section>
 
-<section class="section-pad">
-  <div class="container">
-    <div class="cta-banner" style="background:linear-gradient(135deg,rgba(184,150,90,0.06),rgba(26,39,68,0.08));border:1px solid var(--border);border-radius:20px;padding:64px;text-align:center;position:relative;overflow:hidden;">
-      <div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(184,150,90,0.06),transparent 70%);"></div>
-      <h2 class="gradient-text" style="position:relative;"><span data-lang="zh">一起聊聊？</span><span data-lang="en">Let's Talk?</span></h2>
-      <p style="color:var(--text2);font-size:1.05rem;position:relative;margin-bottom:32px;"><span data-lang="zh">一次45分钟的直接对话，看看我们是否适合合作。</span><span data-lang="en">A 45-minute direct conversation to see if we're the right fit.</span></p>
-      <a href="contact.html" class="btn btn-primary" style="position:relative;font-size:1rem;padding:16px 40px;">
-        <span data-lang="zh">预约咨询</span><span data-lang="en">Book a Call</span>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
-    </div>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="container">
+<footer>
+  <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="index.html" class="nav-logo" style="margin-bottom:8px;">
-          <img src="assets/logo-en.png" alt="Praxis Advisory" style="height:32px;" data-lang="en">
-          <img src="assets/logo-cn.png" alt="浅觉深知" style="height:32px;" data-lang="zh">
-        </a>
-        <p><span data-lang="zh">企业战略 · 定价与卓越销售 · AI落地与转型<br>洞察于浅，知行于深</span><span data-lang="en">Enterprise Strategy · Pricing &amp; Sales Excellence · AI Transformation<br>From Insight to Execution</span></p>
+        <img src="assets/logo-cn-light.png" alt="浅觉深知" data-lang="zh">
+        <img src="assets/logo-en.png" alt="Praxis Advisory" data-lang="en">
+        <p><span data-lang="zh">洞察于浅，知行于深</span><span data-lang="en">From Insight to Execution</span></p>
       </div>
-      <div><h4><span data-lang="zh">导航</span><span data-lang="en">Navigation</span></h4><ul><li><a href="index.html"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a></li><li><a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span></a></li><li><a href="services.html"><span data-lang="zh">服务</span><span data-lang="en">Services</span></a></li><li><a href="cases.html"><span data-lang="zh">案例</span><span data-lang="en">Cases</span></a></li><li><a href="insights.html"><span data-lang="zh">洞察</span><span data-lang="en">Insights</span></a></li></ul></div>
-      <div><h4><span data-lang="zh">服务</span><span data-lang="en">Services</span></h4><ul><li><a href="services.html#strategy"><span data-lang="zh">战略与管理咨询</span><span data-lang="en">Strategy &amp; Mgmt</span></a></li><li><a href="services.html#pricing"><span data-lang="zh">定价与卓越销售</span><span data-lang="en">Pricing &amp; Sales</span></a></li><li><a href="services.html#ai"><span data-lang="zh">AI 落地与转型</span><span data-lang="en">AI Transformation</span></a></li></ul></div>
-      <div><h4><span data-lang="zh">联系</span><span data-lang="en">Contact</span></h4><ul><li><a href="contact.html"><span data-lang="zh">预约咨询</span><span data-lang="en">Book a Call</span></a></li><li><a href="https://www.linkedin.com/in/alexandre-lu/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+      <div class="footer-col">
+        <h4><span data-lang="zh">导航</span><span data-lang="en">Navigation</span></h4>
+        <ul>
+          <li><a href="services.html"><span data-lang="zh">服务</span><span data-lang="en">Services</span></a></li>
+          <li><a href="cases.html"><span data-lang="zh">案例</span><span data-lang="en">Cases</span></a></li>
+          <li><a href="insights.html"><span data-lang="zh">洞察</span><span data-lang="en">Insights</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4><span data-lang="zh">服务</span><span data-lang="en">Services</span></h4>
+        <ul>
+          <li><a href="services.html#strategy"><span data-lang="zh">战略与管理咨询</span><span data-lang="en">Strategy &amp; Management</span></a></li>
+          <li><a href="services.html#pricing"><span data-lang="zh">定价与卓越销售</span><span data-lang="en">Pricing &amp; Sales</span></a></li>
+          <li><a href="services.html#ai"><span data-lang="zh">AI 落地与转型</span><span data-lang="en">AI Transformation</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4><span data-lang="zh">联系</span><span data-lang="en">Contact</span></h4>
+        <ul>
+          <li><a href="contact.html"><span data-lang="zh">预约咨询</span><span data-lang="en">Book a Call</span></a></li>
+          <li><a href="https://www.linkedin.com/in/alexandre-lu/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
     </div>
-    <div class="footer-bottom"><span>© <span id="year">2026</span> Praxis Advisory. All rights reserved.</span><span><span data-lang="zh">上海 · 巴黎</span><span data-lang="en">Shanghai · Paris</span></span></div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Praxis Advisory. All rights reserved.</span>
+      <span><span data-lang="zh">上海 · 巴黎</span><span data-lang="en">Shanghai · Paris</span></span>
+    </div>
   </div>
 </footer>
 
-
-<script>
-(function(){
-  var nav=document.getElementById('nav');
-  window.addEventListener('scroll',function(){nav.classList.toggle('scrolled',window.scrollY>40)});
-
-  /* 语言切换 */
-  var currentLang='zh';
-  try{currentLang=localStorage.getItem('praxis-lang')||'zh'}catch(e){}
-  function apply(){
-    document.body.classList.toggle('lang-en',currentLang==='en');
-    document.getElementById('langBtn').textContent=currentLang==='zh'?'EN':'中';
-    document.documentElement.lang=currentLang==='zh'?'zh-CN':'en';
-  }
-  window.toggleLang=function(){
-    currentLang=currentLang==='zh'?'en':'zh';
-    try{localStorage.setItem('praxis-lang',currentLang)}catch(e){}
-    apply();
-  };
-  apply();
-
-  /* 移动端菜单 */
-  var navToggle=document.querySelector('.nav-toggle');
-  var navLinks=document.getElementById('navLinks');
-  if(navToggle&&navLinks){
-    navToggle.addEventListener('click',function(){
-      var open=navLinks.classList.toggle('open');
-      navToggle.setAttribute('aria-expanded',open);
-    });
-  }
-
-  /* FAQ 折叠（键盘可达） */
-  document.addEventListener('click',function(e){
-    if(!e.target.closest)return;
-    var q=e.target.closest('.faq-q');
-    if(q){
-      var item=q.parentElement;
-      q.setAttribute('aria-expanded',item.classList.toggle('open'));
-    }
-  });
-
-  /* 版权年份 */
-  var year=document.getElementById('year');
-  if(year){year.textContent=new Date().getFullYear();}
-})();
-</script>
-
-</body></html>
+<script src="v3.js?v=2"></script>
+</body>
+</html>
