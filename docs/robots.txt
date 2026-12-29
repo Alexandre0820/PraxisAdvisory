@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alexandre0820.github.io/PraxisAdvisory/sitemap.xml
