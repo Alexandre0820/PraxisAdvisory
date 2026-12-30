@@ -5,21 +5,7 @@
   function onScroll(){if(nav)nav.classList.toggle('scrolled',window.scrollY>40)}
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-  /* language toggle (same key as the main site) */
-  var currentLang='zh';
-  try{currentLang=localStorage.getItem('praxis-lang')||'zh'}catch(e){}
-  function applyLang(){
-    document.body.classList.toggle('lang-en',currentLang==='en');
-    var b=document.getElementById('langBtn');
-    if(b)b.textContent=currentLang==='zh'?'EN':'中文';
-    document.documentElement.lang=currentLang==='zh'?'zh-CN':'en';
-  }
-  window.toggleLang=function(){
-    currentLang=currentLang==='zh'?'en':'zh';
-    try{localStorage.setItem('praxis-lang',currentLang)}catch(e){}
-    applyLang();
-  };
-  applyLang();
+  /* language switching uses separate pages (zh at /, en at /en/) via the #langBtn link */
 
   /* mobile menu */
   var navToggle=document.getElementById('navToggle');

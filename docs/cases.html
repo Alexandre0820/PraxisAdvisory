@@ -27,18 +27,23 @@
 <meta name="twitter:image" content="https://alexandre0820.github.io/PraxisAdvisory/assets/og-cover-v2.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@400..700&family=Noto+Sans+SC:wght@400..600&display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@400..700&family=Noto+Sans+SC:wght@400..600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@400..700&family=Noto+Sans+SC:wght@400..600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@400..700&family=Noto+Sans+SC:wght@400..600&display=swap"></noscript>
 <link rel="alternate" type="text/markdown" href="llms.txt">
 <link rel="canonical" href="https://alexandre0820.github.io/PraxisAdvisory/cases.html">
-<link rel="stylesheet" href="v3.css?v=13">
+<link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/cases.html">
+<link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/cases.html">
+<link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/cases.html">
+<link rel="stylesheet" href="v3.css?v=14">
 </head>
 <body>
 
 <nav class="nav" id="nav">
   <div class="nav-inner">
     <a href="index.html" class="nav-logo" aria-label="Praxis Advisory">
-      <img src="assets/logo-cn-navy.webp" alt="浅觉深知" data-lang="zh" width="900" height="202">
-      <img src="assets/logo-en.png" alt="Praxis Advisory" data-lang="en" width="2056" height="682">
+      <img src="assets/logo-cn-color.webp" alt="浅觉深知" data-lang="zh" width="900" height="299">
+      <img src="assets/logo-en-color.webp" alt="Praxis Advisory" data-lang="en" width="900" height="299">
     </a>
     <ul class="nav-links" id="navLinks">
       <li><a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span></a></li>
@@ -48,7 +53,7 @@
       <li><a href="contact.html"><span data-lang="zh">联系</span><span data-lang="en">Contact</span></a></li>
     </ul>
     <div class="nav-right">
-      <button class="lang-btn" id="langBtn" onclick="toggleLang()" aria-label="切换语言">EN</button>
+      <a class="lang-btn" id="langBtn" href="en/cases.html" hreflang="en" lang="en" aria-label="English version">EN</a>
       <a class="nav-cta" href="contact.html"><span data-lang="zh">预约咨询</span><span data-lang="en">Book a Call</span></a>
       <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="菜单">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -318,8 +323,8 @@
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="assets/logo-cn-light.png" alt="浅觉深知" data-lang="zh" width="2056" height="682">
-        <img src="assets/logo-en.png" alt="Praxis Advisory" data-lang="en" width="2056" height="682">
+        <img src="assets/logo-cn-light.webp" alt="浅觉深知" data-lang="zh" width="900" height="299">
+        <img src="assets/logo-en-light.webp" alt="Praxis Advisory" data-lang="en" width="900" height="299">
         <p><span data-lang="zh">洞察于浅，知行于深</span><span data-lang="en">From Insight to Execution</span></p>
       </div>
       <div class="footer-col">
@@ -333,9 +338,10 @@
       <div class="footer-col">
         <h4><span data-lang="zh">服务</span><span data-lang="en">Services</span></h4>
         <ul>
-          <li><a href="services.html#strategy"><span data-lang="zh">战略与管理咨询</span><span data-lang="en">Strategy &amp; Management</span></a></li>
-          <li><a href="services.html#pricing"><span data-lang="zh">定价与卓越销售</span><span data-lang="en">Pricing &amp; Sales</span></a></li>
-          <li><a href="services.html#ai"><span data-lang="zh">AI 落地与转型</span><span data-lang="en">AI Transformation</span></a></li>
+          <li><a href="strategy.html"><span data-lang="zh">企业战略咨询</span><span data-lang="en">Strategy Consulting</span></a></li>
+          <li><a href="pricing-consulting.html"><span data-lang="zh">定价策略咨询</span><span data-lang="en">Pricing Consulting</span></a></li>
+          <li><a href="ai-transformation.html"><span data-lang="zh">AI 转型咨询</span><span data-lang="en">AI Transformation</span></a></li>
+          <li><a href="ai-readiness.html"><span data-lang="zh">AI 就绪度评估</span><span data-lang="en">AI Readiness Assessment</span></a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -353,7 +359,7 @@
   </div>
 </footer>
 
-<script src="v3.js?v=2"></script>
+<script src="v3.js?v=3"></script>
 
 <script>
 (function(){

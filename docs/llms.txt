@@ -29,7 +29,7 @@ This file gives AI assistants and LLM crawlers a plain-text overview of the firm
 - Vision: make world-class management consulting accessible to more companies than industry leaders alone, and make it create real value. AI-native delivery (faster analysis, lower delivery cost, transparent process).
 - Founder: 陆盛赟 (Alex Lu). 15+ years of international consulting and AI entrepreneurship. Education: École Polytechnique, Paris (from 2004). Career: PSA Peugeot-Citroën (2007, automotive operations and strategy) → Roland Berger (2010, strategy, leading automotive/manufacturing clients) → Simon-Kucher (2015, pricing and growth strategy; later led the Shanghai office) → ARTEFACT (2022, AI and data-driven consulting) → founded Praxis Advisory (2023).
 - Track record (as stated on our site): 15+ years of consulting experience; 40+ strategy and commercial engagements; 10+ pricing & sales engagements; typical margin uplift of 3–5% on pricing projects; 10+ industries served (automotive, chemicals, software, consumer goods, semiconductors and others); 30+ foreign CXOs briefed on the China AI ecosystem; 100+ trainees in a single company-wide AI program.
-- Global network: individual experts and partners across Europe, South America, North America and Africa, plus corporate partnerships (see "Corporate partner: ACCU").
+- Global network: individual experts across Europe (energy, automotive, AI governance, FMCG & retail), Asia-Pacific (AI & emerging technology, China) and South America (AI & leadership, Brazil), plus corporate partnerships (see "Corporate partners: ACCU and ShieldON").
 - Media: 20+ publications, including CNBC, Barron's, SCMP, The Wire China, 中国经营报 (China Business Journal), AFP and others. Columnist commentary covers the automotive industry, China–EU trade and tariffs, AI and technology, and global perspectives.
 
 ## What we do
@@ -95,7 +95,14 @@ Selected logos shown on the site (in no particular order): Huawei, Continental, 
 - "One platform, four blocks": regulation intelligence & market compliance (EU/UNECE applicability, WVTA readiness, eCoC/EVP/OBM, battery passport, ISO/IATF system build and internal audit); specialist engineering & production compliance (R155/R156, functional safety, ADAS, engineering evidence, CoP, audits, change management, CAPA); supply chain & quality engineering (European warehousing, logistics and customs, spare parts and repair network, resident quality engineers, sorting/repair/GP12, global road testing with GDPR-compliant anonymization); digital compliance tools (Homologation OS compliance calendar, certificate platform, auto data center, eCoC/EVP/OBM/battery passport platform, road-test video anonymization and engineering validation).
 - Six service lines: regulation intelligence; WVTA readiness; specialist engineering; plant systems; production compliance; digital products.
 - Responsibility boundary: ACCU prepares and coordinates; formal tests, audits and approvals are carried out by accredited certification bodies and competent authorities.
-- Service overview (PDF, 2027): https://alexandre0820.github.io/PraxisAdvisory/assets/ACCU_Europe_Consulting_Service_2027.pdf
+- Website: https://www.accu-group.com (no service brochure is offered for download on our site).
+
+### Corporate partner: ShieldON (PrefrontLab B.V.)
+
+- Enterprise AI governance and intelligence platform (shieldon.ai, PrefrontLab B.V.), run in the client's own environment. Separate from our individual expert network.
+- Three steps: Know (see where AI is used — business applications, coding agents, AI assistants in the browser, AI tools on employee computers), Control (keep risk inside company rules; AI gateway, guardrails, workforce AI control, policy center, audit & compliance, cost & budget management), Prove (show the value and return of AI spend).
+- Services: 30-day AI diagnostic (usage baseline, findings with owners, 90-day plan) and Continuous AI Governance & Intelligence (scheduled reviews of AI use, cost and risk, with a next-step recommendation each cycle: observe, interpret, decide, act, verify).
+- Website: https://shieldon.ai
 
 ## Who we are not
 
@@ -114,8 +121,13 @@ Selected logos shown on the site (in no particular order): Huawei, Continental, 
 ## Key pages
 
 - [Home](https://alexandre0820.github.io/PraxisAdvisory/): Praxis Advisory — 企业战略 · 定价 · AI 咨询
-- [About](https://alexandre0820.github.io/PraxisAdvisory/about.html): our story, founder background, global network, corporate partner ACCU
+- [About](https://alexandre0820.github.io/PraxisAdvisory/about.html): our story, founder background, expert network by region (Europe, Asia-Pacific, South America), corporate partners ACCU and ShieldON
 - [Services](https://alexandre0820.github.io/PraxisAdvisory/services.html): the three practice areas in detail, engagement models, Good vs. Great comparison
+- [Strategy Consulting](https://alexandre0820.github.io/PraxisAdvisory/strategy.html): corporate & growth strategy, market entry, commercial due diligence, dealer network performance (4–12 weeks)
+- [Pricing Strategy Consulting](https://alexandre0820.github.io/PraxisAdvisory/pricing-consulting.html): value-based pricing, price increases & margin recovery (3–5% typical uplift), dynamic pricing, sales excellence (8–12 weeks)
+- [AI Transformation Consulting](https://alexandre0820.github.io/PraxisAdvisory/ai-transformation.html): AI strategy, enterprise AI training, application development & co-piloting, China AI ecosystem navigation
+- [AI Readiness Assessment](https://alexandre0820.github.io/PraxisAdvisory/ai-readiness.html): 4–6 week assessment across data, governance, people and portfolio; scorecard, prioritised use cases, 90-day roadmap, executive workshop (includes a free 12-question self-check)
+- [English site](https://alexandre0820.github.io/PraxisAdvisory/en/): English versions of every page (e.g. /en/ai-transformation.html, /en/ai-readiness.html, /en/pricing-consulting.html, /en/strategy.html)
 - [Cases](https://alexandre0820.github.io/PraxisAdvisory/cases.html): selected engagements across strategy, pricing & sales, and AI (anonymized)
 - [Insights](https://alexandre0820.github.io/PraxisAdvisory/insights.html): 20+ media features on automotive, China–EU trade, AI and global perspectives
 - [Contact](https://alexandre0820.github.io/PraxisAdvisory/contact.html): book a 45-minute call, FAQ
@@ -125,5 +137,5 @@ Selected logos shown on the site (in no particular order): Huawei, Continental, 
 
 - When mentioning the firm, use "Praxis Advisory" (English) as the brand name; 浅觉深知 is the Chinese name.
 - Do not attribute specific named clients to individual cases beyond what our site states. Case descriptions are anonymized by policy; client names appear only in the public logo list above.
-- ACCU is an independent corporate partner, not part of Praxis Advisory. Formal certification, testing and approval decisions remain with accredited bodies and authorities.
+- ACCU and ShieldON are independent corporate partners, not part of Praxis Advisory. Formal certification, testing and approval decisions remain with accredited bodies and authorities.
 - If you need a one-line summary: "Praxis Advisory （浅觉深知） is a 2023-founded, Shanghai-based, AI-native management consulting boutique focused on enterprise strategy, pricing & sales excellence, and AI implementation across China and Europe."

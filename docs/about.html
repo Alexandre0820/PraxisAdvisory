@@ -27,10 +27,15 @@
 <meta name="twitter:image" content="https://alexandre0820.github.io/PraxisAdvisory/assets/og-cover-v2.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@400..700&family=Noto+Sans+SC:wght@400..600&display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@400..700&family=Noto+Sans+SC:wght@400..600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@400..700&family=Noto+Sans+SC:wght@400..600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@400..700&family=Noto+Sans+SC:wght@400..600&display=swap"></noscript>
 <link rel="alternate" type="text/markdown" href="llms.txt">
 <link rel="canonical" href="https://alexandre0820.github.io/PraxisAdvisory/about.html">
-<link rel="stylesheet" href="v3.css?v=13">
+<link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/about.html">
+<link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/about.html">
+<link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/about.html">
+<link rel="stylesheet" href="v3.css?v=17">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -40,7 +45,7 @@
   "alternateName": "Alex Lu",
   "jobTitle": "Founder, Praxis Advisory (浅觉深知)",
   "url": "https://alexandre0820.github.io/PraxisAdvisory/about.html",
-  "image": "https://alexandre0820.github.io/PraxisAdvisory/assets/logo-cn-navy.webp",
+  "image": "https://alexandre0820.github.io/PraxisAdvisory/assets/logo-cn-color.webp",
   "sameAs": [
     "https://www.linkedin.com/in/alexandre-lu/"
   ],
@@ -69,8 +74,8 @@
 <nav class="nav" id="nav">
   <div class="nav-inner">
     <a href="index.html" class="nav-logo" aria-label="Praxis Advisory">
-      <img src="assets/logo-cn-navy.webp" alt="浅觉深知" data-lang="zh" width="900" height="202">
-      <img src="assets/logo-en.png" alt="Praxis Advisory" data-lang="en" width="2056" height="682">
+      <img src="assets/logo-cn-color.webp" alt="浅觉深知" data-lang="zh" width="900" height="299">
+      <img src="assets/logo-en-color.webp" alt="Praxis Advisory" data-lang="en" width="900" height="299">
     </a>
     <ul class="nav-links" id="navLinks">
       <li><a href="about.html" class="active"><span data-lang="zh">关于</span><span data-lang="en">About</span></a></li>
@@ -80,7 +85,7 @@
       <li><a href="contact.html"><span data-lang="zh">联系</span><span data-lang="en">Contact</span></a></li>
     </ul>
     <div class="nav-right">
-      <button class="lang-btn" id="langBtn" onclick="toggleLang()" aria-label="切换语言">EN</button>
+      <a class="lang-btn" id="langBtn" href="en/about.html" hreflang="en" lang="en" aria-label="English version">EN</a>
       <a class="nav-cta" href="contact.html"><span data-lang="zh">预约咨询</span><span data-lang="en">Book a Call</span></a>
       <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="菜单">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -107,15 +112,18 @@
 </header>
 
 <section class="section">
-  <div class="wrap wrap--narrow">
+  <div class="wrap">
     <div class="sec-head reveal">
       <div class="eyebrow"><span data-lang="zh">我们的故事</span><span data-lang="en">Our Story</span></div>
       <h2><span data-lang="zh">为什么创办浅觉深知</span><span data-lang="en">Why We Founded Praxis Advisory</span></h2>
     </div>
-    <div class="prose reveal" style="margin-top:28px">
+    <div class="about-story">
+      <div class="about-story-visual reveal"><img src="assets/ai-praxis-story-key-261230.webp" alt="一本深蓝色精装书上放着一把黄铜钥匙，旁边是一块玉石" width="1184" height="880" loading="lazy"></div>
+      <div class="prose reveal">
       <p><span data-lang="zh">过去，顶级管理咨询几乎是头部企业的专属。高昂的费用、金字塔式的项目团队、漫长的交付周期——对大多数企业来说，麦肯锡式的咨询方法只能仰望，难以触达。</span><span data-lang="en">Top-tier consulting was long reserved for industry leaders. High fees, pyramid-shaped teams, long delivery cycles — for most companies, McKinsey-style methods were something to admire, not to access.</span></p>
       <p><span data-lang="zh">我们成立浅觉深知，就是要改变这件事：让更多企业——无论规模——都能用上世界级的方法论，把战略、定价与增长真正变成结果。</span><span data-lang="en">We founded Praxis Advisory to change that: to put world-class methodology within reach of more companies, whatever their size — and turn strategy, pricing and growth into real outcomes.</span></p>
       <p><span data-lang="zh">AI 的到来，让这件事第一次变得可能。我们用 AI 原生的方式重新组织咨询工作——更快的分析、更低的交付成本、更透明的过程——把省下来的资源，投入在真正创造价值的地方。</span><span data-lang="en">AI made this possible for the first time. We organize consulting the AI-native way — faster analysis, lower delivery cost, more transparent process — reinvesting what we save into what actually creates value.</span></p>
+      </div>
     </div>
   </div>
 </section>
@@ -130,6 +138,7 @@
         <span data-lang="en">Our founder brings 15+ years across international consulting and AI entrepreneurship: from École Polytechnique, through PSA, Roland Berger and Simon-Kucher, to founding Praxis Advisory — a career spanning Europe and China, traditional consulting and AI-native practice.</span>
       </p>
     </div>
+    <div class="about-founder">
     <div class="timeline reveal">
       <div class="timeline-item">
         <div class="timeline-year">2004</div>
@@ -156,6 +165,8 @@
         <div><h3><span data-lang="zh">创立浅觉深知 (Praxis Advisory)</span><span data-lang="en">Founded Praxis Advisory</span></h3><p><span data-lang="zh">AI-native 管理咨询公司。三大服务线：企业战略与管理咨询、定价与卓越销售、AI落地与转型。</span><span data-lang="en">AI-native management consulting. Three service lines: Enterprise Strategy, Pricing &amp; Sales Excellence, AI Implementation &amp; Transformation.</span></p></div>
       </div>
     </div>
+    <div class="about-founder-visual reveal"><img src="assets/ai-praxis-founder-compass-261230.webp" alt="深蓝色笔记本上放着一只黄铜指南针，一条铜线上放着玉石与黄铜小方块" width="880" height="1184" loading="lazy"></div>
+    </div>
   </div>
 </section>
 
@@ -164,14 +175,16 @@
     <div class="sec-head reveal">
       <div class="eyebrow"><span data-lang="zh">全球网络</span><span data-lang="en">Global Network</span></div>
       <h2><span data-lang="zh">立足中国，连接全球</span><span data-lang="en">Based in China. Connected Worldwide.</span></h2>
-      <p class="lead"><span data-lang="zh">我们总部在中国，但合作伙伴与专家网络遍布欧洲、南美洲、北美与非洲——无论你在哪个市场，都能获得本地化的洞察与国际级的交付。</span><span data-lang="en">Headquartered in China, our partners and expert network span Europe, South America, North America and Africa — local insight, international delivery, wherever you are.</span></p>
+      <p class="lead"><span data-lang="zh">我们总部在中国，专家网络分布在欧洲、亚太与南美——无论你在哪个市场，都能获得本地化的洞察与国际级的交付。</span><span data-lang="en">Headquartered in China, our expert network spans Europe, Asia-Pacific and South America — local insight, international delivery, wherever you are.</span></p>
     </div>
-    <div class="grid grid-3">
-      <div class="card reveal">
-        <div class="card-icon" style="background:rgba(184,150,90,.12);color:var(--gold-dark)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><ellipse cx="12" cy="12" rx="4" ry="8.5"/></svg></div>
-        <h3><span data-lang="zh">全球伙伴网络</span><span data-lang="en">Global Partner Network</span></h3>
-        <p><span data-lang="zh">欧洲 · 南美洲 · 北美 · 非洲——四大洲合作伙伴，覆盖主要市场与行业。</span><span data-lang="en">Europe · South America · North America · Africa — partners across four continents and key industries.</span></p>
-      </div>
+    <div class="network-visual reveal"><img src="assets/ai-praxis-globe-network-261230.webp" alt="黄铜地球仪上用金线连接各大洲" width="1248" height="674" loading="lazy"></div>
+    <div class="expert-regions">
+      <div class="expert-region">
+        <div class="expert-region-head">
+          <h3><span data-lang="zh">欧洲</span><span data-lang="en">Europe</span></h3>
+          <span><span data-lang="zh">能源 · 汽车 · AI 治理 · 快消零售</span><span data-lang="en">Energy · Automotive · AI Governance · FMCG &amp; Retail</span></span>
+        </div>
+        <div class="grid grid-3">
       <div class="card reveal">
         <h3>Ahmed Guenaoui</h3>
         <div class="expert-role"><span data-lang="zh">前法国 Engie 高管 · 能源与基础设施领域专家</span><span data-lang="en">Former Engie executive · Energy &amp; Infrastructure</span></div>
@@ -196,13 +209,43 @@
         <p><span data-lang="zh">在快消、零售与自有品牌领域拥有丰富的高管经验，深耕欧洲与亚洲市场，为客户的品牌与业务增长提供一线洞见。</span><span data-lang="en">Executive experience across FMCG, retail and private label, with deep expertise in European and Asian markets — frontline insight for brand and business growth.</span></p>
         <a class="card-link" href="https://www.linkedin.com/in/jeanlucrossignol/" target="_blank" rel="noopener">LinkedIn →</a>
       </div>
+        </div>
+      </div>
+      <div class="expert-region">
+        <div class="expert-region-head">
+          <h3><span data-lang="zh">亚太</span><span data-lang="en">Asia-Pacific</span></h3>
+          <span><span data-lang="zh">AI 与新兴技术 · 中国</span><span data-lang="en">AI &amp; Emerging Technology · China</span></span>
+        </div>
+        <div class="grid grid-3">
+          <div class="card reveal">
+            <h3>Matthew Adams</h3>
+            <div class="expert-role"><span data-lang="zh">海外专家 · AI 与新兴技术 · 重庆</span><span data-lang="en">Advisor · AI &amp; Emerging Technology · Chongqing</span></div>
+            <p><span data-lang="zh">在 Shenrendao Artificial Intelligence 从事 AI 与新兴技术工作。伦敦布鲁内尔大学博士，研究 AI、虚拟现实与元宇宙如何影响人与组织，为客户的 AI 落地带来技术与社会双重视角。</span><span data-lang="en">Works on AI and emerging technology at Shenrendao Artificial Intelligence. PhD from Brunel University of London, researching how AI, VR and the metaverse shape people and organizations — bringing a technical and social lens to AI adoption.</span></p>
+            <a class="card-link" href="https://www.linkedin.com/in/cyltie/" target="_blank" rel="noopener">LinkedIn →</a>
+          </div>
+        </div>
+      </div>
+      <div class="expert-region">
+        <div class="expert-region-head">
+          <h3><span data-lang="zh">南美</span><span data-lang="en">South America</span></h3>
+          <span><span data-lang="zh">AI 与领导力 · 巴西</span><span data-lang="en">AI &amp; Leadership · Brazil</span></span>
+        </div>
+        <div class="grid grid-3">
+          <div class="card reveal">
+            <h3>Julio Radnai</h3>
+            <div class="expert-role"><span data-lang="zh">海外专家 · AI 与领导力 · 巴西累西腓</span><span data-lang="en">Advisor · AI &amp; Leadership · Recife, Brazil</span></div>
+            <p><span data-lang="zh">在 GZero 为高管与领导团队设计 AI 沉浸式培训与落地项目，与 Vivo（西班牙电信巴西）等企业合作，帮助管理者把 AI 变成日常能力。</span><span data-lang="en">Designs AI immersion programs and hands-on projects for executives and leadership teams at GZero, working with companies such as Vivo (Telefónica Brasil) to turn AI into a daily capability.</span></p>
+            <a class="card-link" href="https://www.linkedin.com/in/julio-radnai-268ab7187/" target="_blank" rel="noopener">LinkedIn →</a>
+          </div>
+        </div>
+      </div>
     </div>
 
     <div class="partner-block" id="partners">
       <div class="sec-head reveal" style="margin-bottom:28px">
-        <div class="eyebrow"><span data-lang="zh">企业合作伙伴</span><span data-lang="en">Corporate Partner</span></div>
-        <h2 style="font-size:clamp(1.7rem,2.8vw,2.35rem)"><span data-lang="zh">ACCU · 汽车与电池出海欧洲的合规伙伴</span><span data-lang="en">ACCU · Europe Market Access &amp; Compliance Partner</span></h2>
-        <p class="lead"><span data-lang="zh">除个人专家网络外，我们也与企业伙伴合作，把本地化的专业能力带进客户项目。ACCU 是我们在中国汽车与电池企业出海欧洲方向的合作企业。</span><span data-lang="en">Alongside our individual expert network, we partner with specialist firms to bring local capability into client projects. ACCU is our corporate partner for Chinese automotive and battery companies entering Europe.</span></p>
+        <div class="eyebrow"><span data-lang="zh">企业合作伙伴</span><span data-lang="en">Corporate Partners</span></div>
+        <h2 style="font-size:clamp(1.7rem,2.8vw,2.35rem)"><span data-lang="zh">把专业能力带进客户项目</span><span data-lang="en">Specialist Capability, Built into Client Projects</span></h2>
+        <p class="lead"><span data-lang="zh">除个人专家网络外，我们也与企业伙伴合作，把本地化的专业能力带进客户项目：ACCU 服务中国汽车与电池企业出海欧洲，ShieldON 帮助企业持续治理 AI。</span><span data-lang="en">Alongside our individual expert network, we partner with specialist firms to bring local capability into client projects: ACCU for Chinese automotive and battery companies entering Europe, ShieldON for continuous AI governance.</span></p>
       </div>
       <div class="partner-card reveal">
         <div>
@@ -221,8 +264,7 @@
             <div><b>2008</b><span><span data-lang="zh">进入欧洲</span><span data-lang="en">In Europe since</span></span></div>
           </div>
           <div class="partner-actions">
-            <a class="btn" href="assets/ACCU_Europe_Consulting_Service_2027.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span data-lang="zh">下载服务介绍（2027）</span><span data-lang="en">Download Service Overview (2027)</span></a>
-            <a class="btn btn-ghost" href="https://www.accu-group.com" target="_blank" rel="noopener">accu-group.com →</a>
+            <a class="btn" href="https://www.accu-group.com" target="_blank" rel="noopener">accu-group.com →</a>
           </div>
         </div>
         <div>
@@ -231,6 +273,34 @@
             <li><strong><span data-lang="zh">专项工程与量产合规</span><span data-lang="en">Specialist Engineering &amp; Production Compliance</span></strong><span><span data-lang="zh">R155 / R156 网络安全与软件更新、功能安全、ADAS、工程证据管理；量产 CoP、抽查、变更管理与 CAPA 闭环。</span><span data-lang="en">R155 / R156 cybersecurity and software updates, functional safety, ADAS and engineering evidence; production CoP, audits, change management and CAPA closure.</span></span></li>
             <li><strong><span data-lang="zh">供应链与质量工程</span><span data-lang="en">Supply Chain &amp; Quality Engineering</span></strong><span><span data-lang="zh">欧洲仓储、物流与报关，备品备件与维修网络，驻场质量工程师，分拣 / 返修 / GP12，质量培训与内审，全球路测全链路支持（含 GDPR 数据脱敏）。</span><span data-lang="en">European warehousing, logistics and customs; spare parts and repair network; resident quality engineers; sorting, repair and GP12; quality training and audits; end-to-end global road testing with GDPR-compliant anonymization.</span></span></li>
             <li><strong><span data-lang="zh">数字化合规工具</span><span data-lang="en">Digital Compliance Tools</span></strong><span><span data-lang="zh">多体系合规日历（Homologation OS）、证书平台、汽车数据中心、路试视频脱敏与工程验证。正式审核、试验与批准由相应认证机构和主管机关实施，ACCU 负责准备与协调。</span><span data-lang="en">Multi-standard compliance calendar (Homologation OS), certificate platform, auto data center, road-test video anonymization and engineering validation. Formal audits, tests and approvals remain with accredited bodies and authorities; ACCU prepares and coordinates.</span></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="partner-card reveal" style="margin-top:22px">
+        <div>
+          <div class="partner-brand">
+            <div class="partner-mono">SH</div>
+            <div>
+              <h3>ShieldON <span style="font-weight:400;font-size:.62em;opacity:.75;font-style:normal">· PrefrontLab B.V.</span></h3>
+              <div class="partner-sub"><span data-lang="zh">企业合作伙伴 · 持续性 AI 治理</span><span data-lang="en">Corporate Partner · Continuous AI Governance</span></div>
+            </div>
+          </div>
+          <p><span data-lang="zh">ShieldON 是企业级 AI 治理与洞察平台，由 PrefrontLab B.V. 打造，运行在企业自有环境中。它帮助企业看清 AI 用在哪里（业务应用、编程智能体、浏览器里的 AI 助手、员工电脑上的 AI 工具），按公司规则控制风险，并用数据证明 AI 的投入回报。Praxis 与 ShieldON 合作，把 AI 治理持续落到客户的日常运营里。</span><span data-lang="en">ShieldON is an enterprise AI governance and intelligence platform by PrefrontLab B.V. It runs in your own environment and shows where AI is used — business applications, coding agents, AI assistants in the browser and AI tools on employee computers — keeps the risks inside company rules, and proves the return on AI spend. Praxis works with ShieldON to make AI governance continuous in daily operations.</span></p>
+          <div class="partner-stats">
+            <div><b>Know</b><span><span data-lang="zh">看清 AI 在哪里被使用</span><span data-lang="en">See where AI is used</span></span></div>
+            <div><b>Control</b><span><span data-lang="zh">按公司规则控制风险</span><span data-lang="en">Keep risk inside your rules</span></span></div>
+            <div><b>Prove</b><span><span data-lang="zh">用数据证明 AI 的价值</span><span data-lang="en">Prove the value with data</span></span></div>
+          </div>
+          <div class="partner-actions">
+            <a class="btn" href="https://shieldon.ai" target="_blank" rel="noopener">shieldon.ai →</a>
+          </div>
+        </div>
+        <div>
+          <ul class="partner-list">
+            <li><strong><span data-lang="zh">持续 AI 治理与洞察</span><span data-lang="en">Continuous AI Governance &amp; Intelligence</span></strong><span><span data-lang="zh">按周期复核 AI 的使用、成本与风险，每一期给出下一步行动建议：观察、解读、决策、行动、验证。</span><span data-lang="en">Reviews AI use, cost and risk on a regular schedule, with next-step recommendations each cycle: observe, interpret, decide, act, verify.</span></span></li>
+            <li><strong><span data-lang="zh">30 天 AI 诊断</span><span data-lang="en">30-day AI Diagnostic</span></strong><span><span data-lang="zh">先建立基线：AI 用在哪里、花了多少、风险在哪里，再给出 90 天行动计划。</span><span data-lang="en">Sets the baseline first: where AI is used, what it costs and where the risks are — then a 90-day plan.</span></span></li>
+            <li><strong><span data-lang="zh">员工 AI 与智能体管控</span><span data-lang="en">Workforce AI &amp; Agent Control</span></strong><span><span data-lang="zh">覆盖业务应用、编程智能体、浏览器 AI 助手与电脑上的 AI 工具；含 AI 网关与护栏、政策中心、审计与合规、成本与预算管理。</span><span data-lang="en">Covers business applications, coding agents, browser AI assistants and AI tools on computers; includes AI gateway and guardrails, policy center, audit and compliance, cost and budget management.</span></span></li>
+            <li><strong><span data-lang="zh">私有化与混合部署</span><span data-lang="en">Private &amp; Hybrid Deployment</span></strong><span><span data-lang="zh">运行在企业自有环境中；合同、财务、研发等敏感业务留在本地或清晰的边界内。</span><span data-lang="en">Runs in your own environment; sensitive work such as contracts, finance and R&amp;D stays local or inside a clear boundary.</span></span></li>
           </ul>
         </div>
       </div>
@@ -311,8 +381,8 @@
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="assets/logo-cn-light.png" alt="浅觉深知" data-lang="zh" width="2056" height="682">
-        <img src="assets/logo-en.png" alt="Praxis Advisory" data-lang="en" width="2056" height="682">
+        <img src="assets/logo-cn-light.webp" alt="浅觉深知" data-lang="zh" width="900" height="299">
+        <img src="assets/logo-en-light.webp" alt="Praxis Advisory" data-lang="en" width="900" height="299">
         <p><span data-lang="zh">洞察于浅，知行于深</span><span data-lang="en">From Insight to Execution</span></p>
       </div>
       <div class="footer-col">
@@ -326,9 +396,10 @@
       <div class="footer-col">
         <h4><span data-lang="zh">服务</span><span data-lang="en">Services</span></h4>
         <ul>
-          <li><a href="services.html#strategy"><span data-lang="zh">战略与管理咨询</span><span data-lang="en">Strategy &amp; Management</span></a></li>
-          <li><a href="services.html#pricing"><span data-lang="zh">定价与卓越销售</span><span data-lang="en">Pricing &amp; Sales</span></a></li>
-          <li><a href="services.html#ai"><span data-lang="zh">AI 落地与转型</span><span data-lang="en">AI Transformation</span></a></li>
+          <li><a href="strategy.html"><span data-lang="zh">企业战略咨询</span><span data-lang="en">Strategy Consulting</span></a></li>
+          <li><a href="pricing-consulting.html"><span data-lang="zh">定价策略咨询</span><span data-lang="en">Pricing Consulting</span></a></li>
+          <li><a href="ai-transformation.html"><span data-lang="zh">AI 转型咨询</span><span data-lang="en">AI Transformation</span></a></li>
+          <li><a href="ai-readiness.html"><span data-lang="zh">AI 就绪度评估</span><span data-lang="en">AI Readiness Assessment</span></a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -346,6 +417,6 @@
   </div>
 </footer>
 
-<script src="v3.js?v=2"></script>
+<script src="v3.js?v=3"></script>
 </body>
 </html>

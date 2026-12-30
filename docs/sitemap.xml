@@ -1,45 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://alexandre0820.github.io/PraxisAdvisory/</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/"/>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://alexandre0820.github.io/PraxisAdvisory/about.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/about.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://alexandre0820.github.io/PraxisAdvisory/services.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/services.html"/>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://alexandre0820.github.io/PraxisAdvisory/cases.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/cases.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/cases.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/cases.html"/>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://alexandre0820.github.io/PraxisAdvisory/insights.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/insights.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/insights.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/insights.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://alexandre0820.github.io/PraxisAdvisory/contact.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/contact.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://alexandre0820.github.io/PraxisAdvisory/strategy.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/strategy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/strategy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/strategy.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexandre0820.github.io/PraxisAdvisory/pricing-consulting.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/pricing-consulting.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/pricing-consulting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/pricing-consulting.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexandre0820.github.io/PraxisAdvisory/ai-transformation.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/ai-transformation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/ai-transformation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/ai-transformation.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexandre0820.github.io/PraxisAdvisory/ai-readiness.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/ai-readiness.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/ai-readiness.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/ai-readiness.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://alexandre0820.github.io/PraxisAdvisory/llms.txt</loc>
     <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexandre0820.github.io/PraxisAdvisory/en/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alexandre0820.github.io/PraxisAdvisory/en/about.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/about.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alexandre0820.github.io/PraxisAdvisory/en/services.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/services.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alexandre0820.github.io/PraxisAdvisory/en/cases.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/cases.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/cases.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/cases.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alexandre0820.github.io/PraxisAdvisory/en/insights.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/insights.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/insights.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/insights.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alexandre0820.github.io/PraxisAdvisory/en/contact.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/contact.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alexandre0820.github.io/PraxisAdvisory/en/strategy.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/strategy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/strategy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/strategy.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alexandre0820.github.io/PraxisAdvisory/en/pricing-consulting.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/pricing-consulting.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/pricing-consulting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/pricing-consulting.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alexandre0820.github.io/PraxisAdvisory/en/ai-transformation.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/ai-transformation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/ai-transformation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/ai-transformation.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alexandre0820.github.io/PraxisAdvisory/en/ai-readiness.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/ai-readiness.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/ai-readiness.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/ai-readiness.html"/>
+    <priority>0.7</priority>
   </url>
 </urlset>

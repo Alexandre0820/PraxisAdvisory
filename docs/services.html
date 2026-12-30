@@ -27,18 +27,23 @@
 <meta name="twitter:image" content="https://alexandre0820.github.io/PraxisAdvisory/assets/og-cover-v2.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@400..700&family=Noto+Sans+SC:wght@400..600&display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@400..700&family=Noto+Sans+SC:wght@400..600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@400..700&family=Noto+Sans+SC:wght@400..600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@400..700&family=Noto+Sans+SC:wght@400..600&display=swap"></noscript>
 <link rel="alternate" type="text/markdown" href="llms.txt">
 <link rel="canonical" href="https://alexandre0820.github.io/PraxisAdvisory/services.html">
-<link rel="stylesheet" href="v3.css?v=13">
+<link rel="alternate" hreflang="zh-CN" href="https://alexandre0820.github.io/PraxisAdvisory/services.html">
+<link rel="alternate" hreflang="en" href="https://alexandre0820.github.io/PraxisAdvisory/en/services.html">
+<link rel="alternate" hreflang="x-default" href="https://alexandre0820.github.io/PraxisAdvisory/services.html">
+<link rel="stylesheet" href="v3.css?v=14">
 </head>
 <body>
 
 <nav class="nav" id="nav">
   <div class="nav-inner">
     <a href="index.html" class="nav-logo" aria-label="Praxis Advisory">
-      <img src="assets/logo-cn-navy.webp" alt="浅觉深知" data-lang="zh" width="900" height="202">
-      <img src="assets/logo-en.png" alt="Praxis Advisory" data-lang="en" width="2056" height="682">
+      <img src="assets/logo-cn-color.webp" alt="浅觉深知" data-lang="zh" width="900" height="299">
+      <img src="assets/logo-en-color.webp" alt="Praxis Advisory" data-lang="en" width="900" height="299">
     </a>
     <ul class="nav-links" id="navLinks">
       <li><a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span></a></li>
@@ -48,7 +53,7 @@
       <li><a href="contact.html"><span data-lang="zh">联系</span><span data-lang="en">Contact</span></a></li>
     </ul>
     <div class="nav-right">
-      <button class="lang-btn" id="langBtn" onclick="toggleLang()" aria-label="切换语言">EN</button>
+      <a class="lang-btn" id="langBtn" href="en/services.html" hreflang="en" lang="en" aria-label="English version">EN</a>
       <a class="nav-cta" href="contact.html"><span data-lang="zh">预约咨询</span><span data-lang="en">Book a Call</span></a>
       <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="菜单">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -91,7 +96,10 @@
           <div class="stat-box"><b class="odo" data-count="40" data-suffix="+">40+</b><span><span data-lang="zh">战略与商业项目</span><span data-lang="en">Strategy engagements</span></span></div>
           <div class="stat-box"><b><span data-lang="zh">中·欧</span><span data-lang="en">CN·EU</span></b><span><span data-lang="zh">双市场实战视野</span><span data-lang="en">China &amp; Europe</span></span></div>
         </div>
-        <a class="btn btn-ghost" href="cases.html#strategy"><span data-lang="zh">查看战略案例 →</span><span data-lang="en">View Strategy Cases →</span></a>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="strategy.html"><span data-lang="zh">了解企业战略咨询</span><span data-lang="en">Explore Strategy Consulting</span></a>
+          <a class="btn btn-ghost" href="cases.html#strategy"><span data-lang="zh">查看战略案例 →</span><span data-lang="en">View Strategy Cases →</span></a>
+        </div>
       </div>
       <div class="offer-list reveal">
         <div class="offer"><div class="n">01</div><div><h3><span data-lang="zh">企业战略与增长战略</span><span data-lang="en">Corporate &amp; Growth Strategy</span></h3><p><span data-lang="zh">公司层战略、业务组合与增长路径设计，回答“做什么、不做什么、何时做”。</span><span data-lang="en">Corporate strategy, portfolio and growth path design — what to do, what not to do, and when.</span></p></div></div>
@@ -117,7 +125,10 @@
           <div class="stat-box"><b class="odo" data-count="10" data-suffix="+">10+</b><span><span data-lang="zh">定价与销售项目</span><span data-lang="en">Pricing &amp; sales projects</span></span></div>
           <div class="stat-box"><b class="odo" data-count="10" data-suffix="+">10+</b><span><span data-lang="zh">行业覆盖（汽车/化工/软件…）</span><span data-lang="en">Industries served</span></span></div>
         </div>
-        <a class="btn btn-ghost" href="cases.html#pricing"><span data-lang="zh">查看定价与销售案例 →</span><span data-lang="en">View Pricing Cases →</span></a>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="pricing-consulting.html"><span data-lang="zh">了解定价策略咨询</span><span data-lang="en">Explore Pricing Consulting</span></a>
+          <a class="btn btn-ghost" href="cases.html#pricing"><span data-lang="zh">查看定价与销售案例 →</span><span data-lang="en">View Pricing Cases →</span></a>
+        </div>
       </div>
       <div class="offer-list reveal">
         <div class="offer"><div class="n">01</div><div><h3><span data-lang="zh">价值导向定价与新品定价</span><span data-lang="en">Value-Based &amp; Launch Pricing</span></h3><p><span data-lang="zh">基于客户价值认知的新品定价与价格体系设计，让价格匹配价值。</span><span data-lang="en">New-product and price-architecture design anchored in customer-perceived value.</span></p></div></div>
@@ -144,7 +155,10 @@
           <div class="stat-box"><b class="odo" data-count="100" data-suffix="+">100+</b><span><span data-lang="zh">人次企业AI培训</span><span data-lang="en">Trainees (single program)</span></span></div>
           <div class="stat-box"><b class="odo" data-count="25" data-suffix="%">25%</b><span><span data-lang="zh">情报效率提升（陪跑案例）</span><span data-lang="en">Intelligence efficiency gain</span></span></div>
         </div>
-        <a class="btn btn-ghost" href="cases.html#ai"><span data-lang="zh">查看 AI 案例 →</span><span data-lang="en">View AI Cases →</span></a>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="ai-transformation.html"><span data-lang="zh">了解 AI 转型咨询</span><span data-lang="en">Explore AI Transformation</span></a>
+          <a class="btn btn-ghost" href="cases.html#ai"><span data-lang="zh">查看 AI 案例 →</span><span data-lang="en">View AI Cases →</span></a>
+        </div>
       </div>
       <div class="offer-list reveal">
         <div class="offer"><div class="n">01</div><div><h3><span data-lang="zh">AI 战略与数字化转型诊断</span><span data-lang="en">AI Strategy &amp; Digital Transformation</span></h3><p><span data-lang="zh">AI就绪度评估、用例识别与转型路线图，厂商中立，结果负责。</span><span data-lang="en">AI readiness assessment, use-case identification and transformation roadmap. Vendor-neutral, outcome-accountable.</span></p></div></div>
@@ -152,6 +166,21 @@
         <div class="offer"><div class="n">03</div><div><h3><span data-lang="zh">AI 应用开发与陪跑</span><span data-lang="en">AI Application Development &amp; Co-piloting</span></h3><p><span data-lang="zh">从0到1孵化AI产品，陪跑企业内部AI应用落地——如产业情报助手，上线3个月节省1个HC、情报效率提升25%。</span><span data-lang="en">Incubating AI products from 0 to 1 and co-piloting internal AI applications — e.g. an industry-intelligence assistant that saved one headcount and lifted efficiency by 25% in 3 months.</span></p></div></div>
         <div class="offer"><div class="n">04</div><div><h3><span data-lang="zh">中国 AI 生态导航</span><span data-lang="en">China AI Ecosystem Navigation</span></h3><p><span data-lang="zh">为海外企业与中国CXO提供中国AI生态洞察、闭门演讲、合作伙伴对接与市场进入支持。</span><span data-lang="en">China AI ecosystem briefings, closed-door talks for CXOs, partner matching and market-entry support for global firms.</span></p></div></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI readiness assessment -->
+<section class="service-block" id="readiness">
+  <div class="wrap">
+    <div class="ready-row reveal">
+      <div>
+        <div class="eyebrow"><span data-lang="zh">专项服务</span><span data-lang="en">Featured assessment</span></div>
+        <h2 style="font-size:clamp(1.7rem,3vw,2.4rem);margin-bottom:14px"><span data-lang="zh">不确定 AI 从哪里开始？先做一次就绪度评估</span><span data-lang="en">Not sure where AI should start? Begin with a readiness assessment</span></h2>
+        <p style="color:var(--muted);font-size:.98rem;line-height:1.8;margin-bottom:22px"><span data-lang="zh">4–6 周，看清数据、治理、人才与业务组合的准备程度，交付评分报告、优先用例清单、90 天路线图与高管工作坊。厂商中立，不卖任何工具或软件许可。</span><span data-lang="en">In 4–6 weeks, see how ready your data, governance, people and portfolio are — with a scorecard, prioritised use cases, a 90-day roadmap and an executive workshop. Vendor-neutral; no tools or licences sold.</span></p>
+        <a class="btn" href="ai-readiness.html"><span data-lang="zh">了解 AI 就绪度评估</span><span data-lang="en">Explore the assessment</span></a>
+      </div>
+      <div class="page-hero-visual reveal"><img src="assets/ai-praxis-paperweight-261228060651.webp" alt="玉石镇纸与黄铜砝码" loading="lazy" width="1024" height="1024"></div>
     </div>
   </div>
 </section>
@@ -226,8 +255,8 @@
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="assets/logo-cn-light.png" alt="浅觉深知" data-lang="zh" width="2056" height="682">
-        <img src="assets/logo-en.png" alt="Praxis Advisory" data-lang="en" width="2056" height="682">
+        <img src="assets/logo-cn-light.webp" alt="浅觉深知" data-lang="zh" width="900" height="299">
+        <img src="assets/logo-en-light.webp" alt="Praxis Advisory" data-lang="en" width="900" height="299">
         <p><span data-lang="zh">洞察于浅，知行于深</span><span data-lang="en">From Insight to Execution</span></p>
       </div>
       <div class="footer-col">
@@ -241,9 +270,10 @@
       <div class="footer-col">
         <h4><span data-lang="zh">服务</span><span data-lang="en">Services</span></h4>
         <ul>
-          <li><a href="services.html#strategy"><span data-lang="zh">战略与管理咨询</span><span data-lang="en">Strategy &amp; Management</span></a></li>
-          <li><a href="services.html#pricing"><span data-lang="zh">定价与卓越销售</span><span data-lang="en">Pricing &amp; Sales</span></a></li>
-          <li><a href="services.html#ai"><span data-lang="zh">AI 落地与转型</span><span data-lang="en">AI Transformation</span></a></li>
+          <li><a href="strategy.html"><span data-lang="zh">企业战略咨询</span><span data-lang="en">Strategy Consulting</span></a></li>
+          <li><a href="pricing-consulting.html"><span data-lang="zh">定价策略咨询</span><span data-lang="en">Pricing Consulting</span></a></li>
+          <li><a href="ai-transformation.html"><span data-lang="zh">AI 转型咨询</span><span data-lang="en">AI Transformation</span></a></li>
+          <li><a href="ai-readiness.html"><span data-lang="zh">AI 就绪度评估</span><span data-lang="en">AI Readiness Assessment</span></a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -261,6 +291,6 @@
   </div>
 </footer>
 
-<script src="v3.js?v=2"></script>
+<script src="v3.js?v=3"></script>
 </body>
 </html>
